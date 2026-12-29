@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>RGN Dev | RGN Laboratory</title>
+    <meta name="theme-color" content="#080808" />
+    <link rel="icon" href="logo.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;900&family=Chakra+Petch:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        background: #080808;
+        color: #f4f4f4;
+        font:
+          17px/1.6 "Chakra Petch",
+          sans-serif;
+        overflow-x: hidden;
+      }
+      h1,
+      h2,
+      h3,
+      .brand {
+        font-family: Orbitron, sans-serif;
+        line-height: 1.15;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      p {
+        color: #a8a8a8;
+      }
+      :focus-visible {
+        outline: 2px solid #fff;
+        outline-offset: 3px;
+      }
+      canvas {
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 14px 5vw;
+        position: sticky;
+        top: 0;
+        background: #080808dd;
+        border-bottom: 1px solid #ffffff26;
+        z-index: 2;
+      }
+      .brand {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+      }
+      .brand img {
+        width: 44px;
+        height: 44px;
+        object-fit: contain;
+      }
+      header,
+      section {
+        max-width: 1150px;
+        margin: auto;
+        padding: 80px 5vw;
+      }
+      header {
+        min-height: 90vh;
+        display: flex;
+        flex-wrap: wrap-reverse;
+        align-items: center;
+        gap: 40px;
+      }
+      header > * {
+        flex: 1 1 320px;
+        min-width: 0;
+      }
+      h1 {
+        font-size: clamp(2.3rem, 6vw, 4.6rem);
+        text-shadow: 0 0 28px #fff6;
+        margin-bottom: 16px;
+      }
+      .orbit {
+        aspect-ratio: 1;
+        max-width: 440px;
+        display: grid;
+        place-items: center;
+        position: relative;
+        margin: auto;
+        width: 100%;
+        perspective: 800px;
+      }
+      .orbit img {
+        width: 62%;
+        height: 62%;
+        object-fit: contain;
+        filter: drop-shadow(0 0 28px #fff6);
+        transition: transform 0.15s;
+      }
+      .orbit b {
+        position: absolute;
+        inset: 4%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font:
+          900 3rem Orbitron,
+          sans-serif;
+        color: #fff5;
+        animation: spin 22s linear infinite;
+        pointer-events: none;
+      }
+      .btn {
+        font:
+          500 0.85rem Orbitron,
+          sans-serif;
+        color: #f4f4f4;
+        background: #080808;
+        border: 1px solid #888;
+        padding: 12px 20px;
+        cursor: pointer;
+        display: inline-block;
+        transition: 0.25s;
+        clip-path: polygon(
+          10px 0,
+          100% 0,
+          100% calc(100% - 10px),
+          calc(100% - 10px) 100%,
+          0 100%,
+          0 10px
+        );
+      }
+      .btn:hover,
+      .btn[aria-pressed="true"] {
+        background: #fff;
+        color: #000;
+      }
+      header .btn {
+        margin-top: 24px;
+      }
+      h2 {
+        font-size: clamp(1.5rem, 4vw, 2.4rem);
+        margin-bottom: 26px;
+      }
+      .tabs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .editor {
+        margin-top: 18px;
+        border: 1px solid #ffffff40;
+        border-radius: 12px;
+        background: #000;
+        box-shadow: 0 0 50px #ffffff14;
+      }
+      .bar {
+        display: flex;
+        gap: 8px;
+        padding: 12px 16px;
+        border-bottom: 1px solid #ffffff26;
+        font:
+          14px ui-monospace,
+          monospace;
+        color: #aaa;
+      }
+      pre {
+        padding: 22px;
+        min-height: 230px;
+        overflow-x: auto;
+        font:
+          15px/1.7 ui-monospace,
+          monospace;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+        gap: 18px;
+      }
+      .card {
+        border: 1px solid #ffffff2e;
+        background: #0c0c0cee;
+        padding: 28px;
+        transition: 0.3s;
+      }
+      .card:first-child {
+        grid-column: 1/-1;
+      }
+      .card:hover {
+        border-color: #fff;
+        transform: translate(-6px, -6px);
+        box-shadow: 8px 8px 0 #fff;
+      }
+      h3 {
+        font-size: 1rem;
+        margin-bottom: 10px;
+      }
+      footer {
+        border-top: 1px solid #ffffff26;
+        padding: 36px 5vw;
+        color: #999;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 20px;
+      }
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          animation: none !important;
+          transition: none !important;
+          scroll-behavior: auto !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="bg" aria-hidden="true"></canvas>
+    <nav>
+      <a class="brand" href="#top"><img src="logo.png" alt="" />RGN Dev</a
+      ><a href="https://rgnlabs.in">RGN Laboratory</a>
+    </nav>
+    <header id="top">
+      <div>
+        <h1>RGN Dev</h1>
+        <p>Programming, software engineering and developer productivity.</p>
+        <a class="btn" href="#code">Say hello in five languages</a>
+      </div>
+      <div class="orbit">
+        <b aria-hidden="true"><span>{</span><span>}</span></b
+        ><img id="logo" src="logo.png" alt="RGN Dev emblem" />
+      </div>
+    </header>
+    <section id="code">
+      <h2>Pick a language</h2>
+      <div class="tabs"></div>
+      <div class="editor">
+        <div class="bar" id="file"></div>
+        <pre><code id="out"></code></pre>
+      </div>
+    </section>
+    <section>
+      <h2>Areas of work</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>C, C++, Java, Python and JavaScript</h3>
+          <p>
+            Choosing the right language for each problem, from close to the
+            hardware to the browser.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Frontend and backend development</h3>
+          <p>Interfaces people use and the services behind them.</p>
+        </article>
+        <article class="card">
+          <h3>Software architecture and design patterns</h3>
+          <p>Structuring code so it stays understandable as it grows.</p>
+        </article>
+        <article class="card">
+          <h3>Compilers and programming languages</h3>
+          <p>Parsing, type systems and turning source into running programs.</p>
+        </article>
+        <article class="card">
+          <h3>Operating systems and systems programming</h3>
+          <p>Processes, memory, files and the layer everything runs on.</p>
+        </article>
+        <article class="card">
+          <h3>Developer tools and libraries</h3>
+          <p>Reusable code and tools that remove repetitive work.</p>
+        </article>
+        <article class="card">
+          <h3>Open-source software projects</h3>
+          <p>
+            Building in public.
+            <a href="https://github.com/RGN-Laboratory"
+              ><u>See RGN Laboratory on GitHub</u></a
+            >
+          </p>
+        </article>
+      </div>
+    </section>
+    <footer>
+      <span>© 2026 RGN Laboratory. All rights reserved.</span
+      ><a href="https://github.com/RGN-Laboratory">GitHub</a>
+    </footer>
+    <script>
+      const L = {
+        C: [
+          "main.c",
+          `#include <stdio.h>
+
+int main(void) {
+    printf("Hello from RGN\\n");
+    return 0;
+}`,
+        ],
+        "C++": [
+          "main.cpp",
+          `#include <iostream>
+
+int main() {
+    std::cout << "Hello from RGN\\n";
+}`,
+        ],
+        Java: [
+          "Main.java",
+          `public class Main {
+    public static void main(String[] args) {
+        System.out.println("Hello from RGN");
+    }
+}`,
+        ],
+        Python: [
+          "main.py",
+          `def main():
+    print("Hello from RGN")
+
+if __name__ == "__main__":
+    main()`,
+        ],
+        JavaScript: [
+          "main.js",
+          `const greet = name => \`Hello from \${name}\`;
+
+console.log(greet("RGN"));`,
+        ],
+      };
+      const $ = (s) => document.querySelector(s),
+        still = matchMedia("(prefers-reduced-motion:reduce)").matches,
+        tabs = $(".tabs");
+      let timer;
+      function show(k) {
+        clearInterval(timer);
+        [...tabs.children].forEach((b) =>
+          b.setAttribute("aria-pressed", b.textContent === k),
+        );
+        $("#file").textContent = L[k][0];
+        const s = L[k][1],
+          o = $("#out");
+        if (still) {
+          o.textContent = s;
+          return;
+        }
+        let i = 0;
+        timer = setInterval(() => {
+          i += 2;
+          o.textContent = s.slice(0, i) + (i < s.length ? "▌" : "");
+          if (i >= s.length) clearInterval(timer);
+        }, 18);
+      }
+      for (const k in L) {
+        const b = document.createElement("button");
+        b.className = "btn";
+        b.textContent = k;
+        b.onclick = () => show(k);
+        tabs.append(b);
+      }
+      show("C");
+      const cv = $("#bg"),
+        c = cv.getContext("2d");
+      let W,
+        H,
+        mx = 0;
+      const G = ["{ }", "</>", "( )", "[ ]", ";", "=>", "#", "&&", "01"];
+      const P = Array.from({ length: 45 }, (_, i) => ({
+        x: Math.random(),
+        y: Math.random(),
+        z: 0.3 + Math.random(),
+        g: G[i % G.length],
+      }));
+      function draw(t) {
+        c.clearRect(0, 0, W, H);
+        for (const p of P) {
+          c.font = `${p.z * 22}px monospace`;
+          c.fillStyle = `rgba(255,255,255,${p.z * 0.13})`;
+          c.fillText(
+            p.g,
+            p.x * W + mx * p.z * 55,
+            ((((p.y * H - t * p.z * 0.012 - scrollY * p.z * 0.35) % (H + 80)) +
+              H +
+              80) %
+              (H + 80)) -
+              30,
+          );
+        }
+        if (!still) requestAnimationFrame(draw);
+      }
+      function size() {
+        W = cv.width = innerWidth;
+        H = cv.height = innerHeight;
+        if (still) draw(0);
+      }
+      addEventListener("resize", size);
+      size();
+      if (!still) {
+        requestAnimationFrame(draw);
+        addEventListener("pointermove", (e) => {
+          mx = e.clientX / W - 0.5;
+          const my = e.clientY / H - 0.5;
+          $("#logo").style.transform =
+            `rotateY(${mx * 28}deg) rotateX(${-my * 28}deg)`;
+        });
+      }
+    </script>
+  </body>
+</html>
