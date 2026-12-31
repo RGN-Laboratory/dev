@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta name="description" content="Explore Problem from RGN Laboratory, including its research, tools, and resources for visitors." />
+    <meta name="robots" content="noindex, follow" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Problem | RGN Sheet</title>
+  <link rel="stylesheet" href="style.css">
+<!-- Google Analytics 4 - RGN Laboratory -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ENH3Y7BDR1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ENH3Y7BDR1');
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4842078628858594"
+     crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <main>
+    <a href="./" class="px">RGN Sheet</a>
+    <div id="out">Loading…</div>
+  </main>
+
+  <script src="problems.js"></script>
+  <script src="common.js"></script>
+  <script>
+    const NAMES = {
+      cpp: "C++",
+      java: "Java",
+      python: "Python",
+      javascript: "JavaScript",
+      typescript: "TypeScript",
+      rust: "Rust",
+      go: "Go"
+    };
+
+    const out = $("#out");
+
+    function add(...nodes) {
+      out.append(...nodes);
+    }
+
+    function section(name, body) {
+      if (body) {
+        add(el("h2", name), el("p", body, "text"));
+      }
+    }
+
+    function listSection(name, items) {
+      if (!items?.length) {
+        return;
+      }
+
+      const list = el("ul", null, "detail-list");
+
+      items.forEach((item) => {
+        list.append(el("li", item));
+      });
+
+      add(el("h2", name), list);
+    }
+
+    function renderAlgorithm(algorithm) {
+      if (!algorithm?.length) {
+        return;
+      }
+
+      add(el("h2", "Algorithm"));
+
+      if (algorithm.every((item) => typeof item === "string")) {
+        const list = el("ol", null, "algorithm-list");
+        algorithm.forEach((item) => list.append(el("li", item)));
+        add(list);
+        return;
+      }
+
+      algorithm.forEach((step) => {
+        if (typeof step === "string") {
+          add(el("p", step));
+          return;
+        }
+
+        const heading = step.step
+          ? `${step.step}. ${step.title || "Step"}`
+          : step.title;
+        const block = el("div", null, "algorithm-step");
+
+        if (heading) {
+          block.append(el("h3", heading));
+        }
+        if (step.details) {
+          block.append(el("p", step.details, "text"));
+        }
+        if (step.formula) {
+          block.append(el("pre", step.formula));
+        }
+        if (step.complexity) {
+          block.append(el("p", step.complexity));
+        }
+
+        add(block);
+      });
+    }
+
+    function renderRichAlgorithm(algorithm) {
+      if (!algorithm) {
+        return;
+      }
+
+      if (Array.isArray(algorithm) || typeof algorithm !== "object") {
+        renderAlgorithm(algorithm);
+        return;
+      }
+
+      add(el("h2", "Algorithm"));
+
+      if (algorithm.name) {
+        add(el("h3", algorithm.name));
+      }
+      if (algorithm.intuition) {
+        add(el("p", algorithm.intuition, "text"));
+      }
+      if (algorithm.steps?.length) {
+        add(el("h3", "Steps"));
+        const steps = el("ol", null, "algorithm-list");
+        algorithm.steps.forEach((step) => {
+          if (typeof step === "string") {
+            steps.append(el("li", step));
+          } else {
+            const item = el("li");
+            item.append(
+              el(
+                "span",
+                step.title
+                  ? `${step.step ? step.step + ". " : ""}${step.title}`
+                  : String(step.step || "")
+              )
+            );
+            if (step.details) {
+              item.append(el("p", step.details, "text"));
+            }
+            if (step.formula) {
+              item.append(el("pre", step.formula));
+            }
+            steps.append(item);
+          }
+        });
+        add(steps);
+      }
+      if (algorithm.pseudocode) {
+        add(el("h3", "Pseudocode"));
+
+        if (typeof algorithm.pseudocode === "string") {
+          add(el("pre", algorithm.pseudocode));
+        } else if (Array.isArray(algorithm.pseudocode)) {
+          add(el("pre", algorithm.pseudocode.join("\n")));
+        } else if (typeof algorithm.pseudocode === "object") {
+          Object.entries(algorithm.pseudocode).forEach(([name, lines]) => {
+            add(el("h4", name));
+
+            if (Array.isArray(lines)) {
+              add(el("pre", lines.join("\n")));
+            } else if (typeof lines === "string") {
+              add(el("pre", lines));
+            } else {
+              add(el("pre", JSON.stringify(lines, null, 2)));
+            }
+          });
+        } else {
+          add(el("pre", String(algorithm.pseudocode)));
+        }
+      }
+      if (algorithm.loopInvariant) {
+        add(el("h3", "Loop invariant"));
+        add(el("p", algorithm.loopInvariant, "text"));
+      }
+      if (algorithm.correctnessProof) {
+        add(el("h3", "Correctness"));
+        add(el("p", algorithm.correctnessProof, "text"));
+      }
+      if (algorithm.workedExample) {
+        const example = algorithm.workedExample;
+        add(el("h3", "Worked example"));
+
+        if (example.input) {
+          add(
+            el(
+              "pre",
+              typeof example.input === "string"
+                ? example.input
+                : JSON.stringify(example.input, null, 2)
+            )
+          );
+        }
+        if (example.doubledArray) {
+          add(el("p", "Doubled array: " + example.doubledArray.join(", ")));
+        }
+        if (example.windowChecks?.length) {
+          const table = el("table", null, "worked-example-table");
+          const head = el("thead");
+          const headerRow = el("tr");
+          Object.keys(example.windowChecks[0]).forEach((key) => {
+            headerRow.append(el("th", key));
+          });
+          head.append(headerRow);
+          table.append(head);
+
+          const body = el("tbody");
+          example.windowChecks.forEach((check) => {
+            const row = el("tr");
+            Object.values(check).forEach((value) => {
+              row.append(
+                el(
+                  "td",
+                  Array.isArray(value) ? value.join(", ") : String(value)
+                )
+              );
+            });
+            body.append(row);
+          });
+          table.append(body);
+          add(table);
+        }
+        if (example.explanation) {
+          add(el("p", example.explanation, "text"));
+        }
+        if (example.output !== undefined) {
+          add(el("p", "Output: " + example.output));
+        }
+        if (example.result) {
+          add(el("p", example.result, "text"));
+        }
+      }
+    }
+
+    function renderComplexity(complexity) {
+      if (!complexity) {
+        return;
+      }
+
+      if (typeof complexity === "string") {
+        section("Complexity", complexity);
+        return;
+      }
+
+      const entries = [
+        ["Time", complexity.time],
+        ["Space", complexity.space],
+        ["Auxiliary space", complexity.auxiliarySpace],
+        ["Preprocessing", complexity.preprocessing],
+        ["Per query", complexity.perQuery]
+      ].filter(([, value]) => value);
+
+      if (!entries.length) {
+        return;
+      }
+
+      const list = el("dl", null, "complexity-list");
+
+      entries.forEach(([label, value]) => {
+        list.append(el("dt", label), el("dd", value));
+      });
+
+      add(el("h2", "Complexity"), list);
+    }
+
+    function highlightCode(source, language) {
+      const keywordSets = {
+        cpp: "alignas alignof asm auto break case catch class const constexpr const_cast continue decltype default delete do double else enum explicit extern false for friend goto if inline mutable namespace new noexcept nullptr operator private protected public register reinterpret_cast requires return sizeof static static_assert static_cast struct switch template this throw true try typedef typename union unsigned using virtual volatile while",
+        java: "abstract assert boolean break byte case catch char class const continue default do double else enum extends final finally float for goto if implements import instanceof int interface long native new package private protected public return short static strictfp super switch synchronized this throw throws transient true try void volatile while false",
+        python: "and as assert async await break case class continue def del elif else except finally for from global if import in is lambda match nonlocal not or pass raise return try true false none while with yield",
+        javascript: "async await break case catch class const continue debugger default delete do else export extends false finally for function get if import in instanceof let new of return set static super switch this throw true try typeof undefined var void while with yield",
+        typescript: "abstract any async await boolean break case catch class const continue debugger declare default delete do else enum export extends false finally for from function get if implements import in infer instanceof interface keyof let module namespace never new null number of package private protected public readonly require return set static string super switch symbol this throw true try type typeof undefined unknown var void while with yield",
+        rust: "as async await break const continue crate dyn else enum extern false fn for if impl in let loop match mod move mut pub ref return self Self static struct super trait true type unsafe use where while",
+        go: "break case chan const continue default defer else fallthrough for func go goto if import interface map package range return select struct switch type var true false nil"
+      };
+
+      const typeWords =
+        "bool byte char double float int long short string void i8 i16 i32 i64 i128 u8 u16 u32 u64 u128 usize isize f32 f64 char str vector array map pair";
+
+      const keywords = new Set(
+        (keywordSets[language] || "").split(/\s+/).filter(Boolean)
+      );
+      const types = new Set(typeWords.split(/\s+/));
+
+      const escapeHtml = (text) =>
+        text
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+
+      const tokenPattern =
+        /(\/\/.*|\/\*[\s\S]*?\*\/|#.*$|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|`(?:\\.|[^`\\])*`|\b(?:0[xob])?[0-9][0-9_a-f]*(?:\.[0-9]+)?\b|\b[A-Za-z_][A-Za-z0-9_]*\b)/gm;
+
+      let result = "";
+      let lastIndex = 0;
+
+      for (const match of source.matchAll(tokenPattern)) {
+        const start = match.index;
+        result += escapeHtml(source.slice(lastIndex, start));
+
+        const token = match[0];
+        let cssClass = "";
+
+        if (
+          token.startsWith("//") ||
+          token.startsWith("/*") ||
+          token.startsWith("#")
+        ) {
+          cssClass = "tok-comment";
+        } else if (
+          token.startsWith('"') ||
+          token.startsWith("'") ||
+          token.startsWith("`")
+        ) {
+          cssClass = "tok-string";
+        } else if (/^[0-9]/.test(token)) {
+          cssClass = "tok-number";
+        } else if (keywords.has(token)) {
+          cssClass = "tok-keyword";
+        } else if (types.has(token)) {
+          cssClass = "tok-type";
+        } else {
+          cssClass =
+            source.slice(start + token.length).trimStart().startsWith("(")
+              ? "tok-function"
+              : "tok-name";
+        }
+
+        result += `<span class="${cssClass}">${escapeHtml(token)}</span>`;
+        lastIndex = start + token.length;
+      }
+
+      result += escapeHtml(source.slice(lastIndex));
+      return result;
+    }
+
+    loadData()
+      .then((all) => {
+        const id = new URLSearchParams(location.search).get("id");
+        const problem = all.find((item) => String(item.id) === id);
+
+        if (!problem) {
+          out.textContent =
+            "No problem with this id. Go back to the sheet and pick a row.";
+          return;
+        }
+
+        const details = problem.problem || {};
+        const statement =
+          problem.statement ||
+          details.statement ||
+          "";
+        const inputFormat =
+          problem.inputFormat ||
+          details.inputFormat ||
+          "";
+        const outputFormat =
+          problem.outputFormat ||
+          details.outputFormat ||
+          "";
+        const constraints =
+          problem.constraints ||
+          details.constraints ||
+          [];
+
+        document.title = problem.title + " | RGN Sheet";
+        out.replaceChildren();
+
+        add(
+          el("h1", problem.title, "title in"),
+          el(
+            "p",
+            [
+              problem.stage,
+              problem.topic,
+              problem.subtopic,
+              problem.difficulty,
+              problem.rating && "rating " + problem.rating
+            ]
+              .filter(Boolean)
+              .join(", ")
+          )
+        );
+
+        const mark = el("label", null, "mark");
+        mark.append(tickBox(problem.id, "Finished"), "Finished");
+        add(mark);
+
+        if (!statement) {
+          section(
+            "Statement coming soon",
+            "The full problem statement has not been added yet."
+          );
+        }
+
+        section("Problem statement", statement);
+        section("Input", inputFormat);
+        section("Output", outputFormat);
+
+        listSection(
+          "Constraints",
+          Array.isArray(constraints)
+            ? constraints
+            : constraints
+              ? [constraints]
+              : []
+        );
+
+        renderRichAlgorithm(problem.algorithm);
+        renderComplexity(problem.complexity);
+        listSection("Important notes", problem.importantNotes);
+
+        if (problem.samples?.length) {
+          add(el("h2", "Sample test cases"));
+
+          problem.samples.forEach((sample) => {
+            const row = el("div", null, "io");
+
+            for (const key of ["input", "output"]) {
+              const sampleBlock = el("div");
+              sampleBlock.append(
+                el("b", key === "input" ? "Input" : "Output"),
+                el("pre", sample[key])
+              );
+              row.append(sampleBlock);
+            }
+
+            add(row);
+
+            if (sample.explanation) {
+              add(el("p", sample.explanation));
+            }
+          });
+        }
+
+        const languages = Object.keys(problem.code || {});
+
+        if (!languages.length) {
+          return;
+        }
+
+        const tabs = el("div", null, "tabs");
+        const code = el("pre");
+        const copy = el("button", "Copy code");
+
+        languages.forEach((language, index) => {
+          const button = el("button", NAMES[language] || language);
+
+          button.onclick = () => {
+            [...tabs.children].forEach((tab) =>
+              tab.classList.toggle("on", tab === button)
+            );
+
+            code.innerHTML =
+              "<code>" +
+              highlightCode(problem.code[language], language) +
+              "</code>";
+            copy.textContent = "Copy code";
+            code.classList.remove("in");
+            code.offsetWidth;
+            code.classList.add("in");
+          };
+
+          tabs.append(button);
+
+          if (index === 0) {
+            button.click();
+          }
+        });
+
+        copy.onclick = () =>
+          navigator.clipboard
+            .writeText(code.textContent)
+            .then(
+              () => (copy.textContent = "Copied"),
+              () => (copy.textContent = "Select the code to copy")
+            );
+
+        add(el("h2", "Implementation"), tabs, code, el("p"), copy);
+      })
+      .catch(loadError);
+  </script>
+</body>
+
+</html>

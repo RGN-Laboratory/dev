@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <link rel="canonical" href="https://dev.rgnlabs.in/Competitive%20Programming%20Sheet/" />
+    <meta name="description" content="The Ultimate DSA Sheet: from basics to advanced, designed to make you an expert in problem solving and interviews. Practice tough, modern questions..." />
+    <meta name="robots" content="index, follow" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RGN Competitive Programming Sheet</title>
+  <link rel="stylesheet" href="style.css">
+<!-- Google Analytics 4 - RGN Laboratory -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ENH3Y7BDR1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ENH3Y7BDR1');
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4842078628858594"
+     crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <header>
+    <canvas aria-hidden="true"></canvas>
+    <div>
+      <h1>RGN Competitive Programming Sheet</h1>
+      <p class="intro">
+        The Ultimate DSA Sheet: from basics to advanced, designed to make you an
+        expert in problem solving and interviews. Practice tough, modern questions
+        that many sheets miss. For mastering DSA, no courses or videos required, just practice.
+      </p>
+      <p id="count">Loading…</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="views" role="group" aria-label="View">
+      <button id="view-list">List</button>
+      <button id="view-cats">Categories</button>
+    </div>
+
+    <div class="tools">
+      <input id="q" type="search" placeholder="Search pattern or topic" aria-label="Search">
+      <select id="stage" aria-label="Stage">
+        <option value="">All stages</option>
+      </select>
+    </div>
+
+    <div id="crumb" hidden>
+      <a href="#categories">All categories</a>
+      <h2 id="cat-name"></h2>
+    </div>
+
+    <div id="list"></div>
+
+    <div class="pager">
+      <button id="prev">Previous</button>
+      <span id="page"></span>
+      <button id="next">Next</button>
+    </div>
+    <p><a href="../">Back to RGN Dev</a></p>
+  </main>
+
+  <script src="problems.js"></script>
+  <script src="common.js"></script>
+  <script>
+    const LV = ["Beginner", "Intermediate", "Advanced", "Expert"];
+    const SIZE = 50;
+
+    let all = [];
+    let shown = [];
+    let page = 0;
+
+    // The view lives in the address, so Back works and a category can be shared.
+    // "" = list, "#categories" = category index, "#category=Name" = one category.
+    function route() {
+      const hash = location.hash.slice(1);
+      let topic = null;
+
+      if (hash.startsWith("category=")) {
+        try {
+          topic = decodeURIComponent(hash.slice(9));
+        } catch {}
+      }
+
+      return { topic, index: hash === "categories" };
+    }
+
+    function drawCategories() {
+      const done = getDone();
+      const stages = new Map();
+
+      for (const problem of shown) {
+        if (!stages.has(problem.stage)) stages.set(problem.stage, new Map());
+        const topics = stages.get(problem.stage);
+        if (!topics.has(problem.topic)) topics.set(problem.topic, []);
+        topics.get(problem.topic).push(problem);
+      }
+
+      const nodes = [];
+
+      for (const [stage, topics] of stages) {
+        const grid = el("div", null, "cats");
+
+        for (const [topic, problems] of topics) {
+          const link = el("a", null, "cat");
+          const finished = problems.filter((p) => done.has(p.id)).length;
+          link.href = "#category=" + encodeURIComponent(topic);
+          link.append(
+            el("span", topic),
+            el("small", `${finished} of ${problems.length} finished`)
+          );
+          grid.append(link);
+        }
+
+        nodes.push(el("h2", stage), grid);
+      }
+
+      $("#list").replaceChildren(...nodes);
+    }
+
+    function draw() {
+      const { topic, index } = route();
+      $("#view-list").classList.toggle("on", !index && topic === null);
+      $("#view-cats").classList.toggle("on", index || topic !== null);
+      $("#view-list").setAttribute("aria-pressed", !index && topic === null);
+      $("#view-cats").setAttribute("aria-pressed", index || topic !== null);
+      $("#crumb").hidden = topic === null;
+      $("#cat-name").textContent = topic ?? "";
+      $(".pager").hidden = index;
+
+      if (index) {
+        drawCategories();
+        if (!shown.length) {
+          $("#list").append(
+            el("p", "No matches. Try a shorter search or choose All stages.")
+          );
+        }
+        count();
+        return;
+      }
+
+      const pages = Math.max(1, Math.ceil(shown.length / SIZE));
+
+      $("#list").replaceChildren(
+        ...shown
+          .slice(page * SIZE, (page + 1) * SIZE)
+          .map((problem) => {
+            const link = el("a", null, "row");
+            link.href = "problem?id=" + encodeURIComponent(problem.id);
+            link.target = "_blank";
+            link.rel = "noopener";
+
+            const details = el("span", problem.title);
+            details.append(
+              el("small", problem.topic + ", " + problem.difficulty)
+            );
+
+            const level = el("span", null, "lv");
+            level.title = problem.difficulty;
+
+            const levelCount = LV.indexOf(problem.difficulty) + 1;
+
+            for (let i = 0; i < 4; i++) {
+              level.append(el("i", null, i < levelCount ? "f" : ""));
+            }
+
+            link.append(el("span", "#" + problem.id), details, level);
+
+            const item = el("div", null, "item");
+            const box = tickBox(
+              problem.id,
+              "Finished: " + problem.title,
+              () => {
+                item.classList.toggle("done", box.checked);
+                count();
+              }
+            );
+
+            item.classList.toggle("done", box.checked);
+            item.append(box, link);
+            return item;
+          })
+      );
+
+      if (!shown.length) {
+        $("#list").append(
+          el("p", "No matches. Try a shorter search or choose All stages.")
+        );
+      }
+
+      $("#page").textContent = `Page ${page + 1} of ${pages}`;
+      $("#prev").disabled = page === 0;
+      $("#next").disabled = page >= pages - 1;
+      count();
+    }
+
+    function count() {
+      const done = getDone();
+      const finished = all.filter((problem) =>
+        done.has(problem.id)
+      ).length;
+
+      $("#count").textContent =
+        `${finished} of ${all.length} finished, ${shown.length} shown`;
+    }
+
+    addEventListener("storage", () => {
+      if (all.length) {
+        draw();
+      }
+    });
+
+    function filter() {
+      const query = $("#q").value.toLowerCase();
+      const stage = $("#stage").value;
+
+      const { topic } = route();
+
+      shown = all.filter((problem) => {
+        const searchableText =
+          problem.title + " " +
+          problem.topic + " " +
+          problem.subtopic;
+
+        return (
+          (topic === null || problem.topic === topic) &&
+          (!stage || problem.stage === stage) &&
+          searchableText.toLowerCase().includes(query)
+        );
+      });
+
+      page = 0;
+      draw();
+    }
+
+    loadData()
+      .then((data) => {
+        all = data;
+
+        [...new Set(data.map((problem) => problem.stage))].forEach((stage) => {
+          $("#stage").append(new Option(stage, stage));
+        });
+
+        $("#q").oninput = filter;
+        $("#stage").onchange = filter;
+        $("#view-list").onclick = () => (location.hash = "");
+        $("#view-cats").onclick = () => (location.hash = "categories");
+        addEventListener("hashchange", () => {
+          // A search typed to find a category should not hide its problems.
+          if (route().topic !== null) {
+            $("#q").value = "";
+            $("#stage").value = "";
+          }
+          filter();
+          if (route().topic !== null) $(".views").scrollIntoView();
+        });
+        filter();
+      })
+      .catch(loadError);
+
+    for (const [selector, step] of [["#prev", -1], ["#next", 1]]) {
+      $(selector).onclick = () => {
+        page += step;
+        draw();
+        $(".tools").scrollIntoView();
+      };
+    }
+
+    // Breadth-first search flooding a random maze.
+    // Click the header to start a search from a specific cell.
+    const canvas = $("header canvas");
+    const context = canvas.getContext("2d");
+    const CELL_SIZE = 16;
+    const reducedMotion = matchMedia(
+      "(prefers-reduced-motion:reduce)"
+    ).matches;
+
+    let canvasWidth;
+    let canvasHeight;
+    let walls;
+    let distance;
+    let frontier;
+    let time;
+
+    function start(from) {
+      walls = Array.from(
+        { length: canvasWidth * canvasHeight },
+        () => Math.random() < 0.27
+      );
+
+      const startCell =
+        from ?? (Math.random() * canvasWidth * canvasHeight | 0);
+
+      walls[startCell] = false;
+      distance = Array(canvasWidth * canvasHeight).fill(-1);
+      distance[startCell] = 0;
+      frontier = [startCell];
+      time = 0;
+      paint();
+    }
+
+    function paint() {
+      context.clearRect(0, 0, canvas.width, canvas.height);
+
+      for (let i = 0; i < canvasWidth * canvasHeight; i++) {
+        const x = (i % canvasWidth) * CELL_SIZE;
+        const y = (Math.floor(i / canvasWidth)) * CELL_SIZE;
+        const age = time - distance[i];
+
+        if (walls[i]) {
+          context.fillStyle = "#2a2a2a";
+          context.fillRect(x, y, CELL_SIZE - 1, CELL_SIZE - 1);
+        } else if (distance[i] >= 0) {
+          const value = Math.max(55, 255 - age * 22);
+          context.fillStyle = `rgb(${value}, ${value}, ${value})`;
+
+          const margin = age ? 5 : 1;
+          context.fillRect(
+            x + margin,
+            y + margin,
+            CELL_SIZE - 2 * margin,
+            CELL_SIZE - 2 * margin
+          );
+        }
+      }
+    }
+
+    function step() {
+      time++;
+      const next = [];
+
+      for (const index of frontier) {
+        const x = index % canvasWidth;
+        const y = Math.floor(index / canvasWidth);
+
+        for (const [offsetX, offsetY] of [
+          [1, 0],
+          [-1, 0],
+          [0, 1],
+          [0, -1]
+        ]) {
+          const nextX = x + offsetX;
+          const nextY = y + offsetY;
+          const nextIndex = nextY * canvasWidth + nextX;
+
+          if (
+            nextX >= 0 &&
+            nextY >= 0 &&
+            nextX < canvasWidth &&
+            nextY < canvasHeight &&
+            !walls[nextIndex] &&
+            distance[nextIndex] < 0
+          ) {
+            distance[nextIndex] = time;
+            next.push(nextIndex);
+          }
+        }
+      }
+
+      frontier = next;
+      paint();
+
+      if (
+        !frontier.length &&
+        time > Math.max(...distance) + 30
+      ) {
+        start();
+      }
+    }
+
+    function size() {
+      canvas.width = canvas.clientWidth;
+      canvas.height = canvas.clientHeight;
+      canvasWidth = Math.ceil(canvas.width / CELL_SIZE);
+      canvasHeight = Math.ceil(canvas.height / CELL_SIZE);
+
+      start();
+
+      if (reducedMotion) {
+        for (let i = 0; i < 20; i++) {
+          step();
+        }
+      }
+    }
+
+    canvas.onpointerdown = (event) => {
+      const startIndex =
+        (event.offsetY / CELL_SIZE | 0) * canvasWidth +
+        (event.offsetX / CELL_SIZE | 0);
+
+      start(startIndex);
+
+      if (reducedMotion) {
+        for (let i = 0; i < 20; i++) {
+          step();
+        }
+      }
+    };
+
+    onresize = size;
+    size();
+
+    if (!reducedMotion) {
+      setInterval(step, 70);
+    }
+  </script>
+</body>
+
+</html>
