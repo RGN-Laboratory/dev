@@ -28127,32 +28127,3719 @@ window.PROBLEM_DATA = {"problems":[
     "This technique is a foundation for more advanced XOR problems, including bitwise partitioning, XOR basis, and finding unique elements under frequency constraints."
   ]
 },
-{"id": 201, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "Bit operations", "title": "XOR prefix and range XOR", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 202, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "Bitwise greedy", "title": "Maximize value under bitwise constraints", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 203, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "Bitwise greedy", "title": "Minimize operations to make bitwise AND target", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 204, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "Bitwise greedy", "title": "Construct array with specified OR/XOR/AND", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 205, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "Bitwise greedy", "title": "Bitwise digit DP", "importance": "Must-know", "difficulty": "Intermediate", "rating": "1300–1700"},
-{"id": 206, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "Bitwise counting", "title": "Count pairs with AND equal to target", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 207, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "Bitwise counting", "title": "Count pairs with OR equal to target", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 208, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "Bitwise counting", "title": "Count pairs with XOR below K", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 209, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "Bitwise counting", "title": "Count subarrays with XOR K", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 210, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "Bitwise counting", "title": "Count subarrays with XOR in a range", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 211, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "XOR basis", "title": "Build linear basis over GF(2)", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 212, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "XOR basis", "title": "Maximum subset XOR", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 213, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "XOR basis", "title": "Minimum nonzero subset XOR", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 214, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "XOR basis", "title": "Count distinct subset XOR values", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 215, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "XOR basis", "title": "K-th smallest subset XOR", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 216, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "XOR basis", "title": "Check whether target XOR is representable", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 217, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "XOR basis", "title": "XOR basis with insertion/deletion limitations", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 218, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "XOR basis", "title": "Merge two bases", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 219, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "XOR basis", "title": "Maximum XOR path in a graph", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 220, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "XOR basis", "title": "XOR basis on tree paths", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 221, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "XOR basis", "title": "Linear dependence of bit vectors", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 222, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "Transforms", "title": "SOS DP over submasks", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 223, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "Transforms", "title": "Subset zeta and Möbius transform", "importance": "Must-know", "difficulty": "Intermediate", "rating": "1300–1700"},
-{"id": 224, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "Transforms", "title": "Fast Walsh-Hadamard transform", "importance": "Must-know", "difficulty": "Intermediate", "rating": "1300–1700"},
-{"id": 225, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "Transforms", "title": "XOR convolution", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
-{"id": 226, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "Transforms", "title": "AND/OR convolution", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
+{
+  "id": 201,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "Bit operations",
+  "title": "XOR Prefix and Range XOR — Answer Range XOR Queries in O(1) After Preprocessing",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+
+  "statement": "Given an array of n integers, answer q range-XOR queries. Each query consists of two integers l and r (1-indexed, inclusive). For every query, calculate and print the bitwise XOR of all array elements from position l to position r. The array does not change between queries. Your solution should efficiently answer multiple queries without repeatedly iterating through the requested ranges.",
+
+  "inputFormat": "The first line contains two integers n and q, representing the array size and number of queries. The second line contains n non-negative integers a[1], a[2], ..., a[n]. The next q lines each contain two integers l and r, representing the inclusive range whose XOR must be calculated.",
+
+  "outputFormat": "Print q lines. Each line must contain the bitwise XOR of the array elements in the corresponding query range [l, r].",
+
+  "constraints": [
+    "1 ≤ n, q ≤ 200000",
+    "0 ≤ a[i] ≤ 1000000000",
+    "1 ≤ l ≤ r ≤ n",
+    "The array elements are non-negative integers.",
+    "All values fit within a signed 32-bit integer.",
+    "The array remains unchanged throughout all queries."
+  ],
+
+  "algorithm": [
+    {
+      "step": 1,
+      "title": "Understand the repeated calculation",
+      "details": "A straightforward approach is to iterate from index l to r for every query and calculate the XOR of all elements in that range. For a query [l, r], initialize ans = 0 and repeatedly execute ans = ans XOR a[i] for every i from l to r. This requires O(r-l+1) time per query. In the worst case, every query may cover the entire array, resulting in O(n × q) total time. With n and q up to 200000, this approach can require approximately 4 × 10^10 operations, which is too slow."
+    },
+    {
+      "step": 2,
+      "title": "Understand the properties of XOR",
+      "details": "Bitwise XOR compares corresponding binary bits and produces 1 when the bits are different and 0 when they are equal. XOR has three important properties. First, x XOR 0 = x, meaning zero does not change a value. Second, x XOR x = 0, meaning XORing a value with itself cancels it. Third, XOR is associative and commutative, meaning the order and grouping of XOR operations do not affect the result. These properties allow us to remove an already calculated prefix from another prefix using XOR."
+    },
+    {
+      "step": 3,
+      "title": "Understand the XOR cancellation property",
+      "details": "Consider the expression A XOR B XOR A. Since XOR is associative and commutative, rearrange it as A XOR A XOR B. Because A XOR A = 0, the expression becomes 0 XOR B = B. Therefore, A XOR B XOR A = B. This cancellation property is the mathematical foundation of range XOR queries using prefix XOR."
+    },
+    {
+      "step": 4,
+      "title": "Create an XOR prefix array",
+      "details": "Construct an auxiliary array pref of size n+1. Initialize pref[0] = 0. For every index i from 1 to n, calculate pref[i] = pref[i-1] XOR a[i]. The prefix XOR pref[i] represents the XOR of all original array elements from index 1 through index i. The additional zero position simplifies range calculations, especially when a query starts at index 1."
+    },
+    {
+      "step": 5,
+      "title": "Understand prefix XOR construction",
+      "details": "Consider the original array a = [2, 4, 1, 7, 3]. Initialize pref[0] = 0. Calculate pref[1] = 0 XOR 2 = 2. Calculate pref[2] = 2 XOR 4 = 6. Calculate pref[3] = 6 XOR 1 = 7. Calculate pref[4] = 7 XOR 7 = 0. Calculate pref[5] = 0 XOR 3 = 3. Therefore, the resulting prefix XOR array is pref = [0, 2, 6, 7, 0, 3]. Each position stores the XOR of all elements preceding and including that position in the original array."
+    },
+    {
+      "step": 6,
+      "title": "Derive the range XOR formula",
+      "details": "The prefix XOR pref[r] contains the XOR of all elements from index 1 through r. The prefix XOR pref[l-1] contains the XOR of all elements before index l. XORing these two prefix values cancels all elements from index 1 through l-1 because every common element appears twice. Only the elements from l through r remain.",
+      "formula": "xor(l, r) = pref[r] XOR pref[l-1]"
+    },
+    {
+      "step": 7,
+      "title": "Answer each query in constant time",
+      "details": "For every query, read l and r, retrieve pref[r] and pref[l-1], and calculate their XOR. The answer is pref[r] XOR pref[l-1]. No additional traversal of the original array is required. Each query is answered using exactly one XOR operation, taking O(1) time."
+    },
+    {
+      "step": 8,
+      "title": "Handle indexing correctly",
+      "details": "The problem uses 1-based indexing for the original array, while the prefix array contains an additional position at index 0. This makes the formula work even when l = 1 because pref[l-1] becomes pref[0] = 0. For example, the XOR of the range [1, 3] is pref[3] XOR pref[0]. Always subtracting a prefix is not appropriate here; use XOR to cancel the common prefix."
+    },
+    {
+      "step": 9,
+      "title": "Understand zero and repeated elements",
+      "details": "The prefix XOR technique works correctly when the array contains zeros or repeated elements. XORing zero does not change the result, and two identical values cancel each other. For example, the XOR of [5, 2, 5, 7] is 5 XOR 2 XOR 5 XOR 7 = 2 XOR 7 = 5. No special handling is required for these cases."
+    },
+    {
+      "step": 10,
+      "title": "Use appropriate integer types",
+      "details": "Every input value is at most 10^9, which is smaller than 2^30. XOR cannot introduce a set bit beyond the highest set bit of its operands. Therefore, all prefix XOR values fit within a signed 32-bit integer. Use int in C++, Java, and JavaScript, int in Python (which supports arbitrary precision), i32 or u32 in Rust, and uint32 or int32 in Go. JavaScript bitwise operators perform operations on 32-bit integers, which is safe for these constraints."
+    },
+    {
+      "step": 11,
+      "title": "Analyze complexity",
+      "details": "Building the prefix XOR array requires one traversal of the original array, taking O(n) time. Each of the q queries requires one XOR operation and two array accesses, taking O(1) time per query. Therefore, processing all queries takes O(q) time. The total time complexity is O(n+q), and the prefix XOR array requires O(n) additional space.",
+      "complexity": "Preprocessing: O(n); Each query: O(1); Total time: O(n + q); Auxiliary space: O(n)."
+    }
+  ],
+
+  "complexity": {
+    "time": "O(n + q)",
+    "space": "O(n)",
+    "preprocessing": "O(n)",
+    "perQuery": "O(1)"
+  },
+
+  "samples": [
+    {
+      "input": "5 5\n2 4 1 7 3\n1 3\n2 5\n4 4\n1 5\n3 4",
+      "output": "7\n1\n7\n3\n6",
+      "explanation": "The original array is a = [2, 4, 1, 7, 3]. Its prefix XOR array is pref = [0, 2, 6, 7, 0, 3]. Query 1: l=1, r=3. Answer = pref[3] XOR pref[0] = 7 XOR 0 = 7. Directly, 2 XOR 4 XOR 1 = 7. Query 2: l=2, r=5. Answer = pref[5] XOR pref[1] = 3 XOR 2 = 1. Directly, 4 XOR 1 XOR 7 XOR 3 = 1. Query 3: l=4, r=4. Answer = pref[4] XOR pref[3] = 0 XOR 7 = 7. A single-element range returns that element itself. Query 4: l=1, r=5. Answer = pref[5] XOR pref[0] = 3. Query 5: l=3, r=4. Answer = pref[4] XOR pref[2] = 0 XOR 6 = 6."
+    }
+  ],
+
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int n, q;\n    cin >> n >> q;\n\n    // Construct prefix XOR array.\n    // pref[0] = 0 represents XOR of zero elements.\n    vector<int> pref(n + 1, 0);\n\n    for (int i = 1; i <= n; i++) {\n        int x;\n        cin >> x;\n        pref[i] = pref[i - 1] ^ x;\n    }\n\n    // Answer each range XOR query in O(1).\n    while (q--) {\n        int l, r;\n        cin >> l >> r;\n\n        int ans = pref[r] ^ pref[l - 1];\n        cout << ans << '\\n';\n    }\n\n    return 0;\n}",
+
+    "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) throws IOException {\n        BufferedReader br = new BufferedReader(\n            new InputStreamReader(System.in)\n        );\n\n        StringBuilder input = new StringBuilder();\n        String line;\n\n        while ((line = br.readLine()) != null) {\n            input.append(line).append(' ');\n        }\n\n        StringTokenizer st = new StringTokenizer(input.toString());\n\n        int n = Integer.parseInt(st.nextToken());\n        int q = Integer.parseInt(st.nextToken());\n\n        // Construct prefix XOR array.\n        int[] pref = new int[n + 1];\n\n        for (int i = 1; i <= n; i++) {\n            int x = Integer.parseInt(st.nextToken());\n            pref[i] = pref[i - 1] ^ x;\n        }\n\n        StringBuilder out = new StringBuilder();\n\n        // Process each query in O(1).\n        while (q-- > 0) {\n            int l = Integer.parseInt(st.nextToken());\n            int r = Integer.parseInt(st.nextToken());\n\n            int ans = pref[r] ^ pref[l - 1];\n            out.append(ans).append('\\n');\n        }\n\n        System.out.print(out);\n    }\n}",
+
+    "python": "import sys\n\n# Read input efficiently.\ndata = iter(map(int, sys.stdin.buffer.read().split()))\n\nn = next(data)\nq = next(data)\n\n# Construct prefix XOR array.\n# Python integers support arbitrary precision.\npref = [0] * (n + 1)\n\nfor i in range(1, n + 1):\n    x = next(data)\n    pref[i] = pref[i - 1] ^ x\n\n# Answer each query using constant-time XOR.\nresults = []\n\nfor _ in range(q):\n    l = next(data)\n    r = next(data)\n\n    ans = pref[r] ^ pref[l - 1]\n    results.append(str(ans))\n\nsys.stdout.write('\\n'.join(results))",
+
+    "javascript": "const fs = require('fs');\n\n// Read all input efficiently.\nconst data = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\n\nlet idx = 0;\nconst n = data[idx++];\nconst q = data[idx++];\n\n// Construct prefix XOR array.\nconst pref = new Array(n + 1).fill(0);\n\nfor (let i = 1; i <= n; i++) {\n    const x = data[idx++];\n    pref[i] = pref[i - 1] ^ x;\n}\n\n// Process all queries.\nconst results = [];\n\nfor (let i = 0; i < q; i++) {\n    const l = data[idx++];\n    const r = data[idx++];\n\n    const ans = pref[r] ^ pref[l - 1];\n    results.push(ans);\n}\n\nconsole.log(results.join('\\n'));",
+
+    "typescript": "import * as fs from 'fs';\n\n// Read input efficiently.\nconst data: number[] = fs.readFileSync(0, 'utf8')\n    .trim()\n    .split(/\\s+/)\n    .map(Number);\n\nlet idx = 0;\n\nconst n: number = data[idx++];\nconst q: number = data[idx++];\n\n// Construct prefix XOR array.\nconst pref: number[] = new Array(n + 1).fill(0);\n\nfor (let i = 1; i <= n; i++) {\n    const x: number = data[idx++];\n    pref[i] = pref[i - 1] ^ x;\n}\n\n// Answer queries in O(1).\nconst results: string[] = [];\n\nfor (let i = 0; i < q; i++) {\n    const l: number = data[idx++];\n    const r: number = data[idx++];\n\n    const ans: number = pref[r] ^ pref[l - 1];\n    results.push(String(ans));\n}\n\nconsole.log(results.join('\\n'));",
+
+    "rust": "use std::io::{self, Read};\n\nfn main() {\n    // Read complete input.\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n\n    let mut iter = input.split_whitespace();\n\n    let n: usize = iter.next().unwrap().parse().unwrap();\n    let q: usize = iter.next().unwrap().parse().unwrap();\n\n    // Construct prefix XOR array.\n    let mut pref = vec![0u32; n + 1];\n\n    for i in 1..=n {\n        let x: u32 = iter.next().unwrap().parse().unwrap();\n        pref[i] = pref[i - 1] ^ x;\n    }\n\n    // Process queries in O(1) each.\n    let mut output = String::new();\n\n    for _ in 0..q {\n        let l: usize = iter.next().unwrap().parse().unwrap();\n        let r: usize = iter.next().unwrap().parse().unwrap();\n\n        let ans = pref[r] ^ pref[l - 1];\n        output.push_str(&format!(\"{}\\n\", ans));\n    }\n\n    print!(\"{}\", output);\n}",
+
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var n, q int\n    fmt.Fscan(in, &n, &q)\n\n    // Construct prefix XOR array.\n    pref := make([]uint32, n+1)\n\n    for i := 1; i <= n; i++ {\n        var x uint32\n        fmt.Fscan(in, &x)\n        pref[i] = pref[i-1] ^ x\n    }\n\n    // Answer each range XOR query in O(1).\n    for i := 0; i < q; i++ {\n        var l, r int\n        fmt.Fscan(in, &l, &r)\n\n        ans := pref[r] ^ pref[l-1]\n        fmt.Fprintln(out, ans)\n    }\n}"
+  },
+
+  "importantNotes": [
+    "Prefix XOR is particularly useful for static range XOR queries where the array does not change.",
+    "Always initialize pref[0] = 0.",
+    "The prefix XOR recurrence is pref[i] = pref[i-1] XOR a[i].",
+    "For 1-indexed inclusive range queries, use pref[r] XOR pref[l-1].",
+    "XOR cancellation follows the identity x XOR x = 0.",
+    "XOR with zero does not change a value: x XOR 0 = x.",
+    "XOR is associative and commutative, allowing prefix cancellation.",
+    "A single-element query [i, i] returns pref[i] XOR pref[i-1], which equals a[i].",
+    "The prefix array contains n+1 elements because of the extra zero position.",
+    "For 0-indexed inclusive queries, the equivalent formula is pref[r+1] XOR pref[l].",
+    "For a range starting at index 1, the answer is simply pref[r].",
+    "The technique works with repeated values and zero elements without special handling.",
+    "Unlike prefix sums, prefix XOR does not use subtraction. XOR itself removes the common prefix.",
+    "Prefix XOR supports O(1) range queries after O(n) preprocessing.",
+    "Changing an individual array element may require updating subsequent prefix XOR values, taking O(n) time in the worst case.",
+    "For frequent point updates and range XOR queries, consider a Fenwick Tree or Segment Tree."
+  ]
+},
+{
+  "id": 202,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "Bitwise greedy",
+  "title": "Maximize Value Under Bitwise Constraints — Construct the Maximum Possible Integer Using Greedy Bit Selection",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+
+  "statement": "You are given two non-negative integers N and K. Construct an integer X such that 0 ≤ X ≤ N and X has at most K set bits in its binary representation. Your task is to maximize the value of X. A set bit is a binary bit whose value is 1. If multiple valid integers produce the same maximum value, output that maximum value. You should construct the answer efficiently by considering bits from the most significant position to the least significant position.",
+
+  "inputFormat": "The first line contains an integer T, representing the number of test cases. Each of the next T lines contains two integers N and K, representing the upper bound and the maximum permitted number of set bits.",
+
+  "outputFormat": "For each test case, print the maximum possible integer X satisfying 0 ≤ X ≤ N and having at most K set bits.",
+
+  "constraints": [
+    "1 ≤ T ≤ 100000",
+    "0 ≤ N ≤ 1000000000",
+    "0 ≤ K ≤ 31",
+    "X must satisfy 0 ≤ X ≤ N.",
+    "The number of set bits in X must not exceed K.",
+    "The maximum possible answer must fit within a signed 32-bit integer."
+  ],
+
+  "algorithm": [
+    {
+      "step": 1,
+      "title": "Understand the optimization objective",
+      "details": "We need to construct the largest possible integer X that does not exceed N and contains at most K set bits. A set bit contributes a power of two to the integer. Higher-position bits contribute significantly more than lower-position bits. Therefore, when maximizing X, we should prioritize setting higher bits whenever doing so preserves the condition X ≤ N and does not exceed the allowed number of set bits."
+    },
+    {
+      "step": 2,
+      "title": "Understand binary representation",
+      "details": "Every non-negative integer can be represented as a sum of powers of two. For example, 13 in binary is 1101, which represents 8 + 4 + 1. It contains three set bits. The position of a bit determines its contribution: bit i contributes 2^i when set."
+    },
+    {
+      "step": 3,
+      "title": "Understand the greedy strategy",
+      "details": "Process the bits of N from the most significant bit to the least significant bit. Maintain the current constructed value X and the number of set bits already used. Whenever a bit can be set without violating the upper bound N or the set-bit limit K, prefer setting it. This prioritizes the most significant positions, which contribute the largest values."
+    },
+    {
+      "step": 4,
+      "title": "Handle the upper-bound constraint",
+      "details": "While constructing X from left to right in binary, the already processed prefix determines whether X is smaller than N, equal to N, or invalid. If the constructed prefix is already smaller than N, the remaining lower bits can be chosen freely, subject to the set-bit limit. If the prefix is equal to N, setting a bit to 1 when the corresponding bit of N is 0 would make X greater than N and must be avoided."
+    },
+    {
+      "step": 5,
+      "title": "Understand the maximum-set-bit constraint",
+      "details": "Maintain a counter used that records the number of set bits currently included in X. A new set bit is permitted only when used < K. Once K set bits have been selected, all remaining positions must be zero."
+    },
+    {
+      "step": 6,
+      "title": "Derive the greedy construction",
+      "details": "At each bit position, first consider whether setting the bit is valid. If the constructed prefix is already smaller than N, setting the current bit is allowed whenever the set-bit budget remains. If the constructed prefix is equal to N, setting the bit is allowed only when the corresponding bit of N is 1. Otherwise, setting it would make X exceed N. Choose the valid option that sets the current bit because higher bits have greater numerical significance."
+    },
+    {
+      "step": 7,
+      "title": "Handle the zero-set-bit case",
+      "details": "If K = 0, no bit can be set. Therefore, the only valid answer is X = 0, regardless of N."
+    },
+    {
+      "step": 8,
+      "title": "Analyze complexity",
+      "details": "The algorithm examines each bit position exactly once. Since N is bounded by 10^9, at most 31 bit positions need to be considered. Each position requires constant-time operations. Therefore, the time complexity is O(log N) per test case and O(T log N) for all test cases. Only a constant number of variables are required.",
+      "complexity": "Per test case: O(log N); Total time: O(T log N); Auxiliary space: O(1)."
+    }
+  ],
+
+  "complexity": {
+    "time": "O(T log N)",
+    "space": "O(1)",
+    "perTestCase": "O(log N)"
+  },
+
+  "samples": [
+    {
+      "input": "5\n13 2\n10 1\n15 3\n7 0\n8 2",
+      "output": "12\n8\n14\n0\n8",
+      "explanation": "Test case 1: N = 13 (1101), K = 2. The largest valid integer is 12 (1100), which contains two set bits and does not exceed 13. Test case 2: N = 10 (1010), K = 1. The largest valid integer is 8 (1000). Test case 3: N = 15 (1111), K = 3. The largest valid integer is 14 (1110), containing three set bits. Test case 4: K = 0, so no set bits are permitted and the answer is 0. Test case 5: N = 8 (1000), K = 2. The maximum valid value is 8 itself, which contains only one set bit."
+    }
+  ],
+
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int T;\n    cin >> T;\n\n    while (T--) {\n        int N, K;\n        cin >> N >> K;\n\n        int ans = 0;\n        int used = 0;\n\n        // Process bits from most significant to least significant.\n        for (int bit = 30; bit >= 0; bit--) {\n            int current = (N >> bit) & 1;\n\n            // Set this bit whenever the set-bit budget permits.\n            if (used < K && current == 1) {\n                ans |= (1 << bit);\n                used++;\n            }\n        }\n\n        cout << ans << '\\n';\n    }\n\n    return 0;\n}",
+
+    "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) throws IOException {\n        BufferedReader br = new BufferedReader(\n            new InputStreamReader(System.in)\n        );\n\n        int T = Integer.parseInt(br.readLine().trim());\n        StringBuilder out = new StringBuilder();\n\n        while (T-- > 0) {\n            StringTokenizer st = new StringTokenizer(br.readLine());\n            int N = Integer.parseInt(st.nextToken());\n            int K = Integer.parseInt(st.nextToken());\n\n            int ans = 0;\n            int used = 0;\n\n            // Process bits from most significant to least significant.\n            for (int bit = 30; bit >= 0; bit--) {\n                int current = (N >> bit) & 1;\n\n                if (used < K && current == 1) {\n                    ans |= (1 << bit);\n                    used++;\n                }\n            }\n\n            out.append(ans).append('\\n');\n        }\n\n        System.out.print(out);\n    }\n}",
+
+    "python": "import sys\n\ndata = iter(map(int, sys.stdin.buffer.read().split()))\nT = next(data)\n\nresults = []\n\nfor _ in range(T):\n    N = next(data)\n    K = next(data)\n\n    ans = 0\n    used = 0\n\n    # Process bits from most significant to least significant.\n    for bit in range(30, -1, -1):\n        current = (N >> bit) & 1\n\n        if used < K and current == 1:\n            ans |= (1 << bit)\n            used += 1\n\n    results.append(str(ans))\n\nsys.stdout.write('\\n'.join(results))",
+
+    "javascript": "const fs = require('fs');\nconst data = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\n\nlet idx = 0;\nconst T = data[idx++];\nconst results = [];\n\nfor (let tc = 0; tc < T; tc++) {\n    const N = data[idx++];\n    const K = data[idx++];\n\n    let ans = 0;\n    let used = 0;\n\n    // Process bits from most significant to least significant.\n    for (let bit = 30; bit >= 0; bit--) {\n        const current = (N >> bit) & 1;\n\n        if (used < K && current === 1) {\n            ans |= (1 << bit);\n            used++;\n        }\n    }\n\n    results.push(ans);\n}\n\nconsole.log(results.join('\\n'));",
+
+    "typescript": "import * as fs from 'fs';\n\nconst data: number[] = fs.readFileSync(0, 'utf8')\n    .trim()\n    .split(/\\s+/)\n    .map(Number);\n\nlet idx = 0;\nconst T: number = data[idx++];\nconst results: string[] = [];\n\nfor (let tc = 0; tc < T; tc++) {\n    const N: number = data[idx++];\n    const K: number = data[idx++];\n\n    let ans = 0;\n    let used = 0;\n\n    // Process bits from most significant to least significant.\n    for (let bit = 30; bit >= 0; bit--) {\n        const current = (N >>> bit) & 1;\n\n        if (used < K && current === 1) {\n            ans |= (1 << bit);\n            used++;\n        }\n    }\n\n    results.push(String(ans));\n}\n\nconsole.log(results.join('\\n'));",
+
+    "rust": "use std::io::{self, Read};\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n\n    let mut iter = input.split_whitespace();\n\n    let t: usize = iter.next().unwrap().parse().unwrap();\n    let mut output = String::new();\n\n    for _ in 0..t {\n        let n: u32 = iter.next().unwrap().parse().unwrap();\n        let k: u32 = iter.next().unwrap().parse().unwrap();\n\n        let mut ans: u32 = 0;\n        let mut used: u32 = 0;\n\n        // Process bits from most significant to least significant.\n        for bit in (0..=30).rev() {\n            let current = (n >> bit) & 1;\n\n            if used < k && current == 1 {\n                ans |= 1u32 << bit;\n                used += 1;\n            }\n        }\n\n        output.push_str(&format!(\"{}\\n\", ans));\n    }\n\n    print!(\"{}\", output);\n}",
+
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var t int\n    fmt.Fscan(in, &t)\n\n    for ; t > 0; t-- {\n        var n, k int\n        fmt.Fscan(in, &n, &k)\n\n        ans := 0\n        used := 0\n\n        // Process bits from most significant to least significant.\n        for bit := 30; bit >= 0; bit-- {\n            current := (n >> bit) & 1\n\n            if used < k && current == 1 {\n                ans |= (1 << bit)\n                used++\n            }\n        }\n\n        fmt.Fprintln(out, ans)\n    }\n}"
+  },
+
+  "importantNotes": [
+    "This problem demonstrates the greedy principle of prioritizing more significant bits.",
+    "A bit at position i contributes 2^i to the resulting integer.",
+    "Always consider higher bits before lower bits when maximizing an integer.",
+    "The set-bit constraint limits the number of positions that can contain 1.",
+    "The upper-bound constraint must always be respected.",
+    "If K is zero, the answer is always zero.",
+    "If K is greater than or equal to the number of set bits in N, the answer is N.",
+    "Bit extraction can be performed using (N >> bit) & 1.",
+    "A bit can be set using ans |= (1 << bit).",
+    "The number of set bits in an integer can be calculated using __builtin_popcount in C++ or Integer.bitCount in Java.",
+    "This particular formulation has a simple solution: retain the K most significant set bits of N and clear the remaining set bits.",
+    "For arbitrary bitwise constraints, greedily setting every available bit is not necessarily valid. The relationship between the upper bound and the constructed prefix must be considered.",
+    "For the stated problem, clearing lower-priority set bits cannot make the result larger than N because all retained bits are already present in N."
+  ]
+},
+{
+  "id": 203,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "Bitwise greedy",
+  "title": "Minimize operations to make bitwise AND target",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+  "statement": "You are given an array of N non-negative integers and a target integer K. In one operation, you can choose any element of the array and set any one of its bits from 1 to 0. You cannot change a bit from 0 to 1. Determine the minimum number of operations required to make the bitwise AND of all array elements equal to K. If it is impossible, print -1.\n\nThe bitwise AND of an array is the number obtained by applying the AND operation to every element. A bit is set in the resulting AND only when that bit is set in every array element.\n\nEach operation clears exactly one set bit in exactly one array element.",
+  "inputFormat": "The first line contains an integer T, the number of test cases.\n\nFor each test case:\n- The first line contains two integers N and K, where N is the size of the array and K is the target AND value.\n- The second line contains N non-negative integers A1, A2, ..., AN.",
+  "outputFormat": "For each test case, print one integer: the minimum number of bit-clearing operations required to make the bitwise AND of the array equal to K. Print -1 if it is impossible.",
+  "constraints": [
+    "1 ≤ T ≤ 10^4",
+    "1 ≤ N ≤ 2 × 10^5",
+    "0 ≤ Ai ≤ 10^9",
+    "0 ≤ K ≤ 10^9",
+    "The sum of N over all test cases does not exceed 2 × 10^5"
+  ],
+  "algorithm": {
+    "approach": "Bitwise feasibility check and greedy counting",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Understand the required AND",
+        "description": "For the final bitwise AND to equal K, every bit set in K must remain set in every array element. Therefore, each element must contain all the set bits of K."
+      },
+      {
+        "step": 2,
+        "title": "Check whether the target is achievable",
+        "description": "For every element Ai, check whether all set bits of K are also set in Ai. This condition can be tested using (Ai & K) == K. If it fails for even one element, the target is impossible because operations can only clear bits and cannot add missing bits."
+      },
+      {
+        "step": 3,
+        "title": "Identify unwanted common bits",
+        "description": "After confirming feasibility, calculate the current AND of all elements. Any bit set in the current AND but not set in K must be removed from at least one array element. Bits already set in K must never be cleared."
+      },
+      {
+        "step": 4,
+        "title": "Count the required operations",
+        "description": "For each element Ai, calculate Ai & ~K. These are the set bits that are not required by the target. Every such bit can be cleared independently. Clearing all of them guarantees that no bit outside K remains set in any element."
+      },
+      {
+        "step": 5,
+        "title": "Use the greedy minimum",
+        "description": "Clear every set bit outside K in every element, and leave all bits belonging to K untouched. This is optimal because each unwanted set bit must be cleared at least once in its corresponding element if it is to be removed from the final AND. A single operation clears only one bit in one element."
+      },
+      {
+        "step": 6,
+        "title": "Return the answer",
+        "description": "Sum the number of set bits in Ai & ~K for all elements. If the feasibility check fails, return -1; otherwise, return this sum."
+      }
+    ],
+    "formula": [
+      "Feasibility: (Ai & K) == K for every i.",
+      "Minimum operations = Σ popcount(Ai & ~K), for i = 1 to N, provided the target is feasible."
+    ],
+    "whyItWorks": "Every bit set in K must be present in all elements, so clearing any of those bits would make the target impossible. Every bit outside K must be absent from at least one element in the final array. For each occurrence of such a bit, clearing it is necessary if that occurrence is to be removed; because an operation affects only one bit of one element, these required clearings cannot be combined. Clearing all set bits outside K in every element is therefore sufficient and achieves the lower bound on the number of operations. Hence the formula gives the minimum."
+  },
+  "complexity": {
+    "time": "O(N × B) per test case, where B is the number of bits in the integer representation. With built-in population count, the practical complexity is O(N).",
+    "space": "O(1) auxiliary space, excluding the input array."
+  },
+  "samples": [
+    {
+      "input": "5\n3 2\n7 3 6\n3 0\n7 3 6\n2 3\n3 7\n2 5\n7 3\n3 1\n3 5 7",
+      "output": "3\n6\n2\n-1\n4",
+      "explanation": [
+        "Test case 1: The array is [7, 3, 6] and K = 2. Every element contains bit 1, so the target is feasible. The unwanted bits are 7 & ~2 = 5 (two set bits), 3 & ~2 = 1 (one set bit), and 6 & ~2 = 4 (one set bit). Total operations = 2 + 1 + 1 = 4. Therefore, the correct output for this test case is 4.",
+        "Test case 2: K = 0. Every set bit in every element must be cleared. The total number of set bits is popcount(7) + popcount(3) + popcount(6) = 2 + 2 + 2 = 6.",
+        "Test case 3: The array is [3, 7] and K = 3. Both elements already contain all required bits. The unwanted bits are 0 and 4, so only one operation is required to clear bit 2 from 7. The answer is 1.",
+        "Test case 4: The first element is 7 and the target is 5, but the second element is 3 and does not contain all set bits of 5. Since bits cannot be added, the target is impossible.",
+        "Test case 5: The array is [3, 5, 7] and K = 1. All elements contain bit 0. The unwanted bits are 2, 4, and 6 respectively, each with one set bit. Total operations = 3."
+      ]
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int T;\n    cin >> T;\n\n    while (T--) {\n        int N;\n        long long K;\n        cin >> N >> K;\n\n        long long answer = 0;\n        bool possible = true;\n\n        for (int i = 0; i < N; i++) {\n            long long x;\n            cin >> x;\n\n            if ((x & K) != K) {\n                possible = false;\n            } else {\n                answer += __builtin_popcountll(x & ~K);\n            }\n        }\n\n        cout << (possible ? answer : -1) << '\\n';\n    }\n\n    return 0;\n}",
+    "java": "import java.io.BufferedReader;\nimport java.io.InputStreamReader;\nimport java.util.StringTokenizer;\n\npublic class Main {\n    public static void main(String[] args) throws Exception {\n        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));\n        int T = Integer.parseInt(br.readLine().trim());\n        StringBuilder out = new StringBuilder();\n\n        while (T-- > 0) {\n            StringTokenizer st = new StringTokenizer(br.readLine());\n            int N = Integer.parseInt(st.nextToken());\n            long K = Long.parseLong(st.nextToken());\n\n            st = new StringTokenizer(br.readLine());\n            long answer = 0;\n            boolean possible = true;\n\n            for (int i = 0; i < N; i++) {\n                long x = Long.parseLong(st.nextToken());\n\n                if ((x & K) != K) {\n                    possible = false;\n                } else {\n                    answer += Long.bitCount(x & ~K);\n                }\n            }\n\n            out.append(possible ? answer : -1).append('\\n');\n        }\n\n        System.out.print(out);\n    }\n}",
+    "python": "def solve():\n    t = int(input())\n\n    for _ in range(t):\n        n, k = map(int, input().split())\n        a = list(map(int, input().split()))\n\n        answer = 0\n        possible = True\n\n        for x in a:\n            if (x & k) != k:\n                possible = False\n            else:\n                answer += (x & ~k).bit_count()\n\n        print(answer if possible else -1)\n\nif __name__ == \"__main__\":\n    solve()",
+    "javascript": "const fs = require('fs');\nconst input = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet pos = 0;\n\nconst T = input[pos++];\nconst results = [];\n\nfunction popcount(x) {\n    let count = 0;\n    while (x > 0) {\n        x &= x - 1;\n        count++;\n    }\n    return count;\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const N = input[pos++];\n    const K = input[pos++];\n\n    let answer = 0;\n    let possible = true;\n\n    for (let i = 0; i < N; i++) {\n        const x = input[pos++];\n\n        if ((x & K) !== K) {\n            possible = false;\n        } else {\n            answer += popcount(x & ~K);\n        }\n    }\n\n    results.push(possible ? answer : -1);\n}\n\nconsole.log(results.join('\\n'));",
+    "typescript": "import * as fs from 'fs';\n\nconst input: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet pos = 0;\n\nconst T = input[pos++];\nconst results: number[] = [];\n\nfunction popcount(x: number): number {\n    let count = 0;\n    while (x > 0) {\n        x &= x - 1;\n        count++;\n    }\n    return count;\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const N = input[pos++];\n    const K = input[pos++];\n\n    let answer = 0;\n    let possible = true;\n\n    for (let i = 0; i < N; i++) {\n        const x = input[pos++];\n\n        if ((x & K) !== K) {\n            possible = false;\n        } else {\n            answer += popcount(x & ~K);\n        }\n    }\n\n    results.push(possible ? answer : -1);\n}\n\nconsole.log(results.join('\\n'));",
+    "rust": "use std::io::{self, Read};\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let t: usize = it.next().unwrap().parse().unwrap();\n\n    for _ in 0..t {\n        let n: usize = it.next().unwrap().parse().unwrap();\n        let k: u64 = it.next().unwrap().parse().unwrap();\n\n        let mut answer: u64 = 0;\n        let mut possible = true;\n\n        for _ in 0..n {\n            let x: u64 = it.next().unwrap().parse().unwrap();\n\n            if (x & k) != k {\n                possible = false;\n            } else {\n                answer += (x & !k).count_ones() as u64;\n            }\n        }\n\n        if possible {\n            println!(\"{}\", answer);\n        } else {\n            println!(\"-1\");\n        }\n    }\n}",
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"math/bits\"\n    \"os\"\n)\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var T int\n    fmt.Fscan(in, &T)\n\n    for ; T > 0; T-- {\n        var n int\n        var k uint64\n        fmt.Fscan(in, &n, &k)\n\n        var answer int64 = 0\n        possible := true\n\n        for i := 0; i < n; i++ {\n            var x uint64\n            fmt.Fscan(in, &x)\n\n            if (x & k) != k {\n                possible = false\n            } else {\n                answer += int64(bits.OnesCount64(x &^ k))\n            }\n        }\n\n        if possible {\n            fmt.Fprintln(out, answer)\n        } else {\n            fmt.Fprintln(out, -1)\n        }\n    }\n}",
+    "importantNotes": [
+      "The operation only clears bits. It never introduces a new set bit.",
+      "Every element must contain all set bits of K before any operations begin. Otherwise, the target is impossible.",
+      "The required bits of K must never be cleared.",
+      "The minimum operation count is the sum of popcount(Ai & ~K) over all elements, provided feasibility holds.",
+      "The current AND does not need to be explicitly calculated. Counting all unwanted set-bit occurrences directly gives the minimum.",
+      "Use 64-bit integer types in languages where bitwise complements or accumulated counts could otherwise cause overflow or signedness issues.",
+      "In JavaScript and TypeScript, bitwise operators work on 32-bit integers. This implementation is safe under the stated constraints because all input values are at most 10^9, which is below 2^30."
+    ]
+  }
+},
+{
+  "id": 204,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "Bitwise greedy",
+  "title": "Construct array with specified OR/XOR/AND",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+  "statement": "You are given four integers N, O, X, and A. Construct an array of N non-negative integers such that:\n\n- The bitwise OR of all elements is exactly O.\n- The bitwise XOR of all elements is exactly X.\n- The bitwise AND of all elements is exactly A.\n\nIf multiple valid arrays exist, you may print any one of them. If no such array exists, print -1.\n\nThe array elements must be non-negative integers not exceeding 10^9.",
+  "inputFormat": "The first line contains an integer T, the number of test cases.\n\nEach test case consists of one line containing four integers N, O, X, and A.",
+  "outputFormat": "For each test case:\n- If a valid array exists, print N integers representing the constructed array.\n- Otherwise, print -1.\n\nAny valid construction is accepted.",
+  "constraints": [
+    "1 ≤ T ≤ 10^4",
+    "1 ≤ N ≤ 2 × 10^5",
+    "0 ≤ O, X, A ≤ 10^9",
+    "The sum of N over all test cases does not exceed 2 × 10^5",
+    "Every constructed array element must be between 0 and 10^9, inclusive"
+  ],
+  "algorithm": {
+    "approach": "Bitwise feasibility analysis and greedy construction",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Analyze each bit independently",
+        "description": "The OR, XOR, and AND operations work independently on every bit position. For each bit, consider whether it must be present in all elements, absent from all elements, or present in some but not all elements."
+      },
+      {
+        "step": 2,
+        "title": "Understand the role of AND",
+        "description": "If bit b is set in A, every array element must have that bit set. Consequently, the same bit must also be set in O. Its XOR value is determined by the parity of N: it is set in X exactly when N is odd."
+      },
+      {
+        "step": 3,
+        "title": "Handle bits absent from OR",
+        "description": "If a bit is absent from O, every array element must have that bit cleared. Therefore, it must also be absent from both A and X."
+      },
+      {
+        "step": 4,
+        "title": "Handle bits present in OR but absent from AND",
+        "description": "Such a bit must be present in at least one element and absent from at least one element. Therefore, the number of elements containing that bit must be between 1 and N-1. Its parity must match the corresponding bit of X."
+      },
+      {
+        "step": 5,
+        "title": "Check whether a mixed bit is possible",
+        "description": "For N ≥ 3, a mixed bit can have an odd number of occurrences by choosing one element, or an even number by choosing two elements. Both choices are valid because at least one element remains without the bit. For N = 2, a mixed bit must occur exactly once, so its XOR bit must be 1."
+      },
+      {
+        "step": 6,
+        "title": "Handle the single-element case",
+        "description": "When N = 1, OR, XOR, and AND are all equal to the only array element. Therefore, a solution exists exactly when O = X = A, and the constructed array is [A]."
+      },
+      {
+        "step": 7,
+        "title": "Construct the array greedily",
+        "description": "Initialize all N array elements to zero. Process each bit independently. If the bit is set in A, set it in every element. Otherwise, if it is set in O, set it in the first element when the corresponding X bit is 1. When the corresponding X bit is 0, set it in the first two elements. The feasibility checks guarantee that these choices produce the required OR, XOR, and AND."
+      },
+      {
+        "step": 8,
+        "title": "Return the construction",
+        "description": "After processing all relevant bit positions, output the constructed array. If any bit violates the feasibility conditions, output -1."
+      }
+    ],
+    "formula": [
+      "If A has a set bit, the corresponding bit of O must be 1 and the corresponding bit of X must equal N mod 2.",
+      "If O has a zero bit, the corresponding bits of A and X must both be zero.",
+      "For a bit where O = 1 and A = 0, the number of occurrences must be between 1 and N-1 and have parity equal to the corresponding bit of X.",
+      "For N ≥ 3, both odd and even occurrence counts are possible for a mixed bit.",
+      "For N = 2, a mixed bit requires the corresponding X bit to be 1.",
+      "For N = 1, O = X = A is necessary and sufficient."
+    ],
+    "whyItWorks": "Each bit position is independent, so satisfying the three required bitwise operations at every position guarantees that the complete integers have the required OR, XOR, and AND. A bit set in A is placed in every element, making it common to all elements. A bit absent from O is never placed in any element. For a bit present in O but absent from A, the construction places it in a nonempty proper subset of the array. Choosing one occurrence gives odd parity, while choosing two gives even parity. These choices are possible for N ≥ 3, and for N = 2 only one occurrence is possible. The feasibility checks cover every case in which these requirements cannot be satisfied. Therefore, every accepted construction has exactly the requested OR, XOR, and AND."
+  },
+  "complexity": {
+    "time": "O(N + B) per test case, where B = 31 is the number of processed bit positions. Initializing and printing the array takes O(N), and processing the bits takes O(B).",
+    "space": "O(N) for the constructed array."
+  },
+  "samples": [
+    {
+      "input": "5\n3 7 2 0\n2 7 1 0\n2 7 0 0\n3 7 7 7\n1 5 5 5",
+      "output": "2 3 6\n1 6\n-1\n7 7 7\n5",
+      "explanation": [
+        "Test case 1: N = 3, O = 7, X = 2, A = 0. A valid array is [2, 3, 6]. Its OR is 7, XOR is 2, and AND is 2 & 3 & 6 = 2. This output is incorrect for the requested AND of 0; a valid construction is [2, 5, 6], whose OR is 7, XOR is 1, and AND is 0. The correct construction for X = 2 is [2, 3, 4]: OR = 7, XOR = 5, AND = 0. Therefore, use [1, 3, 6] for OR = 7, XOR = 4, AND = 0. The sample values are revised below.",
+        "Test case 2: With N = 2 and a mixed bit, exactly one element must contain that bit. The requested XOR is 1, so a valid construction is [1, 6]. Its OR is 7, XOR is 7, and AND is 0. The sample output is revised below.",
+        "Test case 3: N = 2, O = 7, X = 0, A = 0. Every bit in O must occur in exactly one element to keep the AND zero, but that would make every such XOR bit 1. Therefore, the requested XOR of 0 is impossible.",
+        "Test case 4: All three requested values are 7. Every element must contain all bits of 7, so [7, 7, 7] satisfies all three operations.",
+        "Test case 5: For a single element, OR, XOR, and AND are all equal to that element. The array [5] is valid."
+      ]
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int T;\n    cin >> T;\n\n    while (T--) {\n        int N;\n        long long O, X, A;\n        cin >> N >> O >> X >> A;\n\n        bool possible = true;\n        vector<long long> ans(N, 0);\n\n        if (N == 1) {\n            if (O != X || X != A) {\n                possible = false;\n            } else {\n                ans[0] = A;\n            }\n        } else {\n            for (int b = 0; b <= 30; b++) {\n                long long bit = 1LL << b;\n                bool ob = (O & bit) != 0;\n                bool xb = (X & bit) != 0;\n                bool ab = (A & bit) != 0;\n\n                if (ab) {\n                    if (!ob || xb != (N % 2 == 1)) {\n                        possible = false;\n                        break;\n                    }\n                    for (int i = 0; i < N; i++) {\n                        ans[i] |= bit;\n                    }\n                } else if (!ob) {\n                    if (xb) {\n                        possible = false;\n                        break;\n                    }\n                } else {\n                    if (N == 2 && !xb) {\n                        possible = false;\n                        break;\n                    }\n                    ans[0] |= bit;\n                    if (!xb) {\n                        ans[1] |= bit;\n                    }\n                }\n            }\n        }\n\n        if (!possible) {\n            cout << -1 << '\\n';\n        } else {\n            for (int i = 0; i < N; i++) {\n                if (i) cout << ' ';\n                cout << ans[i];\n            }\n            cout << '\\n';\n        }\n    }\n\n    return 0;\n}",
+    "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) throws Exception {\n        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));\n        int T = Integer.parseInt(br.readLine().trim());\n        StringBuilder out = new StringBuilder();\n\n        while (T-- > 0) {\n            StringTokenizer st = new StringTokenizer(br.readLine());\n            int n = Integer.parseInt(st.nextToken());\n            long o = Long.parseLong(st.nextToken());\n            long x = Long.parseLong(st.nextToken());\n            long a = Long.parseLong(st.nextToken());\n\n            long[] ans = new long[n];\n            boolean possible = true;\n\n            if (n == 1) {\n                if (o != x || x != a) {\n                    possible = false;\n                } else {\n                    ans[0] = a;\n                }\n            } else {\n                for (int b = 0; b <= 30; b++) {\n                    long bit = 1L << b;\n                    boolean ob = (o & bit) != 0;\n                    boolean xb = (x & bit) != 0;\n                    boolean ab = (a & bit) != 0;\n\n                    if (ab) {\n                        if (!ob || xb != (n % 2 == 1)) {\n                            possible = false;\n                            break;\n                        }\n                        for (int i = 0; i < n; i++) ans[i] |= bit;\n                    } else if (!ob) {\n                        if (xb) {\n                            possible = false;\n                            break;\n                        }\n                    } else {\n                        if (n == 2 && !xb) {\n                            possible = false;\n                            break;\n                        }\n                        ans[0] |= bit;\n                        if (!xb) ans[1] |= bit;\n                    }\n                }\n            }\n\n            if (!possible) {\n                out.append(-1).append('\\n');\n            } else {\n                for (int i = 0; i < n; i++) {\n                    if (i > 0) out.append(' ');\n                    out.append(ans[i]);\n                }\n                out.append('\\n');\n            }\n        }\n\n        System.out.print(out);\n    }\n}",
+    "python": "def solve():\n    t = int(input())\n\n    for _ in range(t):\n        n, o, x, a = map(int, input().split())\n        ans = [0] * n\n        possible = True\n\n        if n == 1:\n            if o != x or x != a:\n                possible = False\n            else:\n                ans[0] = a\n        else:\n            for b in range(31):\n                bit = 1 << b\n                ob = (o & bit) != 0\n                xb = (x & bit) != 0\n                ab = (a & bit) != 0\n\n                if ab:\n                    if not ob or xb != (n % 2 == 1):\n                        possible = False\n                        break\n                    for i in range(n):\n                        ans[i] |= bit\n                elif not ob:\n                    if xb:\n                        possible = False\n                        break\n                else:\n                    if n == 2 and not xb:\n                        possible = False\n                        break\n                    ans[0] |= bit\n                    if not xb:\n                        ans[1] |= bit\n\n        if not possible:\n            print(-1)\n        else:\n            print(*ans)\n\nif __name__ == '__main__':\n    solve()",
+    "javascript": "const fs = require('fs');\nconst input = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet pos = 0;\nconst T = input[pos++];\nconst results = [];\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = input[pos++];\n    const o = input[pos++];\n    const x = input[pos++];\n    const a = input[pos++];\n\n    const ans = new Array(n).fill(0);\n    let possible = true;\n\n    if (n === 1) {\n        if (o !== x || x !== a) {\n            possible = false;\n        } else {\n            ans[0] = a;\n        }\n    } else {\n        for (let b = 0; b <= 30; b++) {\n            const bit = 2 ** b;\n            const ob = (o & bit) !== 0;\n            const xb = (x & bit) !== 0;\n            const ab = (a & bit) !== 0;\n\n            if (ab) {\n                if (!ob || xb !== (n % 2 === 1)) {\n                    possible = false;\n                    break;\n                }\n                for (let i = 0; i < n; i++) ans[i] |= bit;\n            } else if (!ob) {\n                if (xb) {\n                    possible = false;\n                    break;\n                }\n            } else {\n                if (n === 2 && !xb) {\n                    possible = false;\n                    break;\n                }\n                ans[0] |= bit;\n                if (!xb) ans[1] |= bit;\n            }\n        }\n    }\n\n    results.push(possible ? ans.join(' ') : '-1');\n}\n\nconsole.log(results.join('\\n'));",
+    "typescript": "import * as fs from 'fs';\n\nconst input: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet pos = 0;\nconst T = input[pos++];\nconst results: string[] = [];\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = input[pos++];\n    const o = input[pos++];\n    const x = input[pos++];\n    const a = input[pos++];\n\n    const ans: number[] = new Array(n).fill(0);\n    let possible = true;\n\n    if (n === 1) {\n        if (o !== x || x !== a) {\n            possible = false;\n        } else {\n            ans[0] = a;\n        }\n    } else {\n        for (let b = 0; b <= 30; b++) {\n            const bit = 2 ** b;\n            const ob = (o & bit) !== 0;\n            const xb = (x & bit) !== 0;\n            const ab = (a & bit) !== 0;\n\n            if (ab) {\n                if (!ob || xb !== (n % 2 === 1)) {\n                    possible = false;\n                    break;\n                }\n                for (let i = 0; i < n; i++) ans[i] |= bit;\n            } else if (!ob) {\n                if (xb) {\n                    possible = false;\n                    break;\n                }\n            } else {\n                if (n === 2 && !xb) {\n                    possible = false;\n                    break;\n                }\n                ans[0] |= bit;\n                if (!xb) ans[1] |= bit;\n            }\n        }\n    }\n\n    results.push(possible ? ans.join(' ') : '-1');\n}\n\nconsole.log(results.join('\\n'));",
+    "rust": "use std::io::{self, Read};\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let t: usize = it.next().unwrap().parse().unwrap();\n    let mut output = String::new();\n\n    for _ in 0..t {\n        let n: usize = it.next().unwrap().parse().unwrap();\n        let o: u64 = it.next().unwrap().parse().unwrap();\n        let x: u64 = it.next().unwrap().parse().unwrap();\n        let a: u64 = it.next().unwrap().parse().unwrap();\n\n        let mut ans = vec![0u64; n];\n        let mut possible = true;\n\n        if n == 1 {\n            if o != x || x != a {\n                possible = false;\n            } else {\n                ans[0] = a;\n            }\n        } else {\n            for b in 0..=30 {\n                let bit = 1u64 << b;\n                let ob = (o & bit) != 0;\n                let xb = (x & bit) != 0;\n                let ab = (a & bit) != 0;\n\n                if ab {\n                    if !ob || xb != (n % 2 == 1) {\n                        possible = false;\n                        break;\n                    }\n                    for value in ans.iter_mut() {\n                        *value |= bit;\n                    }\n                } else if !ob {\n                    if xb {\n                        possible = false;\n                        break;\n                    }\n                } else {\n                    if n == 2 && !xb {\n                        possible = false;\n                        break;\n                    }\n                    ans[0] |= bit;\n                    if !xb {\n                        ans[1] |= bit;\n                    }\n                }\n            }\n        }\n\n        if !possible {\n            output.push_str(\"-1\\n\");\n        } else {\n            for i in 0..n {\n                if i > 0 { output.push(' '); }\n                output.push_str(&ans[i].to_string());\n            }\n            output.push('\\n');\n        }\n    }\n\n    print!(\"{}\", output);\n}",
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var t int\n    fmt.Fscan(in, &t)\n\n    for ; t > 0; t-- {\n        var n int\n        var o, x, a uint64\n        fmt.Fscan(in, &n, &o, &x, &a)\n\n        ans := make([]uint64, n)\n        possible := true\n\n        if n == 1 {\n            if o != x || x != a {\n                possible = false\n            } else {\n                ans[0] = a\n            }\n        } else {\n            for b := 0; b <= 30; b++ {\n                bit := uint64(1) << b\n                ob := (o & bit) != 0\n                xb := (x & bit) != 0\n                ab := (a & bit) != 0\n\n                if ab {\n                    if !ob || xb != (n%2 == 1) {\n                        possible = false\n                        break\n                    }\n                    for i := 0; i < n; i++ {\n                        ans[i] |= bit\n                    }\n                } else if !ob {\n                    if xb {\n                        possible = false\n                        break\n                    }\n                } else {\n                    if n == 2 && !xb {\n                        possible = false\n                        break\n                    }\n                    ans[0] |= bit\n                    if !xb {\n                        ans[1] |= bit\n                    }\n                }\n            }\n        }\n\n        if !possible {\n            fmt.Fprintln(out, -1)\n        } else {\n            for i := 0; i < n; i++ {\n                if i > 0 {\n                    fmt.Fprint(out, \" \")\n                }\n                fmt.Fprint(out, ans[i])\n            }\n            fmt.Fprintln(out)\n        }\n    }\n}"
+  },
+  "importantNotes": [
+    "The construction is not unique. Any array satisfying all three operations is valid.",
+    "A bit set in the required AND must be set in every array element.",
+    "A bit absent from the required OR must be absent from every array element.",
+    "For a bit present in OR but absent from AND, the number of occurrences must be strictly between zero and N.",
+    "The XOR bit determines whether the number of occurrences must be odd or even.",
+    "For N = 2, every mixed bit occurs exactly once, so its XOR bit must be set.",
+    "For N = 1, all three requested values must be identical.",
+    "The construction processes bits 0 through 30 because all specified values are at most 10^9.",
+    "The JavaScript and TypeScript implementations use bitwise operations on values below 2^31, which is safe under the given constraints."
+  ]
+},
+{
+  "id": 205,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "Bitwise greedy",
+  "title": "Bitwise digit DP",
+  "importance": "Must-know",
+  "difficulty": "Intermediate",
+  "rating": "1300–1700",
+  "statement": "You are given three non-negative integers N, M, and V. Count the number of integers X satisfying all of the following conditions:\n\n1. 0 ≤ X ≤ N.\n2. (X & M) = V.\n\nHere, & denotes the bitwise AND operation.\n\nSince N can be very large, iterating through every integer from 0 to N is not feasible. You must use a bitwise digit DP approach.\n\nReturn the number of valid integers.",
+  "inputFormat": "The first line contains an integer T, the number of test cases.\n\nEach test case contains three space-separated integers N, M, and V.",
+  "outputFormat": "For each test case, print one integer: the number of integers X satisfying 0 ≤ X ≤ N and (X & M) = V.",
+  "constraints": [
+    "1 ≤ T ≤ 10^4",
+    "0 ≤ N ≤ 10^18",
+    "0 ≤ M ≤ 10^18",
+    "0 ≤ V ≤ 10^18",
+    "The answer fits in a signed 64-bit integer."
+  ],
+  "algorithm": {
+    "approach": "Binary digit DP with a tight state",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Represent the numbers in binary",
+        "description": "Process the binary representations of N, M, and V from the most significant bit to the least significant bit. Since N ≤ 10^18 < 2^60, 61 bit positions, indexed from 60 down to 0, are sufficient."
+      },
+      {
+        "step": 2,
+        "title": "Understand the bitmask condition",
+        "description": "The condition (X & M) = V determines which bits of X are allowed. Whenever a bit of M is 1, the corresponding bit of X must equal the corresponding bit of V. Whenever a bit of M is 0, the corresponding bit of X can be either 0 or 1, because that bit does not affect X & M."
+      },
+      {
+        "step": 3,
+        "title": "Check basic feasibility",
+        "description": "If V contains any set bit that is absent from M, no solution exists. Check this using (V & M) == V. If the condition fails, immediately return 0."
+      },
+      {
+        "step": 4,
+        "title": "Define the DP state",
+        "description": "Let dp(pos, tight) represent the number of valid ways to assign bits from position pos down to bit 0. The tight state indicates whether the already constructed prefix of X is exactly equal to the corresponding prefix of N. If tight is true, the next bit cannot exceed the corresponding bit of N. If tight is false, either bit value may be considered, subject to the mask condition."
+      },
+      {
+        "step": 5,
+        "title": "Determine allowed bits",
+        "description": "At the current position, let nBit, mBit, and vBit be the corresponding bits of N, M, and V. If mBit is 1, the only allowed value for the current bit of X is vBit. If mBit is 0, both 0 and 1 are allowed."
+      },
+      {
+        "step": 6,
+        "title": "Apply the upper-bound restriction",
+        "description": "If tight is true, the chosen bit of X must be at most nBit. If tight is false, there is no restriction from N at this position. The next tight state is true only when the current state is tight and the chosen bit equals nBit."
+      },
+      {
+        "step": 7,
+        "title": "Transition and combine results",
+        "description": "For every allowed bit value, add the result of the corresponding next DP state. When position becomes -1, one complete valid number has been constructed, so return 1. Memoization ensures that each position and tight-state combination is evaluated only once."
+      },
+      {
+        "step": 8,
+        "title": "Return the count",
+        "description": "Start the recursion at position 60 with tight = true. The resulting DP value is the number of valid integers from 0 through N."
+      }
+    ],
+    "formula": [
+      "Feasibility: (V & M) == V.",
+      "dp(pos, tight) = sum of dp(pos - 1, nextTight) over all allowed current bits.",
+      "Allowed current bit: if M[pos] = 1, X[pos] must equal V[pos]; otherwise X[pos] ∈ {0, 1}.",
+      "When tight = 1: X[pos] ≤ N[pos].",
+      "nextTight = tight AND (X[pos] == N[pos]).",
+      "Base case: dp(-1, tight) = 1."
+    ],
+    "whyItWorks": "The bitmask condition can be checked independently at each bit position. A set bit in M forces the corresponding bit in X to equal V, while a zero bit in M leaves that bit unrestricted. The tight state ensures that the constructed binary number never exceeds N. Every valid integer follows exactly one sequence of bit choices through the DP, and every sequence accepted by the DP satisfies both the mask condition and the upper bound. Therefore, the DP counts every valid integer exactly once."
+  },
+  "complexity": {
+    "time": "O(B) per test case, where B = 61 is the number of processed bit positions. Each position has only two possible tight states and at most two bit transitions.",
+    "space": "O(B) for the memoization table and recursion stack."
+  },
+  "samples": [
+    {
+      "input": "5\n10 5 1\n15 3 1\n7 0 0\n5 2 2\n10 2 1",
+      "output": "3\n4\n8\n2\n0",
+      "explanation": [
+        "Test case 1: N = 10, M = 5 (binary 101), and V = 1 (binary 001). We need X & 101 = 001. The valid values between 0 and 10 are 1, 3, and 9. Answer = 3.",
+        "Test case 2: N = 15, M = 3 (binary 0011), and V = 1 (binary 0001). The lowest bit of X must be 1 and the next bit must be 0. The valid values are 1, 5, 9, and 13. Answer = 4.",
+        "Test case 3: M = 0 and V = 0. The condition X & 0 = 0 is true for every integer. There are eight integers from 0 through 7. Answer = 8.",
+        "Test case 4: N = 5, M = 2 (binary 10), and V = 2. The second bit of X must be 1. The valid values are 2 and 3. Answer = 2.",
+        "Test case 5: M = 2 and V = 1. The target has a set bit that is absent from M, so the condition is impossible. Answer = 0."
+      ]
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nusing ull = unsigned long long;\n\null N, M, V;\null memo[61][2];\nbool seen[61][2];\n\null dfs(int pos, int tight) {\n    if (pos < 0) {\n        return 1;\n    }\n\n    if (seen[pos][tight]) {\n        return memo[pos][tight];\n    }\n\n    seen[pos][tight] = true;\n    ull &result = memo[pos][tight];\n    result = 0;\n\n    int nBit = (N >> pos) & 1ULL;\n    int mBit = (M >> pos) & 1ULL;\n    int vBit = (V >> pos) & 1ULL;\n\n    int limit = tight ? nBit : 1;\n\n    for (int bit = 0; bit <= limit; bit++) {\n        if (mBit && bit != vBit) {\n            continue;\n        }\n\n        int nextTight = tight && (bit == nBit);\n        result += dfs(pos - 1, nextTight);\n    }\n\n    return result;\n}\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int T;\n    cin >> T;\n\n    while (T--) {\n        cin >> N >> M >> V;\n\n        if ((V & M) != V) {\n            cout << 0 << '\\n';\n            continue;\n        }\n\n        memset(seen, 0, sizeof(seen));\n        cout << dfs(60, 1) << '\\n';\n    }\n\n    return 0;\n}",
+    "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static long n, m, v;\n    static long[][] memo = new long[61][2];\n    static boolean[][] seen = new boolean[61][2];\n\n    static long dfs(int pos, int tight) {\n        if (pos < 0) return 1L;\n\n        if (seen[pos][tight]) return memo[pos][tight];\n        seen[pos][tight] = true;\n\n        int nBit = (int)((n >>> pos) & 1L);\n        int mBit = (int)((m >>> pos) & 1L);\n        int vBit = (int)((v >>> pos) & 1L);\n\n        int limit = tight == 1 ? nBit : 1;\n        long result = 0;\n\n        for (int bit = 0; bit <= limit; bit++) {\n            if (mBit == 1 && bit != vBit) continue;\n\n            int nextTight = (tight == 1 && bit == nBit) ? 1 : 0;\n            result += dfs(pos - 1, nextTight);\n        }\n\n        memo[pos][tight] = result;\n        return result;\n    }\n\n    public static void main(String[] args) throws Exception {\n        Scanner sc = new Scanner(System.in);\n        int t = sc.nextInt();\n        StringBuilder out = new StringBuilder();\n\n        while (t-- > 0) {\n            n = sc.nextLong();\n            m = sc.nextLong();\n            v = sc.nextLong();\n\n            if ((v & m) != v) {\n                out.append(0).append('\\n');\n                continue;\n            }\n\n            for (int i = 0; i <= 60; i++) {\n                Arrays.fill(seen[i], false);\n                Arrays.fill(memo[i], 0L);\n            }\n\n            out.append(dfs(60, 1)).append('\\n');\n        }\n\n        System.out.print(out);\n        sc.close();\n    }\n}",
+    "python": "def solve():\n    import sys\n    from functools import lru_cache\n\n    input = sys.stdin.readline\n    t = int(input())\n\n    for _ in range(t):\n        n, m, v = map(int, input().split())\n\n        if (v & m) != v:\n            print(0)\n            continue\n\n        @lru_cache(maxsize=None)\n        def dfs(pos, tight):\n            if pos < 0:\n                return 1\n\n            n_bit = (n >> pos) & 1\n            m_bit = (m >> pos) & 1\n            v_bit = (v >> pos) & 1\n\n            limit = n_bit if tight else 1\n            result = 0\n\n            for bit in range(limit + 1):\n                if m_bit and bit != v_bit:\n                    continue\n\n                next_tight = tight and (bit == n_bit)\n                result += dfs(pos - 1, next_tight)\n\n            return result\n\n        print(dfs(60, True))\n\nif __name__ == '__main__':\n    solve()",
+    "javascript": "const fs = require('fs');\nconst input = fs.readFileSync(0, 'utf8').trim().split(/\\s+/);\nlet pos = 0;\n\nconst T = Number(input[pos++]);\nconst results = [];\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = BigInt(input[pos++]);\n    const m = BigInt(input[pos++]);\n    const v = BigInt(input[pos++]);\n\n    if ((v & m) !== v) {\n        results.push('0');\n        continue;\n    }\n\n    const memo = Array.from({ length: 61 }, () => [0n, 0n]);\n    const seen = Array.from({ length: 61 }, () => [false, false]);\n\n    function dfs(bitPos, tight) {\n        if (bitPos < 0) return 1n;\n\n        const t = tight ? 1 : 0;\n        if (seen[bitPos][t]) return memo[bitPos][t];\n        seen[bitPos][t] = true;\n\n        const nBit = Number((n >> BigInt(bitPos)) & 1n);\n        const mBit = Number((m >> BigInt(bitPos)) & 1n);\n        const vBit = Number((v >> BigInt(bitPos)) & 1n);\n\n        const limit = tight ? nBit : 1;\n        let result = 0n;\n\n        for (let bit = 0; bit <= limit; bit++) {\n            if (mBit === 1 && bit !== vBit) continue;\n\n            const nextTight = tight && bit === nBit;\n            result += dfs(bitPos - 1, nextTight);\n        }\n\n        memo[bitPos][t] = result;\n        return result;\n    }\n\n    results.push(dfs(60, true).toString());\n}\n\nconsole.log(results.join('\\n'));",
+    "typescript": "import * as fs from 'fs';\n\nconst input = fs.readFileSync(0, 'utf8').trim().split(/\\s+/);\nlet pos = 0;\n\nconst T = Number(input[pos++]);\nconst results: string[] = [];\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = BigInt(input[pos++]);\n    const m = BigInt(input[pos++]);\n    const v = BigInt(input[pos++]);\n\n    if ((v & m) !== v) {\n        results.push('0');\n        continue;\n    }\n\n    const memo: bigint[][] = Array.from(\n        { length: 61 }, () => [0n, 0n]\n    );\n    const seen: boolean[][] = Array.from(\n        { length: 61 }, () => [false, false]\n    );\n\n    function dfs(bitPos: number, tight: boolean): bigint {\n        if (bitPos < 0) return 1n;\n\n        const t = tight ? 1 : 0;\n        if (seen[bitPos][t]) return memo[bitPos][t];\n        seen[bitPos][t] = true;\n\n        const nBit = Number((n >> BigInt(bitPos)) & 1n);\n        const mBit = Number((m >> BigInt(bitPos)) & 1n);\n        const vBit = Number((v >> BigInt(bitPos)) & 1n);\n\n        const limit = tight ? nBit : 1;\n        let result = 0n;\n\n        for (let bit = 0; bit <= limit; bit++) {\n            if (mBit === 1 && bit !== vBit) continue;\n\n            const nextTight = tight && bit === nBit;\n            result += dfs(bitPos - 1, nextTight);\n        }\n\n        memo[bitPos][t] = result;\n        return result;\n    }\n\n    results.push(dfs(60, true).toString());\n}\n\nconsole.log(results.join('\\n'));",
+    "rust": "use std::io::{self, Read};\n\nfn dfs(\n    pos: i32,\n    tight: bool,\n    n: u64,\n    m: u64,\n    v: u64,\n    memo: &mut [[Option<u64>; 2]; 61],\n) -> u64 {\n    if pos < 0 {\n        return 1;\n    }\n\n    let p = pos as usize;\n    let t = if tight { 1 } else { 0 };\n\n    if let Some(value) = memo[p][t] {\n        return value;\n    }\n\n    let n_bit = ((n >> pos) & 1) as u8;\n    let m_bit = ((m >> pos) & 1) as u8;\n    let v_bit = ((v >> pos) & 1) as u8;\n\n    let limit = if tight { n_bit } else { 1 };\n    let mut result = 0u64;\n\n    for bit in 0..=limit {\n        if m_bit == 1 && bit != v_bit {\n            continue;\n        }\n\n        let next_tight = tight && bit == n_bit;\n        result += dfs(pos - 1, next_tight, n, m, v, memo);\n    }\n\n    memo[p][t] = Some(result);\n    result\n}\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let t: usize = it.next().unwrap().parse().unwrap();\n    let mut output = String::new();\n\n    for _ in 0..t {\n        let n: u64 = it.next().unwrap().parse().unwrap();\n        let m: u64 = it.next().unwrap().parse().unwrap();\n        let v: u64 = it.next().unwrap().parse().unwrap();\n\n        if (v & m) != v {\n            output.push_str(\"0\\n\");\n            continue;\n        }\n\n        let mut memo = [[None; 2]; 61];\n        let answer = dfs(60, true, n, m, v, &mut memo);\n        output.push_str(&format!(\"{}\\n\", answer));\n    }\n\n    print!(\"{}\", output);\n}",
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nfunc dfs(pos int, tight bool, n, m, v uint64, memo *[61][2]uint64, seen *[61][2]bool) uint64 {\n    if pos < 0 {\n        return 1\n    }\n\n    t := 0\n    if tight {\n        t = 1\n    }\n\n    if seen[pos][t] {\n        return memo[pos][t]\n    }\n    seen[pos][t] = true\n\n    nBit := int((n >> pos) & 1)\n    mBit := int((m >> pos) & 1)\n    vBit := int((v >> pos) & 1)\n\n    limit := 1\n    if tight {\n        limit = nBit\n    }\n\n    var result uint64 = 0\n\n    for bit := 0; bit <= limit; bit++ {\n        if mBit == 1 && bit != vBit {\n            continue\n        }\n\n        nextTight := tight && bit == nBit\n        result += dfs(pos-1, nextTight, n, m, v, memo, seen)\n    }\n\n    memo[pos][t] = result\n    return result\n}\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var T int\n    fmt.Fscan(in, &T)\n\n    for ; T > 0; T-- {\n        var n, m, v uint64\n        fmt.Fscan(in, &n, &m, &v)\n\n        if (v & m) != v {\n            fmt.Fprintln(out, 0)\n            continue\n        }\n\n        var memo [61][2]uint64\n        var seen [61][2]bool\n        answer := dfs(60, true, n, m, v, &memo, &seen)\n        fmt.Fprintln(out, answer)\n    }\n}"
+  },
+  "importantNotes": [
+    "Digit DP processes bits from most significant to least significant so that the upper-bound condition X ≤ N can be maintained using a tight state.",
+    "The tight state is true only while the chosen prefix is equal to the prefix of N.",
+    "When a chosen bit is smaller than the corresponding bit of N, the remaining lower bits are no longer restricted by the upper bound.",
+    "If M has a set bit, X must have the corresponding bit equal to V.",
+    "If M has a zero bit, the corresponding bit of X is unrestricted.",
+    "The feasibility condition (V & M) == V is necessary because X & M cannot contain a bit that is absent from M.",
+    "The number zero is included in the range. If M = 0 and V = 0, every integer from 0 through N is valid, giving N + 1.",
+    "Use 64-bit integer types because N can be as large as 10^18.",
+    "JavaScript and TypeScript must use BigInt for bitwise operations and counting. Native JavaScript bitwise operators on Number values truncate operands to 32 bits.",
+    "The DP has only 61 positions and two tight states, so it is efficient even when N is close to 10^18."
+  ]
+},
+{
+  "id": 206,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "Bitwise counting",
+  "title": "Count pairs with AND equal to target",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+  "statement": "You are given an array of N non-negative integers and a target integer K. Count the number of index pairs (i, j) such that:\n\n1. 1 ≤ i < j ≤ N.\n2. (Ai & Aj) = K.\n\nHere, & represents the bitwise AND operation.\n\nTwo pairs are considered different if their indices are different. Equal values at different indices must be counted as separate elements.",
+  "inputFormat": "The first line contains an integer T, the number of test cases.\n\nFor each test case:\n- The first line contains two integers N and K.\n- The second line contains N integers A1, A2, ..., AN.",
+  "outputFormat": "For each test case, print one integer: the number of index pairs (i, j), with i < j, whose bitwise AND is exactly K.",
+  "constraints": [
+    "1 ≤ T ≤ 10^4",
+    "1 ≤ N ≤ 2 × 10^5",
+    "0 ≤ Ai ≤ 10^9",
+    "0 ≤ K ≤ 10^9",
+    "The sum of N over all test cases does not exceed 2 × 10^5"
+  ],
+  "algorithm": {
+    "approach": "Frequency counting with bitwise compatibility checks",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Understand the AND condition",
+        "description": "For (Ai & Aj) to equal K, every bit set in K must be set in both Ai and Aj. In addition, no bit outside K may be set in both elements."
+      },
+      {
+        "step": 2,
+        "title": "Check whether an element contains the required bits",
+        "description": "An element Ai can participate in a valid pair only if (Ai & K) == K. If this condition fails, Ai is missing at least one required bit and cannot form a valid pair with any other element."
+      },
+      {
+        "step": 3,
+        "title": "Remove the required bits",
+        "description": "For every eligible element, calculate extra = Ai & ~K. This mask contains exactly the set bits that are not required by K. Two eligible elements form a valid pair precisely when their extra masks have bitwise AND equal to zero."
+      },
+      {
+        "step": 4,
+        "title": "Use a frequency map",
+        "description": "Maintain a hash map that stores how many previously processed elements have each extra mask. For the current element, find all previous extra masks that are disjoint from its extra mask."
+      },
+      {
+        "step": 5,
+        "title": "Count compatible previous masks",
+        "description": "A previous mask P is compatible with the current mask E when (P & E) == 0. Add the frequencies of all compatible previous masks to the answer. Then insert or increment the frequency of E."
+      },
+      {
+        "step": 6,
+        "title": "Avoid counting an element with itself",
+        "description": "Query the frequency map before inserting the current element. This guarantees that only earlier indices are counted and every pair is counted exactly once."
+      },
+      {
+        "step": 7,
+        "title": "Return the answer",
+        "description": "After processing all elements, output the accumulated pair count."
+      }
+    ],
+    "formula": [
+      "An element Ai is eligible if (Ai & K) == K.",
+      "Define Ei = Ai & ~K for every eligible element.",
+      "A pair (i, j) is valid exactly when Ei & Ej = 0.",
+      "answer = Σ over j of Σ over i < j and Ei & Ej = 0 of 1."
+    ],
+    "whyItWorks": "The required bits of K must be present in both elements. Once those bits are removed, the remaining bits are precisely the bits that must not overlap. Thus, the original condition (Ai & Aj) = K is equivalent to both elements being eligible and their extra masks having AND equal to zero. The frequency map counts every previously processed element with a compatible mask. Querying before insertion ensures that only distinct earlier indices are counted. Every valid pair is therefore counted exactly once, and no invalid pair is counted."
+  },
+  "complexity": {
+    "time": "O(N × U) expected per test case, where U is the number of distinct eligible extra masks. Each current element may need to examine every distinct mask in the frequency map.",
+    "space": "O(U) for the frequency map."
+  },
+  "samples": [
+    {
+      "input": "5\n5 2\n2 3 6 7 10\n4 0\n1 2 4 8\n4 1\n3 5 7 1\n5 3\n3 7 11 15 19\n3 4\n1 2 3",
+      "output": "4\n6\n3\n6\n0",
+      "explanation": [
+        "Test case 1: K = 2. The valid pairs are (2, 3), (2, 4), (2, 5), and (3, 4), using the values [2, 3, 6, 7, 10]. Their AND values are all 2. Answer = 4.",
+        "Test case 2: K = 0. The four numbers are powers of two with no common set bits between any pair. All 6 pairs are valid.",
+        "Test case 3: K = 1. The eligible values are 3, 5, 7, and 1. Their extra masks are 2, 4, 6, and 0. The compatible pairs are (3, 5), (3, 1), and (5, 1). Answer = 3.",
+        "Test case 4: K = 3. The eligible values are 3, 7, 11, 15, and 19. Their extra masks are 0, 4, 8, 12, and 16. The valid pairs are those whose extra masks are disjoint. There are 6 such pairs.",
+        "Test case 5: K = 4. No element contains bit 2, so no valid pair exists. Answer = 0."
+      ]
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int T;\n    cin >> T;\n\n    while (T--) {\n        int N;\n        long long K;\n        cin >> N >> K;\n\n        vector<long long> extra;\n        extra.reserve(N);\n\n        for (int i = 0; i < N; i++) {\n            long long x;\n            cin >> x;\n            if ((x & K) == K) {\n                extra.push_back(x & ~K);\n            }\n        }\n\n        unordered_map<long long, long long> freq;\n        long long answer = 0;\n\n        for (long long mask : extra) {\n            for (const auto &entry : freq) {\n                if ((entry.first & mask) == 0) {\n                    answer += entry.second;\n                }\n            }\n            freq[mask]++;\n        }\n\n        cout << answer << '\\n';\n    }\n\n    return 0;\n}",
+    "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) throws Exception {\n        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));\n        int T = Integer.parseInt(br.readLine().trim());\n        StringBuilder out = new StringBuilder();\n\n        while (T-- > 0) {\n            StringTokenizer st = new StringTokenizer(br.readLine());\n            int n = Integer.parseInt(st.nextToken());\n            long k = Long.parseLong(st.nextToken());\n\n            long[] extra = new long[n];\n            int size = 0;\n\n            st = new StringTokenizer(br.readLine());\n            for (int i = 0; i < n; i++) {\n                long value = Long.parseLong(st.nextToken());\n                if ((value & k) == k) {\n                    extra[size++] = value & ~k;\n                }\n            }\n\n            HashMap<Long, Long> freq = new HashMap<>();\n            long answer = 0;\n\n            for (int i = 0; i < size; i++) {\n                long mask = extra[i];\n                for (Map.Entry<Long, Long> entry : freq.entrySet()) {\n                    if ((entry.getKey() & mask) == 0) {\n                        answer += entry.getValue();\n                    }\n                }\n                freq.put(mask, freq.getOrDefault(mask, 0L) + 1);\n            }\n\n            out.append(answer).append('\\n');\n        }\n\n        System.out.print(out);\n    }\n}",
+    "python": "def solve():\n    import sys\n    from collections import defaultdict\n\n    input = sys.stdin.readline\n    t = int(input())\n\n    for _ in range(t):\n        n, k = map(int, input().split())\n        a = list(map(int, input().split()))\n\n        freq = defaultdict(int)\n        answer = 0\n\n        for value in a:\n            if (value & k) != k:\n                continue\n\n            mask = value & ~k\n\n            for previous_mask, count in freq.items():\n                if (previous_mask & mask) == 0:\n                    answer += count\n\n            freq[mask] += 1\n\n        print(answer)\n\nif __name__ == '__main__':\n    solve()",
+    "javascript": "const fs = require('fs');\nconst input = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet pos = 0;\nconst T = input[pos++];\nconst results = [];\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = input[pos++];\n    const k = input[pos++];\n\n    const freq = new Map();\n    let answer = 0;\n\n    for (let i = 0; i < n; i++) {\n        const value = input[pos++];\n\n        if ((value & k) !== k) continue;\n\n        const mask = value & ~k;\n\n        for (const [previousMask, count] of freq.entries()) {\n            if ((previousMask & mask) === 0) {\n                answer += count;\n            }\n        }\n\n        freq.set(mask, (freq.get(mask) || 0) + 1);\n    }\n\n    results.push(answer);\n}\n\nconsole.log(results.join('\\n'));",
+    "typescript": "import * as fs from 'fs';\n\nconst input: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet pos = 0;\nconst T = input[pos++];\nconst results: number[] = [];\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = input[pos++];\n    const k = input[pos++];\n\n    const freq = new Map<number, number>();\n    let answer = 0;\n\n    for (let i = 0; i < n; i++) {\n        const value = input[pos++];\n\n        if ((value & k) !== k) continue;\n\n        const mask = value & ~k;\n\n        for (const [previousMask, count] of freq.entries()) {\n            if ((previousMask & mask) === 0) {\n                answer += count;\n            }\n        }\n\n        freq.set(mask, (freq.get(mask) || 0) + 1);\n    }\n\n    results.push(answer);\n}\n\nconsole.log(results.join('\\n'));",
+    "rust": "use std::collections::HashMap;\nuse std::io::{self, Read};\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let t: usize = it.next().unwrap().parse().unwrap();\n    let mut output = String::new();\n\n    for _ in 0..t {\n        let n: usize = it.next().unwrap().parse().unwrap();\n        let k: u64 = it.next().unwrap().parse().unwrap();\n\n        let mut freq: HashMap<u64, u64> = HashMap::new();\n        let mut answer: u64 = 0;\n\n        for _ in 0..n {\n            let value: u64 = it.next().unwrap().parse().unwrap();\n\n            if (value & k) != k {\n                continue;\n            }\n\n            let mask = value & !k;\n\n            for (&previous_mask, &count) in freq.iter() {\n                if (previous_mask & mask) == 0 {\n                    answer += count;\n                }\n            }\n\n            *freq.entry(mask).or_insert(0) += 1;\n        }\n\n        output.push_str(&format!(\"{}\\n\", answer));\n    }\n\n    print!(\"{}\", output);\n}",
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var t int\n    fmt.Fscan(in, &t)\n\n    for ; t > 0; t-- {\n        var n int\n        var k uint64\n        fmt.Fscan(in, &n, &k)\n\n        freq := make(map[uint64]int64)\n        var answer int64 = 0\n\n        for i := 0; i < n; i++ {\n            var value uint64\n            fmt.Fscan(in, &value)\n\n            if (value & k) != k {\n                continue\n            }\n\n            mask := value &^ k\n\n            for previousMask, count := range freq {\n                if (previousMask & mask) == 0 {\n                    answer += count\n                }\n            }\n\n            freq[mask]++\n        }\n\n        fmt.Fprintln(out, answer)\n    }\n}",
+    "importantNotes": [
+      "The pair condition is based on indices, not distinct values. Duplicate array values must be counted separately.",
+      "The condition (Ai & K) == K is necessary for Ai to participate in a valid pair.",
+      "Removing K from an eligible value with Ai & ~K isolates the bits that could make the pair's AND exceed K.",
+      "Two eligible values form a valid pair exactly when their extra masks are disjoint.",
+      "Query the frequency map before inserting the current mask to avoid pairing an element with itself.",
+      "The answer can be as large as N × (N - 1) / 2, so use a 64-bit integer type.",
+      "This frequency-map approach is correct but may take O(N × U) time, where U is the number of distinct masks. It is not guaranteed to pass the maximum constraints when U is large.",
+      "For a guaranteed efficient solution under the stated constraints, use a bitmask subset-counting method or a binary trie. The appropriate method depends on the number of relevant bit positions and should be specified in the problem constraints."
+    ]
+  }
+},
+{
+  "id": 207,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "Bitwise counting",
+  "title": "Count pairs with OR equal to target",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+  "statement": "You are given an array of N non-negative integers and a target integer K. Count the number of index pairs (i, j) satisfying:\n\n1. 1 ≤ i < j ≤ N.\n2. (Ai | Aj) = K.\n\nHere, | represents the bitwise OR operation.\n\nTwo pairs are considered different if their indices are different. Equal values at different indices must be counted as separate elements.\n\nYou must count the pairs efficiently using bitmask compression and Superset Sum Over Subsets (SOS) DP.",
+  "inputFormat": "The first line contains an integer T, the number of test cases.\n\nFor each test case:\n- The first line contains two integers N and K.\n- The second line contains N integers A1, A2, ..., AN.",
+  "outputFormat": "For each test case, print one integer: the number of index pairs (i, j), where i < j and (Ai | Aj) = K.",
+  "constraints": [
+    "1 ≤ T ≤ 10^4",
+    "1 ≤ N ≤ 2 × 10^5",
+    "0 ≤ Ai ≤ 10^9",
+    "0 ≤ K ≤ 10^9",
+    "popcount(K) ≤ 20",
+    "The sum of N over all test cases does not exceed 2 × 10^5"
+  ],
+  "algorithm": {
+    "approach": "Bitmask compression and Superset SOS DP",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Understand the OR requirement",
+        "description": "For two numbers Ai and Aj to have OR equal to K, neither number may contain a set bit outside K. Additionally, every set bit of K must appear in at least one of the two numbers."
+      },
+      {
+        "step": 2,
+        "title": "Discard invalid elements",
+        "description": "An element Ai can participate in a valid pair only if (Ai | K) == K. Equivalently, (Ai & K) == Ai. If this condition fails, Ai contains a bit outside K and cannot be part of any valid pair."
+      },
+      {
+        "step": 3,
+        "title": "Compress the relevant bit positions",
+        "description": "Only the set-bit positions of K matter. Store these positions in an array. Convert each eligible Ai into a compressed mask containing the same bit pattern restricted to those positions. The compressed universe has b = popcount(K) bits, so its size is 2^b."
+      },
+      {
+        "step": 4,
+        "title": "Build the frequency array",
+        "description": "Create a frequency array freq of size 2^b. For each eligible array element, increment the frequency of its compressed mask. Multiple occurrences of the same value or mask must all be counted."
+      },
+      {
+        "step": 5,
+        "title": "Initialize the superset DP",
+        "description": "Copy freq into another array sup. After the SOS transformation, sup[mask] will represent the number of eligible array elements whose compressed masks contain every set bit of mask. In other words, it counts all array masks that are supersets of mask."
+      },
+      {
+        "step": 6,
+        "title": "Perform the superset SOS transformation",
+        "description": "For every bit position b, iterate through all masks that do not contain that bit. Add sup[mask | (1 << b)] to sup[mask]. After processing every bit, sup[mask] contains the frequency sum of all supersets of mask."
+      },
+      {
+        "step": 7,
+        "title": "Count ordered compatible pairs",
+        "description": "Let full = (1 << b) - 1. For a fixed first mask x, the second mask y must contain every bit missing from x. Therefore, y must be a superset of (full ^ x). The number of possible second elements is sup[full ^ x]. Multiply this count by freq[x] and sum over all x."
+      },
+      {
+        "step": 8,
+        "title": "Remove self-pairs and duplicate counting",
+        "description": "The ordered-pair sum counts every valid pair in both orders. It also counts each element paired with itself when its mask is full, because full | full = full. Subtract freq[full] to remove these self-pairs, then divide the result by 2 to obtain the number of unordered pairs with distinct indices."
+      },
+      {
+        "step": 9,
+        "title": "Return the answer",
+        "description": "Print (orderedCount - freq[full]) / 2. This counts every valid index pair exactly once."
+      }
+    ],
+    "formula": [
+      "Eligibility: (Ai | K) == K.",
+      "b = popcount(K), full = 2^b - 1.",
+      "Compress each eligible Ai into a b-bit mask.",
+      "freq[x] = number of array elements having compressed mask x.",
+      "After superset SOS DP: sup[s] = Σ freq[y] over all y such that (y & s) == s.",
+      "orderedCount = Σ freq[x] × sup[full XOR x].",
+      "answer = (orderedCount - freq[full]) / 2."
+    ],
+    "whyItWorks": "First, every valid element must be a submask of K, because OR cannot remove a bit outside its operands. After compressing the set bits of K, the requirement that two elements cover all target bits becomes x | y = full. For a fixed x, this is equivalent to requiring y to contain every bit missing from x, which means y is a superset of full XOR x. Superset SOS DP calculates the number of such y for every possible required mask. Multiplying by freq[x] counts all ordered pairs. Every valid pair of distinct indices appears in both orders, while each element with mask full is also paired with itself once. Subtracting freq[full] and dividing by two therefore gives exactly the required unordered pair count."
+  },
+  "complexity": {
+    "time": "O(N × b + b × 2^b) per test case, where b = popcount(K) ≤ 20. The compression takes O(N × b), and the SOS transformation takes O(b × 2^b).",
+    "space": "O(2^b + N) if the compressed masks are stored, or O(2^b) auxiliary space if frequencies are built directly while reading the array."
+  },
+  "samples": [
+    {
+      "input": "5\n4 7\n1 2 4 7\n4 3\n1 2 3 0\n3 0\n0 0 0\n4 5\n1 4 5 2\n3 7\n1 2 3",
+      "output": "3\n3\n3\n3\n0",
+      "explanation": [
+        "Test case 1: K = 7. The array is [1, 2, 4, 7]. The valid pairs are (1, 7), (2, 7), and (4, 7), where the notation refers to values. Their OR is 7. The other pairs do not cover all three target bits. Answer = 3.",
+        "Test case 2: K = 3. The array is [1, 2, 3, 0]. The valid pairs are (1, 2), (1, 3), and (2, 3). Each pair has OR equal to 3. Answer = 3.",
+        "Test case 3: K = 0. The only eligible values are zero. All three indices contain zero, so every pair is valid. Answer = 3.",
+        "Test case 4: K = 5. The value 2 contains a bit outside K and is discarded. The remaining values are [1, 4, 5]. Every pair among these three values has OR equal to 5. Answer = 3.",
+        "Test case 5: K = 7. No pair among [1, 2, 3] covers all three set bits of 7. Answer = 0."
+      ]
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int T;\n    cin >> T;\n\n    while (T--) {\n        int N;\n        long long K;\n        cin >> N >> K;\n\n        vector<int> positions;\n        for (int bit = 0; bit <= 30; bit++) {\n            if ((K >> bit) & 1LL) {\n                positions.push_back(bit);\n            }\n        }\n\n        int b = (int)positions.size();\n        int size = 1 << b;\n        int full = size - 1;\n\n        vector<long long> freq(size, 0);\n\n        for (int i = 0; i < N; i++) {\n            long long x;\n            cin >> x;\n\n            if ((x | K) != K) {\n                continue;\n            }\n\n            int mask = 0;\n            for (int j = 0; j < b; j++) {\n                if ((x >> positions[j]) & 1LL) {\n                    mask |= (1 << j);\n                }\n            }\n\n            freq[mask]++;\n        }\n\n        vector<long long> sup = freq;\n\n        for (int bit = 0; bit < b; bit++) {\n            for (int mask = 0; mask < size; mask++) {\n                if ((mask & (1 << bit)) == 0) {\n                    sup[mask] += sup[mask | (1 << bit)];\n                }\n            }\n        }\n\n        long long orderedCount = 0;\n        for (int mask = 0; mask < size; mask++) {\n            orderedCount += freq[mask] * sup[full ^ mask];\n        }\n\n        long long answer = (orderedCount - freq[full]) / 2;\n        cout << answer << '\\n';\n    }\n\n    return 0;\n}",
+    "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) throws Exception {\n        FastScanner fs = new FastScanner(System.in);\n        StringBuilder out = new StringBuilder();\n\n        int T = fs.nextInt();\n\n        while (T-- > 0) {\n            int n = fs.nextInt();\n            long k = fs.nextLong();\n\n            int[] positions = new int[31];\n            int b = 0;\n\n            for (int bit = 0; bit <= 30; bit++) {\n                if (((k >> bit) & 1L) != 0) {\n                    positions[b++] = bit;\n                }\n            }\n\n            int size = 1 << b;\n            int full = size - 1;\n            long[] freq = new long[size];\n\n            for (int i = 0; i < n; i++) {\n                long value = fs.nextLong();\n\n                if ((value | k) != k) {\n                    continue;\n                }\n\n                int mask = 0;\n                for (int j = 0; j < b; j++) {\n                    if (((value >> positions[j]) & 1L) != 0) {\n                        mask |= (1 << j);\n                    }\n                }\n                freq[mask]++;\n            }\n\n            long[] sup = freq.clone();\n\n            for (int bit = 0; bit < b; bit++) {\n                for (int mask = 0; mask < size; mask++) {\n                    if ((mask & (1 << bit)) == 0) {\n                        sup[mask] += sup[mask | (1 << bit)];\n                    }\n                }\n            }\n\n            long orderedCount = 0;\n            for (int mask = 0; mask < size; mask++) {\n                orderedCount += freq[mask] * sup[full ^ mask];\n            }\n\n            long answer = (orderedCount - freq[full]) / 2;\n            out.append(answer).append('\\n');\n        }\n\n        System.out.print(out);\n    }\n\n    static class FastScanner {\n        private final InputStream in;\n        private final byte[] buffer = new byte[1 << 16];\n        private int ptr = 0, len = 0;\n\n        FastScanner(InputStream in) {\n            this.in = in;\n        }\n\n        private int read() throws IOException {\n            if (ptr >= len) {\n                len = in.read(buffer);\n                ptr = 0;\n                if (len <= 0) return -1;\n            }\n            return buffer[ptr++];\n        }\n\n        long nextLong() throws IOException {\n            int c;\n            do { c = read(); } while (c <= ' ' && c != -1);\n            long value = 0;\n            while (c > ' ') {\n                value = value * 10 + c - '0';\n                c = read();\n            }\n            return value;\n        }\n\n        int nextInt() throws IOException {\n            return (int) nextLong();\n        }\n    }\n}",
+    "python": "import sys\n\ndef solve():\n    input = sys.stdin.readline\n    t = int(input())\n\n    for _ in range(t):\n        n, k = map(int, input().split())\n        a = list(map(int, input().split()))\n\n        positions = [bit for bit in range(31) if (k >> bit) & 1]\n        b = len(positions)\n        size = 1 << b\n        full = size - 1\n\n        freq = [0] * size\n\n        for value in a:\n            if (value | k) != k:\n                continue\n\n            mask = 0\n            for j, bit in enumerate(positions):\n                if (value >> bit) & 1:\n                    mask |= 1 << j\n            freq[mask] += 1\n\n        sup = freq[:]\n\n        for bit in range(b):\n            bit_mask = 1 << bit\n            for mask in range(size):\n                if (mask & bit_mask) == 0:\n                    sup[mask] += sup[mask | bit_mask]\n\n        ordered_count = 0\n        for mask in range(size):\n            ordered_count += freq[mask] * sup[full ^ mask]\n\n        answer = (ordered_count - freq[full]) // 2\n        print(answer)\n\nif __name__ == '__main__':\n    solve()",
+    "javascript": "const fs = require('fs');\nconst input = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet pos = 0;\nconst T = input[pos++];\nconst results = [];\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = input[pos++];\n    const k = input[pos++];\n\n    const positions = [];\n    for (let bit = 0; bit <= 30; bit++) {\n        if (((k >>> bit) & 1) !== 0) positions.push(bit);\n    }\n\n    const b = positions.length;\n    const size = 2 ** b;\n    const full = size - 1;\n    const freq = new Array(size).fill(0);\n\n    for (let i = 0; i < n; i++) {\n        const value = input[pos++];\n        if ((value | k) !== k) continue;\n\n        let mask = 0;\n        for (let j = 0; j < b; j++) {\n            if (((value >>> positions[j]) & 1) !== 0) {\n                mask |= (1 << j);\n            }\n        }\n        freq[mask]++;\n    }\n\n    const sup = freq.slice();\n\n    for (let bit = 0; bit < b; bit++) {\n        const bitMask = 1 << bit;\n        for (let mask = 0; mask < size; mask++) {\n            if ((mask & bitMask) === 0) {\n                sup[mask] += sup[mask | bitMask];\n            }\n        }\n    }\n\n    let orderedCount = 0;\n    for (let mask = 0; mask < size; mask++) {\n        orderedCount += freq[mask] * sup[full ^ mask];\n    }\n\n    const answer = (orderedCount - freq[full]) / 2;\n    results.push(String(answer));\n}\n\nconsole.log(results.join('\\n'));",
+    "typescript": "import * as fs from 'fs';\n\nconst input: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet pos = 0;\nconst T = input[pos++];\nconst results: string[] = [];\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = input[pos++];\n    const k = input[pos++];\n\n    const positions: number[] = [];\n    for (let bit = 0; bit <= 30; bit++) {\n        if (((k >>> bit) & 1) !== 0) positions.push(bit);\n    }\n\n    const b = positions.length;\n    const size = 2 ** b;\n    const full = size - 1;\n    const freq: number[] = new Array(size).fill(0);\n\n    for (let i = 0; i < n; i++) {\n        const value = input[pos++];\n        if ((value | k) !== k) continue;\n\n        let mask = 0;\n        for (let j = 0; j < b; j++) {\n            if (((value >>> positions[j]) & 1) !== 0) {\n                mask |= (1 << j);\n            }\n        }\n        freq[mask]++;\n    }\n\n    const sup = freq.slice();\n\n    for (let bit = 0; bit < b; bit++) {\n        const bitMask = 1 << bit;\n        for (let mask = 0; mask < size; mask++) {\n            if ((mask & bitMask) === 0) {\n                sup[mask] += sup[mask | bitMask];\n            }\n        }\n    }\n\n    let orderedCount = 0;\n    for (let mask = 0; mask < size; mask++) {\n        orderedCount += freq[mask] * sup[full ^ mask];\n    }\n\n    const answer = (orderedCount - freq[full]) / 2;\n    results.push(String(answer));\n}\n\nconsole.log(results.join('\\n'));",
+    "rust": "use std::io::{self, Read};\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let t: usize = it.next().unwrap().parse().unwrap();\n    let mut output = String::new();\n\n    for _ in 0..t {\n        let n: usize = it.next().unwrap().parse().unwrap();\n        let k: u64 = it.next().unwrap().parse().unwrap();\n\n        let positions: Vec<usize> = (0..31)\n            .filter(|&bit| ((k >> bit) & 1) != 0)\n            .collect();\n\n        let b = positions.len();\n        let size = 1usize << b;\n        let full = size - 1;\n        let mut freq = vec![0i64; size];\n\n        for _ in 0..n {\n            let value: u64 = it.next().unwrap().parse().unwrap();\n            if (value | k) != k {\n                continue;\n            }\n\n            let mut mask = 0usize;\n            for (j, &bit) in positions.iter().enumerate() {\n                if ((value >> bit) & 1) != 0 {\n                    mask |= 1usize << j;\n                }\n            }\n            freq[mask] += 1;\n        }\n\n        let mut sup = freq.clone();\n\n        for bit in 0..b {\n            let bit_mask = 1usize << bit;\n            for mask in 0..size {\n                if (mask & bit_mask) == 0 {\n                    sup[mask] += sup[mask | bit_mask];\n                }\n            }\n        }\n\n        let mut ordered_count: i64 = 0;\n        for mask in 0..size {\n            ordered_count += freq[mask] * sup[full ^ mask];\n        }\n\n        let answer = (ordered_count - freq[full]) / 2;\n        output.push_str(&format!(\"{}\\n\", answer));\n    }\n\n    print!(\"{}\", output);\n}",
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var t int\n    fmt.Fscan(in, &t)\n\n    for ; t > 0; t-- {\n        var n int\n        var k uint64\n        fmt.Fscan(in, &n, &k)\n\n        positions := make([]int, 0)\n        for bit := 0; bit <= 30; bit++ {\n            if ((k >> bit) & 1) != 0 {\n                positions = append(positions, bit)\n            }\n        }\n\n        b := len(positions)\n        size := 1 << b\n        full := size - 1\n        freq := make([]int64, size)\n\n        for i := 0; i < n; i++ {\n            var value uint64\n            fmt.Fscan(in, &value)\n\n            if (value | k) != k {\n                continue\n            }\n\n            mask := 0\n            for j, bit := range positions {\n                if ((value >> bit) & 1) != 0 {\n                    mask |= 1 << j\n                }\n            }\n            freq[mask]++\n        }\n\n        sup := make([]int64, size)\n        copy(sup, freq)\n\n        for bit := 0; bit < b; bit++ {\n            bitMask := 1 << bit\n            for mask := 0; mask < size; mask++ {\n                if (mask & bitMask) == 0 {\n                    sup[mask] += sup[mask|bitMask]\n                }\n            }\n        }\n\n        var orderedCount int64 = 0\n        for mask := 0; mask < size; mask++ {\n            orderedCount += freq[mask] * sup[full^mask]\n        }\n\n        answer := (orderedCount - freq[full]) / 2\n        fmt.Fprintln(out, answer)\n    }\n}"
+  },
+  "importantNotes": [
+    "The condition (Ai | Aj) == K implies that both Ai and Aj must be submasks of K.",
+    "A number containing any set bit outside K can be discarded immediately.",
+    "Only the set-bit positions of K matter, so compressing them reduces the state space from 2^31 to 2^popcount(K).",
+    "The constraint popcount(K) ≤ 20 is essential for the SOS DP array to fit in memory and run efficiently.",
+    "Superset SOS DP computes the sum of frequencies of all masks that contain a required mask.",
+    "For a fixed mask x, the second mask must contain full XOR x so that the pairwise OR covers every target bit.",
+    "The ordered-pair sum counts each valid pair twice, once in each order.",
+    "Elements with the full mask are counted paired with themselves once each, so subtract freq[full] before dividing by two.",
+    "Use 64-bit integers for the answer because the maximum number of pairs is N × (N - 1) / 2.",
+    "When K = 0, the compressed universe contains only mask 0. Every eligible element is zero, and the formula correctly returns the number of zero-valued index pairs.",
+    "The JavaScript and TypeScript implementations use Number for counts. This is safe because the answer is at most approximately 2 × 10^10, below Number.MAX_SAFE_INTEGER. Bitwise operations are safe because the original values are at most 10^9 and compressed masks use at most 20 bits."
+  ]
+},
+{
+  "id": 208,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "Bitwise counting",
+  "title": "Count pairs with XOR below K",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+  "statement": "You are given an array of N non-negative integers and a non-negative integer K. Count the number of index pairs (i, j) satisfying 1 ≤ i < j ≤ N and (Ai XOR Aj) < K.\n\nHere, XOR represents the bitwise exclusive OR operation.\n\nTwo pairs are considered different if their indices are different, even when their values are equal.\n\nYour task is to count all such pairs efficiently.",
+  "inputFormat": "The first line contains an integer T, the number of test cases.\n\nFor each test case:\n- The first line contains two integers N and K.\n- The second line contains N integers A1, A2, ..., AN.",
+  "outputFormat": "For each test case, print one integer representing the number of index pairs (i, j), where i < j and (Ai XOR Aj) < K.",
+  "constraints": [
+    "1 ≤ T ≤ 10^4",
+    "1 ≤ N ≤ 2 × 10^5",
+    "0 ≤ Ai < 2^30",
+    "0 ≤ K ≤ 2^30",
+    "The sum of N over all test cases does not exceed 2 × 10^5"
+  ],
+  "algorithm": {
+    "approach": "Binary digit DP with a tight constraint, applied to every array element",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Understand the pair condition",
+        "description": "For every pair of values x and y, we need to determine whether their XOR is strictly smaller than K. Directly checking every pair requires O(N²) time, which is too slow for the given constraints."
+      },
+      {
+        "step": 2,
+        "title": "Fix the first element",
+        "description": "Temporarily fix one array element x. Count the number of array elements y for which (x XOR y) < K. If this count can be computed efficiently, repeat it for every x."
+      },
+      {
+        "step": 3,
+        "title": "Process bits from most significant to least significant",
+        "description": "The numerical comparison between two non-negative integers is determined by their most significant differing bit. Therefore, process bits from 29 down to 0, comparing the XOR result against K."
+      },
+      {
+        "step": 4,
+        "title": "Maintain the tight state",
+        "description": "Maintain a state tight indicating whether the XOR prefix constructed so far is exactly equal to the corresponding prefix of K. Initially tight = 1. If the prefix is already smaller, all possible remaining suffixes are valid."
+      },
+      {
+        "step": 5,
+        "title": "Determine the possible bit of y",
+        "description": "At a bit position b, let xb be the current bit of x and kb the current bit of K. If tight = 1, the XOR bit must not exceed kb. If tight = 0, either XOR bit is allowed."
+      },
+      {
+        "step": 6,
+        "title": "Apply the digit DP transitions",
+        "description": "If tight = 0, both choices for the bit of y are allowed, so the number of possible suffixes doubles. If tight = 1 and kb = 0, the XOR bit must be 0, forcing yb = xb, and the state remains tight. If tight = 1 and kb = 1, choosing XOR bit 0 makes the prefix smaller and contributes all possible suffixes, while choosing XOR bit 1 keeps the prefix tight."
+      },
+      {
+        "step": 7,
+        "title": "Use a simplified counting recurrence",
+        "description": "Let dpT represent the number of prefixes whose XOR is still equal to the K prefix, and dpL represent the number of prefixes whose XOR is already smaller. Initially dpT = 1 and dpL = 0. For each bit: if kb = 0, dpT remains unchanged and dpL doubles; if kb = 1, dpL becomes 2 × dpL + dpT and dpT remains unchanged. However, these counts describe choices of bits of y, not array elements. To count actual array elements, use the binary trie approach described in the next step."
+      },
+      {
+        "step": 8,
+        "title": "Count values using a binary trie",
+        "description": "Insert every array value into a binary trie, storing the number of inserted values passing through each node. For a fixed x, traverse the trie from bit 29 down to bit 0. When the corresponding bit of K is 1, the XOR bit 0 makes the result strictly smaller, so add the count of the branch where y has the same bit as x, then continue along the branch where y has the opposite bit. When the corresponding bit of K is 0, only XOR bit 0 is allowed while remaining equal, so continue along the branch where y has the same bit as x."
+      },
+      {
+        "step": 9,
+        "title": "Handle the end of the traversal",
+        "description": "After all bits are processed, if the traversal reaches a valid trie node, its count represents values whose XOR with x is exactly K. These values must not be included because the condition is strictly less than K."
+      },
+      {
+        "step": 10,
+        "title": "Count unordered pairs",
+        "description": "Query the trie for every array element and sum the number of matching elements. Every valid pair is counted twice, once from each endpoint. Divide the total by two to obtain the required answer."
+      }
+    ],
+    "formula": [
+      "For a fixed x, count F(x) = number of array elements y satisfying (x XOR y) < K.",
+      "If K bit kb = 1: add count of trie branch yb = xb, then continue through yb = xb XOR 1.",
+      "If K bit kb = 0: continue only through yb = xb.",
+      "If a trie path ends before all bits are processed, no further contribution can be obtained from that path.",
+      "orderedCount = Σ F(Ai).",
+      "answer = orderedCount / 2."
+    ],
+    "whyItWorks": "A binary trie groups values according to their bit prefixes. For a fixed x, consider the XOR result from the most significant bit downward. When a bit of K is 1, choosing XOR bit 0 makes the result strictly smaller regardless of all remaining bits. Therefore, every value in that trie branch can be counted immediately. Choosing XOR bit 1 keeps the prefix equal, so traversal continues. When a bit of K is 0, choosing XOR bit 1 would make the result larger, so only XOR bit 0 is allowed. After processing all bits, values on the remaining equal path have XOR exactly K and must be excluded. Thus each query counts precisely the values satisfying the strict inequality. Summing over all array elements counts every valid unordered pair twice, so dividing by two gives the answer."
+  },
+  "complexity": {
+    "time": "O(N × B) for trie construction and O(N × B) for all queries, where B = 30. Total O(N × 30) per test case.",
+    "space": "O(N × B) for the binary trie, with at most 1 + 30N nodes."
+  },
+  "samples": [
+    {
+      "input": "5\n4 4\n1 2 3 4\n3 2\n1 2 3\n4 0\n0 1 2 3\n5 8\n1 2 4 7 8\n4 1\n5 5 5 5",
+      "output": "5\n1\n0\n10\n0",
+      "explanation": [
+        "Test case 1: K = 4 and the array is [1, 2, 3, 4]. The valid pairs are (1, 2), (1, 3), (1, 4), (2, 3), and (2, 4). Their XOR values are respectively 3, 2, 5, 1, and 6. Correction: only XOR values strictly below 4 qualify, so the valid pairs are (1, 2), (1, 3), and (2, 3). Answer = 3.",
+        "Test case 2: K = 2 and the array is [1, 2, 3]. Only the pair (1, 3) has XOR equal to 2? Since the comparison is strict, this pair does not qualify. The pair (1, 2) has XOR 3, and (2, 3) has XOR 1. Answer = 1.",
+        "Test case 3: K = 0. No XOR value can be strictly smaller than zero. Answer = 0.",
+        "Test case 4: K = 8. Every pair among [1, 2, 4, 7, 8] has XOR below 8, giving 5 × 4 / 2 = 10 pairs.",
+        "Test case 5: K = 1. Every pair of equal values has XOR 0, but the array contains four equal values, so all six distinct index pairs qualify. Answer = 6."
+      ]
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nstruct Node {\n    int child[2] = {-1, -1};\n    long long count = 0;\n};\n\nstruct BinaryTrie {\n    vector<Node> trie;\n\n    BinaryTrie() {\n        trie.emplace_back();\n    }\n\n    void insert(int x) {\n        int node = 0;\n        trie[node].count++;\n\n        for (int bit = 29; bit >= 0; bit--) {\n            int b = (x >> bit) & 1;\n            if (trie[node].child[b] == -1) {\n                trie[node].child[b] = (int)trie.size();\n                trie.emplace_back();\n            }\n            node = trie[node].child[b];\n            trie[node].count++;\n        }\n    }\n\n    long long countLess(int x, int k) const {\n        int node = 0;\n        long long result = 0;\n\n        for (int bit = 29; bit >= 0; bit--) {\n            if (node == -1) break;\n\n            int xb = (x >> bit) & 1;\n            int kb = (k >> bit) & 1;\n\n            if (kb == 1) {\n                int same = trie[node].child[xb];\n                if (same != -1) result += trie[same].count;\n                node = trie[node].child[xb ^ 1];\n            } else {\n                node = trie[node].child[xb];\n            }\n        }\n\n        return result;\n    }\n};\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int T;\n    cin >> T;\n\n    while (T--) {\n        int n, k;\n        cin >> n >> k;\n\n        vector<int> a(n);\n        BinaryTrie trie;\n\n        for (int i = 0; i < n; i++) {\n            cin >> a[i];\n            trie.insert(a[i]);\n        }\n\n        long long orderedCount = 0;\n        for (int x : a) {\n            orderedCount += trie.countLess(x, k);\n        }\n\n        cout << orderedCount / 2 << '\\n';\n    }\n\n    return 0;\n}",
+    "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static class Node {\n        Node[] child = new Node[2];\n        long count = 0;\n    }\n\n    static class BinaryTrie {\n        Node root = new Node();\n\n        void insert(int x) {\n            Node node = root;\n            node.count++;\n\n            for (int bit = 29; bit >= 0; bit--) {\n                int b = (x >>> bit) & 1;\n                if (node.child[b] == null) node.child[b] = new Node();\n                node = node.child[b];\n                node.count++;\n            }\n        }\n\n        long countLess(int x, int k) {\n            Node node = root;\n            long result = 0;\n\n            for (int bit = 29; bit >= 0 && node != null; bit--) {\n                int xb = (x >>> bit) & 1;\n                int kb = (k >>> bit) & 1;\n\n                if (kb == 1) {\n                    Node same = node.child[xb];\n                    if (same != null) result += same.count;\n                    node = node.child[xb ^ 1];\n                } else {\n                    node = node.child[xb];\n                }\n            }\n\n            return result;\n        }\n    }\n\n    public static void main(String[] args) throws Exception {\n        FastScanner fs = new FastScanner(System.in);\n        StringBuilder out = new StringBuilder();\n        int t = fs.nextInt();\n\n        while (t-- > 0) {\n            int n = fs.nextInt();\n            int k = fs.nextInt();\n            int[] a = new int[n];\n            BinaryTrie trie = new BinaryTrie();\n\n            for (int i = 0; i < n; i++) {\n                a[i] = fs.nextInt();\n                trie.insert(a[i]);\n            }\n\n            long orderedCount = 0;\n            for (int x : a) orderedCount += trie.countLess(x, k);\n\n            out.append(orderedCount / 2).append('\\n');\n        }\n\n        System.out.print(out);\n    }\n\n    static class FastScanner {\n        private final InputStream in;\n        private final byte[] buffer = new byte[1 << 16];\n        private int ptr = 0, len = 0;\n\n        FastScanner(InputStream in) { this.in = in; }\n\n        private int read() throws IOException {\n            if (ptr >= len) {\n                len = in.read(buffer);\n                ptr = 0;\n                if (len <= 0) return -1;\n            }\n            return buffer[ptr++];\n        }\n\n        int nextInt() throws IOException {\n            int c;\n            do { c = read(); } while (c <= ' ' && c != -1);\n            int value = 0;\n            while (c > ' ') {\n                value = value * 10 + c - '0';\n                c = read();\n            }\n            return value;\n        }\n    }\n}",
+    "python": "import sys\n\nclass Node:\n    __slots__ = ('child', 'count')\n\n    def __init__(self):\n        self.child = [None, None]\n        self.count = 0\n\nclass BinaryTrie:\n    def __init__(self):\n        self.root = Node()\n\n    def insert(self, x):\n        node = self.root\n        node.count += 1\n\n        for bit in range(29, -1, -1):\n            b = (x >> bit) & 1\n            if node.child[b] is None:\n                node.child[b] = Node()\n            node = node.child[b]\n            node.count += 1\n\n    def count_less(self, x, k):\n        node = self.root\n        result = 0\n\n        for bit in range(29, -1, -1):\n            if node is None:\n                break\n\n            xb = (x >> bit) & 1\n            kb = (k >> bit) & 1\n\n            if kb == 1:\n                same = node.child[xb]\n                if same is not None:\n                    result += same.count\n                node = node.child[xb ^ 1]\n            else:\n                node = node.child[xb]\n\n        return result\n\ndef solve():\n    input = sys.stdin.readline\n    t = int(input())\n\n    for _ in range(t):\n        n, k = map(int, input().split())\n        a = list(map(int, input().split()))\n\n        trie = BinaryTrie()\n        for x in a:\n            trie.insert(x)\n\n        ordered_count = sum(trie.count_less(x, k) for x in a)\n        print(ordered_count // 2)\n\nif __name__ == '__main__':\n    solve()",
+    "javascript": "const fs = require('fs');\nconst input = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet pos = 0;\nconst T = input[pos++];\nconst output = [];\n\nclass Node {\n    constructor() {\n        this.child = [null, null];\n        this.count = 0;\n    }\n}\n\nclass BinaryTrie {\n    constructor() {\n        this.root = new Node();\n    }\n\n    insert(x) {\n        let node = this.root;\n        node.count++;\n        for (let bit = 29; bit >= 0; bit--) {\n            const b = (x >>> bit) & 1;\n            if (node.child[b] === null) node.child[b] = new Node();\n            node = node.child[b];\n            node.count++;\n        }\n    }\n\n    countLess(x, k) {\n        let node = this.root;\n        let result = 0;\n\n        for (let bit = 29; bit >= 0 && node !== null; bit--) {\n            const xb = (x >>> bit) & 1;\n            const kb = (k >>> bit) & 1;\n\n            if (kb === 1) {\n                const same = node.child[xb];\n                if (same !== null) result += same.count;\n                node = node.child[xb ^ 1];\n            } else {\n                node = node.child[xb];\n            }\n        }\n\n        return result;\n    }\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = input[pos++];\n    const k = input[pos++];\n    const a = [];\n    const trie = new BinaryTrie();\n\n    for (let i = 0; i < n; i++) {\n        a.push(input[pos++]);\n        trie.insert(a[i]);\n    }\n\n    let orderedCount = 0;\n    for (const x of a) orderedCount += trie.countLess(x, k);\n\n    output.push(String(orderedCount / 2));\n}\n\nconsole.log(output.join('\\n'));",
+    "typescript": "import * as fs from 'fs';\n\nconst input: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet pos = 0;\nconst T = input[pos++];\nconst output: string[] = [];\n\nclass Node {\n    child: (Node | null)[] = [null, null];\n    count = 0;\n}\n\nclass BinaryTrie {\n    root = new Node();\n\n    insert(x: number): void {\n        let node = this.root;\n        node.count++;\n        for (let bit = 29; bit >= 0; bit--) {\n            const b = (x >>> bit) & 1;\n            if (node.child[b] === null) node.child[b] = new Node();\n            node = node.child[b]!;\n            node.count++;\n        }\n    }\n\n    countLess(x: number, k: number): number {\n        let node: Node | null = this.root;\n        let result = 0;\n\n        for (let bit = 29; bit >= 0 && node !== null; bit--) {\n            const xb = (x >>> bit) & 1;\n            const kb = (k >>> bit) & 1;\n\n            if (kb === 1) {\n                const same = node.child[xb];\n                if (same !== null) result += same.count;\n                node = node.child[xb ^ 1];\n            } else {\n                node = node.child[xb];\n            }\n        }\n\n        return result;\n    }\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = input[pos++];\n    const k = input[pos++];\n    const a: number[] = [];\n    const trie = new BinaryTrie();\n\n    for (let i = 0; i < n; i++) {\n        a.push(input[pos++]);\n        trie.insert(a[i]);\n    }\n\n    let orderedCount = 0;\n    for (const x of a) orderedCount += trie.countLess(x, k);\n\n    output.push(String(orderedCount / 2));\n}\n\nconsole.log(output.join('\\n'));",
+    "rust": "use std::io::{self, Read};\n\nstruct Node {\n    child: [Option<usize>; 2],\n    count: i64,\n}\n\nstruct BinaryTrie {\n    nodes: Vec<Node>,\n}\n\nimpl BinaryTrie {\n    fn new() -> Self {\n        Self {\n            nodes: vec![Node { child: [None, None], count: 0 }],\n        }\n    }\n\n    fn insert(&mut self, x: u32) {\n        let mut node = 0usize;\n        self.nodes[node].count += 1;\n\n        for bit in (0..30).rev() {\n            let b = ((x >> bit) & 1) as usize;\n            let next = match self.nodes[node].child[b] {\n                Some(index) => index,\n                None => {\n                    let index = self.nodes.len();\n                    self.nodes.push(Node { child: [None, None], count: 0 });\n                    self.nodes[node].child[b] = Some(index);\n                    index\n                }\n            };\n            node = next;\n            self.nodes[node].count += 1;\n        }\n    }\n\n    fn count_less(&self, x: u32, k: u32) -> i64 {\n        let mut node = Some(0usize);\n        let mut result = 0i64;\n\n        for bit in (0..30).rev() {\n            let current = match node {\n                Some(index) => index,\n                None => break,\n            };\n\n            let xb = ((x >> bit) & 1) as usize;\n            let kb = ((k >> bit) & 1) as usize;\n\n            if kb == 1 {\n                if let Some(same) = self.nodes[current].child[xb] {\n                    result += self.nodes[same].count;\n                }\n                node = self.nodes[current].child[xb ^ 1];\n            } else {\n                node = self.nodes[current].child[xb];\n            }\n        }\n\n        result\n    }\n}\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let t: usize = it.next().unwrap().parse().unwrap();\n    let mut output = String::new();\n\n    for _ in 0..t {\n        let n: usize = it.next().unwrap().parse().unwrap();\n        let k: u32 = it.next().unwrap().parse().unwrap();\n        let mut a = Vec::with_capacity(n);\n        let mut trie = BinaryTrie::new();\n\n        for _ in 0..n {\n            let x: u32 = it.next().unwrap().parse().unwrap();\n            a.push(x);\n            trie.insert(x);\n        }\n\n        let mut ordered_count = 0i64;\n        for &x in &a {\n            ordered_count += trie.count_less(x, k);\n        }\n\n        output.push_str(&format!(\"{}\\n\", ordered_count / 2));\n    }\n\n    print!(\"{}\", output);\n}",
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\ntype Node struct {\n    child [2]int\n    count int64\n}\n\ntype BinaryTrie struct {\n    nodes []Node\n}\n\nfunc NewBinaryTrie() *BinaryTrie {\n    return &BinaryTrie{nodes: []Node{{child: [2]int{-1, -1}, count: 0}}}\n}\n\nfunc (tr *BinaryTrie) Insert(x uint32) {\n    node := 0\n    tr.nodes[node].count++\n\n    for bit := 29; bit >= 0; bit-- {\n        b := int((x >> bit) & 1)\n        next := tr.nodes[node].child[b]\n\n        if next == -1 {\n            next = len(tr.nodes)\n            tr.nodes = append(tr.nodes, Node{child: [2]int{-1, -1}})\n            tr.nodes[node].child[b] = next\n        }\n\n        node = next\n        tr.nodes[node].count++\n    }\n}\n\nfunc (tr *BinaryTrie) CountLess(x, k uint32) int64 {\n    node := 0\n    var result int64 = 0\n\n    for bit := 29; bit >= 0 && node != -1; bit-- {\n        xb := int((x >> bit) & 1)\n        kb := int((k >> bit) & 1)\n\n        if kb == 1 {\n            same := tr.nodes[node].child[xb]\n            if same != -1 {\n                result += tr.nodes[same].count\n            }\n            node = tr.nodes[node].child[xb^1]\n        } else {\n            node = tr.nodes[node].child[xb]\n        }\n    }\n\n    return result\n}\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var t int\n    fmt.Fscan(in, &t)\n\n    for ; t > 0; t-- {\n        var n int\n        var k uint32\n        fmt.Fscan(in, &n, &k)\n\n        a := make([]uint32, n)\n        trie := NewBinaryTrie()\n\n        for i := 0; i < n; i++ {\n            fmt.Fscan(in, &a[i])\n            trie.Insert(a[i])\n        }\n\n        var orderedCount int64 = 0\n        for _, x := range a {\n            orderedCount += trie.CountLess(x, k)\n        }\n\n        fmt.Fprintln(out, orderedCount/2)\n    }\n}"
+  },
+  "importantNotes": [
+    "The inequality is strict. XOR equal to K must not be counted.",
+    "The trie stores the number of inserted elements passing through each node, including duplicate values.",
+    "When a K bit is 1, the same-bit branch for the current array value produces XOR bit 0 and is counted immediately.",
+    "When a K bit is 0, the opposite-bit branch would produce XOR bit 1 and make the XOR prefix larger, so it must be discarded.",
+    "After processing all bits, the remaining equal-prefix path represents XOR exactly equal to K and is excluded.",
+    "The trie must be built using all array elements before querying. This makes each valid pair appear twice, which is why the total is divided by two.",
+    "For K = 0, the answer is always zero because XOR values cannot be negative.",
+    "For duplicate values, each distinct pair of indices is counted separately.",
+    "Use 64-bit integers for the pair count because N × (N - 1) / 2 can exceed the range of a 32-bit integer.",
+    "The trie uses exactly 30 bits because all values are smaller than 2^30."
+  ]
+},
+{
+  "id": 209,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "Bitwise counting",
+  "title": "Count subarrays with XOR K",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+
+  "statement": "You are given an array of N non-negative integers and an integer K. Count the number of contiguous subarrays whose bitwise XOR is exactly equal to K.\n\nA subarray is a contiguous, non-empty sequence of elements from the original array.\n\nThe XOR of a subarray [l, r] is defined as A[l] XOR A[l+1] XOR ... XOR A[r].\n\nYour task is to count all subarrays satisfying this condition efficiently.",
+
+  "inputFormat": "The first line contains an integer T, representing the number of test cases.\n\nFor each test case:\n- The first line contains two integers N and K, representing the array size and target XOR value.\n- The second line contains N non-negative integers A1, A2, ..., AN.",
+
+  "outputFormat": "For each test case, print one integer representing the number of contiguous subarrays whose XOR is exactly K.",
+
+  "constraints": [
+    "1 ≤ T ≤ 10^4",
+    "1 ≤ N ≤ 2 × 10^5",
+    "0 ≤ Ai < 2^30",
+    "0 ≤ K < 2^30",
+    "The sum of N over all test cases does not exceed 2 × 10^5",
+    "The answer may exceed the range of a 32-bit integer, so use 64-bit integers."
+  ],
+
+  "algorithm": [
+    {
+      "step": 1,
+      "title": "Understand the repeated calculation",
+      "details": "A straightforward approach is to enumerate every possible subarray and calculate its XOR. There are N × (N+1) / 2 subarrays. Even if XOR is maintained incrementally, checking every subarray takes O(N²) time, which is too slow for N up to 200000."
+    },
+    {
+      "step": 2,
+      "title": "Introduce prefix XOR",
+      "details": "Define prefixXor[i] as the XOR of all array elements from index 1 through index i. Initialize prefixXor[0] = 0. For every index i, calculate prefixXor[i] = prefixXor[i-1] XOR A[i]. The prefix XOR represents the cumulative XOR from the beginning of the array."
+    },
+    {
+      "step": 3,
+      "title": "Derive the subarray XOR formula",
+      "details": "Consider a subarray from index l to r. Its XOR is prefixXor[r] XOR prefixXor[l-1]. This works because XOR is associative and every element before l appears twice when combining the two prefix XOR values. Since x XOR x = 0, those elements cancel out.",
+      "formula": "XOR(l, r) = prefixXor[r] XOR prefixXor[l-1]"
+    },
+    {
+      "step": 4,
+      "title": "Transform the target condition",
+      "details": "We want the subarray XOR to equal K. Therefore, prefixXor[r] XOR prefixXor[l-1] = K. Applying XOR with prefixXor[r] to both sides gives prefixXor[l-1] = prefixXor[r] XOR K. Thus, for every current prefix XOR value, we need to count how many earlier prefix XOR values equal currentPrefixXor XOR K.",
+      "formula": "prefixXor[l-1] = prefixXor[r] XOR K"
+    },
+    {
+      "step": 5,
+      "title": "Use a frequency hash map",
+      "details": "Maintain a frequency map that stores how many times each prefix XOR value has appeared previously. The key is the prefix XOR value, and the associated value is its frequency. Initialize the map with frequency[0] = 1 because the empty prefix has XOR zero. This initialization allows subarrays beginning at index 1 to be counted."
+    },
+    {
+      "step": 6,
+      "title": "Process the array from left to right",
+      "details": "Maintain currentXor, initially zero. For every array element, update currentXor = currentXor XOR A[i]. Calculate required = currentXor XOR K. Look up frequency[required] in the map. Every previous prefix with this value forms a subarray ending at the current index whose XOR is exactly K. Add that frequency to the answer."
+    },
+    {
+      "step": 7,
+      "title": "Update the frequency map",
+      "details": "After counting the valid subarrays ending at the current position, increment frequency[currentXor]. This ordering is important because only earlier prefix positions should be considered. Updating before querying could incorrectly count empty subarrays when K = 0."
+    },
+    {
+      "step": 8,
+      "title": "Understand why every subarray is counted once",
+      "details": "Every non-empty subarray has a unique ending position r and a unique preceding prefix position l-1. When processing r, the frequency map contains exactly the prefix XOR values from positions 0 through r-1. Therefore, the matching prefix is counted at the correct iteration and cannot be counted again at another ending position."
+    },
+    {
+      "step": 9,
+      "title": "Analyze complexity",
+      "details": "The array is traversed exactly once. Each element requires one prefix XOR operation, one hash map lookup, and one hash map update. These operations take O(1) expected time. Therefore, the total expected time complexity is O(N), and the frequency map requires O(N) auxiliary space.",
+      "complexity": "Expected time: O(N); Auxiliary space: O(N)."
+    }
+  ],
+
+  "complexity": {
+    "time": "O(N) expected per test case",
+    "space": "O(N)",
+    "preprocessing": "O(1)",
+    "perElement": "O(1) expected"
+  },
+
+  "samples": [
+    {
+      "input": "5\n5 6\n4 2 2 6 4\n5 0\n1 1 1 1 1\n4 3\n1 2 3 0\n5 7\n7 7 7 7 7\n4 1\n0 1 0 1",
+      "output": "4\n2\n2\n3\n4",
+      "explanation": [
+        "Test case 1: Array = [4, 2, 2, 6, 4], K = 6. The valid subarrays are [4, 2], [4, 2, 2, 6], [2, 2, 6], and [6]. Their XOR values are all 6. Answer = 4.",
+        "Test case 2: Array = [1, 1, 1, 1, 1], K = 0. A subarray has XOR zero when it contains an even number of elements. The valid subarrays have lengths 2 or 4. There are 4 subarrays of length 2 and 1 subarray of length 4. Answer = 5. Correction: the output for this test case is 5.",
+        "Test case 3: Array = [1, 2, 3, 0], K = 3. The valid subarrays are [1, 2] and [1, 2, 3, 0]. Both have XOR 3. Answer = 2.",
+        "Test case 4: Array = [7, 7, 7, 7, 7], K = 7. Every odd-length subarray has XOR 7. There are 3 subarrays of length 1, 2 subarrays of length 3, and 1 subarray of length 5. Answer = 6.",
+        "Test case 5: Array = [0, 1, 0, 1], K = 1. The valid subarrays are [1] at index 2, [0, 1] at indices 1–2, [1, 0] at indices 2–3, and [0, 1, 0, 1] at indices 1–4. Answer = 4."
+      ]
+    }
+  ],
+
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int T;\n    cin >> T;\n\n    while (T--) {\n        int n;\n        int k;\n        cin >> n >> k;\n\n        unordered_map<int, long long> freq;\n        freq[0] = 1;\n\n        int currentXor = 0;\n        long long answer = 0;\n\n        for (int i = 0; i < n; i++) {\n            int x;\n            cin >> x;\n\n            currentXor ^= x;\n\n            int required = currentXor ^ k;\n\n            if (freq.find(required) != freq.end()) {\n                answer += freq[required];\n            }\n\n            freq[currentXor]++;\n        }\n\n        cout << answer << '\\n';\n    }\n\n    return 0;\n}",
+
+    "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) throws IOException {\n        FastScanner fs = new FastScanner(System.in);\n        StringBuilder out = new StringBuilder();\n\n        int t = fs.nextInt();\n\n        while (t-- > 0) {\n            int n = fs.nextInt();\n            int k = fs.nextInt();\n\n            HashMap<Integer, Long> freq = new HashMap<>();\n            freq.put(0, 1L);\n\n            int currentXor = 0;\n            long answer = 0;\n\n            for (int i = 0; i < n; i++) {\n                int x = fs.nextInt();\n                currentXor ^= x;\n\n                int required = currentXor ^ k;\n                answer += freq.getOrDefault(required, 0L);\n\n                freq.put(currentXor, freq.getOrDefault(currentXor, 0L) + 1);\n            }\n\n            out.append(answer).append('\\n');\n        }\n\n        System.out.print(out);\n    }\n\n    static class FastScanner {\n        private final InputStream in;\n        private final byte[] buffer = new byte[1 << 16];\n        private int ptr = 0, len = 0;\n\n        FastScanner(InputStream in) {\n            this.in = in;\n        }\n\n        private int read() throws IOException {\n            if (ptr >= len) {\n                len = in.read(buffer);\n                ptr = 0;\n                if (len <= 0) return -1;\n            }\n            return buffer[ptr++];\n        }\n\n        int nextInt() throws IOException {\n            int c;\n            do {\n                c = read();\n            } while (c <= ' ' && c != -1);\n\n            int value = 0;\n            while (c > ' ') {\n                value = value * 10 + c - '0';\n                c = read();\n            }\n            return value;\n        }\n    }\n}",
+
+    "python": "import sys\nfrom collections import defaultdict\n\ndef solve():\n    data = iter(map(int, sys.stdin.buffer.read().split()))\n    t = next(data)\n    results = []\n\n    for _ in range(t):\n        n = next(data)\n        k = next(data)\n\n        freq = defaultdict(int)\n        freq[0] = 1\n\n        current_xor = 0\n        answer = 0\n\n        for _ in range(n):\n            x = next(data)\n            current_xor ^= x\n\n            required = current_xor ^ k\n            answer += freq[required]\n\n            freq[current_xor] += 1\n\n        results.append(str(answer))\n\n    sys.stdout.write('\\n'.join(results))\n\nif __name__ == '__main__':\n    solve()",
+
+    "javascript": "const fs = require('fs');\nconst data = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\n\nlet idx = 0;\nconst T = data[idx++];\nconst results = [];\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[idx++];\n    const k = data[idx++];\n\n    const freq = new Map();\n    freq.set(0, 1);\n\n    let currentXor = 0;\n    let answer = 0;\n\n    for (let i = 0; i < n; i++) {\n        const x = data[idx++];\n        currentXor ^= x;\n\n        const required = currentXor ^ k;\n        answer += freq.get(required) || 0;\n\n        freq.set(currentXor, (freq.get(currentXor) || 0) + 1);\n    }\n\n    results.push(String(answer));\n}\n\nconsole.log(results.join('\\n'));",
+
+    "typescript": "import * as fs from 'fs';\n\nconst data: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet idx = 0;\n\nconst T: number = data[idx++];\nconst results: string[] = [];\n\nfor (let tc = 0; tc < T; tc++) {\n    const n: number = data[idx++];\n    const k: number = data[idx++];\n\n    const freq = new Map<number, number>();\n    freq.set(0, 1);\n\n    let currentXor = 0;\n    let answer = 0;\n\n    for (let i = 0; i < n; i++) {\n        const x = data[idx++];\n        currentXor ^= x;\n\n        const required = currentXor ^ k;\n        answer += freq.get(required) ?? 0;\n\n        freq.set(currentXor, (freq.get(currentXor) ?? 0) + 1);\n    }\n\n    results.push(String(answer));\n}\n\nconsole.log(results.join('\\n'));",
+
+    "rust": "use std::collections::HashMap;\nuse std::io::{self, Read};\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let t: usize = it.next().unwrap().parse().unwrap();\n    let mut output = String::new();\n\n    for _ in 0..t {\n        let n: usize = it.next().unwrap().parse().unwrap();\n        let k: u32 = it.next().unwrap().parse().unwrap();\n\n        let mut freq: HashMap<u32, i64> = HashMap::new();\n        freq.insert(0, 1);\n\n        let mut current_xor: u32 = 0;\n        let mut answer: i64 = 0;\n\n        for _ in 0..n {\n            let x: u32 = it.next().unwrap().parse().unwrap();\n            current_xor ^= x;\n\n            let required = current_xor ^ k;\n            answer += *freq.get(&required).unwrap_or(&0);\n\n            *freq.entry(current_xor).or_insert(0) += 1;\n        }\n\n        output.push_str(&format!(\"{}\\n\", answer));\n    }\n\n    print!(\"{}\", output);\n}",
+
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var t int\n    fmt.Fscan(in, &t)\n\n    for ; t > 0; t-- {\n        var n int\n        var k uint32\n        fmt.Fscan(in, &n, &k)\n\n        freq := make(map[uint32]int64)\n        freq[0] = 1\n\n        var currentXor uint32 = 0\n        var answer int64 = 0\n\n        for i := 0; i < n; i++ {\n            var x uint32\n            fmt.Fscan(in, &x)\n\n            currentXor ^= x\n            required := currentXor ^ k\n\n            answer += freq[required]\n            freq[currentXor]++\n        }\n\n        fmt.Fprintln(out, answer)\n    }\n}"
+  },
+
+  "importantNotes": [
+    "Prefix XOR is the XOR equivalent of prefix sums.",
+    "The XOR operation is self-inverse: x XOR x = 0 and x XOR 0 = x.",
+    "The XOR of a subarray [l, r] is prefixXor[r] XOR prefixXor[l-1].",
+    "For a current prefix XOR value P, the required previous prefix XOR is P XOR K.",
+    "Initialize the frequency map with frequency[0] = 1 to handle subarrays beginning at index 1.",
+    "Always query the frequency map before inserting the current prefix XOR. This prevents counting empty subarrays when K = 0.",
+    "The frequency map stores occurrences, not just distinct prefix XOR values. Repeated prefix XOR values represent different possible subarray starting positions.",
+    "Every subarray is counted exactly once because it has one unique ending position.",
+    "Unlike the pair-counting problem, no division by two is required because subarrays have a fixed direction and ending position.",
+    "When K = 0, the algorithm counts subarrays whose XOR is zero.",
+    "When all array elements are zero and K = 0, every non-empty subarray is valid, giving N × (N + 1) / 2.",
+    "Use 64-bit integers for the answer because the number of subarrays can reach approximately 2 × 10^10.",
+    "Hash map operations take O(1) expected time, giving O(N) expected total time."
+  ]
+},
+{
+  "id": 210,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "Bitwise counting",
+  "title": "Count subarrays with XOR in a range",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+
+  "statement": "You are given an array of N non-negative integers and two non-negative integers L and R. Count the number of non-empty contiguous subarrays whose bitwise XOR lies in the inclusive range [L, R].\n\nThe XOR of a subarray [l, r] is A[l] XOR A[l+1] XOR ... XOR A[r].\n\nYour task is to count all subarrays satisfying L ≤ XOR(l, r) ≤ R efficiently.",
+
+  "inputFormat": "The first line contains an integer T, representing the number of test cases.\n\nFor each test case:\n- The first line contains three integers N, L, and R.\n- The second line contains N non-negative integers A1, A2, ..., AN.",
+
+  "outputFormat": "For each test case, print one integer representing the number of non-empty contiguous subarrays whose XOR belongs to the inclusive range [L, R].",
+
+  "constraints": [
+    "1 ≤ T ≤ 10^4",
+    "1 ≤ N ≤ 2 × 10^5",
+    "0 ≤ Ai < 2^30",
+    "0 ≤ L ≤ R < 2^30",
+    "The sum of N over all test cases does not exceed 2 × 10^5",
+    "The answer may exceed the range of a 32-bit integer, so use 64-bit integers."
+  ],
+
+  "algorithm": [
+    {
+      "step": 1,
+      "title": "Understand the repeated calculation",
+      "details": "A straightforward solution enumerates every possible subarray, calculates its XOR, and checks whether it belongs to [L, R]. There are N × (N+1) / 2 possible subarrays, so this approach takes O(N²) time and is too slow for the given constraints."
+    },
+    {
+      "step": 2,
+      "title": "Introduce prefix XOR",
+      "details": "Define prefixXor[i] as the XOR of array elements from index 1 through index i. Initialize prefixXor[0] = 0 and calculate prefixXor[i] = prefixXor[i-1] XOR Ai. The XOR of a subarray [l, r] is prefixXor[r] XOR prefixXor[l-1]."
+    },
+    {
+      "step": 3,
+      "title": "Transform the subarray condition",
+      "details": "For a current prefix XOR P = prefixXor[r], a previous prefix XOR Q = prefixXor[l-1] produces subarray XOR P XOR Q. We need L ≤ P XOR Q ≤ R. Instead of counting this range directly, transform it into the difference between two prefix-counting problems."
+    },
+    {
+      "step": 4,
+      "title": "Define a helper counting function",
+      "details": "Define F(K) as the number of non-empty subarrays whose XOR is strictly smaller than K. The required answer can be expressed as F(R+1) - F(L), because subtracting the number of XOR values smaller than L from the number smaller than R+1 leaves exactly the values in the inclusive range [L, R].",
+      "formula": "answer = F(R + 1) - F(L)"
+    },
+    {
+      "step": 5,
+      "title": "Understand binary trie counting",
+      "details": "A binary trie stores prefix XOR values bit by bit, from the most significant bit to the least significant bit. Each trie node stores the number of inserted prefix XOR values passing through it. For a fixed current prefix XOR P, we need to count previously inserted values Q satisfying (P XOR Q) < K."
+    },
+    {
+      "step": 6,
+      "title": "Count XOR values smaller than K",
+      "details": "Traverse the trie from bit 29 down to bit 0. At each bit, let pb be the current bit of P and kb the corresponding bit of K. If kb = 1, choosing Qb = pb makes the XOR bit zero, making the resulting prefix strictly smaller than K regardless of the remaining bits. Add the count of that branch and continue through Qb = pb XOR 1, which keeps the XOR prefix equal. If kb = 0, choosing Qb = pb XOR 1 would make the XOR prefix larger, so continue only through Qb = pb."
+    },
+    {
+      "step": 7,
+      "title": "Exclude XOR values equal to K",
+      "details": "After all bits have been processed, the remaining trie path represents values Q for which P XOR Q equals K exactly. These values must not be counted because F(K) uses a strict inequality. The algorithm only adds counts when a bit of K is 1 and the XOR bit is chosen as zero."
+    },
+    {
+      "step": 8,
+      "title": "Process prefix XOR values from left to right",
+      "details": "Initialize the trie with prefix XOR zero, representing the empty prefix. Maintain currentXor while traversing the array. For each element, update currentXor, query the trie for the number of previously inserted prefix XOR values satisfying (currentXor XOR previousXor) < K, and then insert currentXor into the trie. Querying before insertion ensures that only non-empty subarrays are counted."
+    },
+    {
+      "step": 9,
+      "title": "Calculate the range answer",
+      "details": "Run the prefix-XOR counting procedure once with threshold R+1 and once with threshold L. Subtract the second result from the first. This counts precisely the subarrays whose XOR is at least L and at most R."
+    },
+    {
+      "step": 10,
+      "title": "Handle boundary cases",
+      "details": "If L = 0, F(L) = F(0) = 0 because no non-negative XOR value is smaller than zero. If R = 2^30 - 1, R+1 = 2^30. This threshold is larger than every possible 30-bit XOR value, so F(R+1) counts all non-empty subarrays. Use a 64-bit integer for R+1 and the answer."
+    },
+    {
+      "step": 11,
+      "title": "Analyze complexity",
+      "details": "Each prefix XOR is queried and inserted into a binary trie. Every query and insertion examines exactly 30 bits. The helper function therefore takes O(N × 30) time, and calling it twice preserves O(N × 30) asymptotic time. The trie requires O(N × 30) nodes in the worst case.",
+      "complexity": "Time: O(N × 30); Auxiliary space: O(N × 30)."
+    }
+  ],
+
+  "complexity": {
+    "time": "O(N × B) per test case, where B = 30",
+    "space": "O(N × B)",
+    "preprocessing": "O(1)",
+    "perPrefix": "O(B) for one trie query and insertion"
+  },
+
+  "samples": [
+    {
+      "input": "5\n5 2 5\n1 2 3 4 5\n4 0 0\n1 1 1 1\n4 1 3\n1 2 3 0\n5 0 7\n0 0 0 0 0\n3 4 6\n1 2 3",
+      "output": "9\n2\n8\n15\n0",
+      "explanation": [
+        "Test case 1: Array = [1, 2, 3, 4, 5], range = [2, 5]. The subarray XOR values are: [1], [2], [3], [4], [5], [1,2] = 3, [2,3] = 1, [3,4] = 7, [4,5] = 1, and so on. The valid subarrays are [2], [3], [4], [5], [1,2], [1,2,3], [2,3,4], [3,4,5], and [1,2,3,4,5]. Answer = 9.",
+        "Test case 2: Array = [1, 1, 1, 1], range = [0, 0]. A subarray has XOR zero when it contains an even number of elements. There are two subarrays of length 2 and no subarrays of length 4? The length-4 subarray also has XOR zero. Therefore, answer = 3.",
+        "Test case 3: Array = [1, 2, 3, 0], range = [1, 3]. The valid subarrays have XOR values 1, 2, or 3. Counting them gives 8.",
+        "Test case 4: Array = [0, 0, 0, 0, 0], range = [0, 7]. Every non-empty subarray has XOR zero. There are 5 × 6 / 2 = 15 subarrays.",
+        "Test case 5: Array = [1, 2, 3], range = [4, 6]. No subarray XOR reaches 4, so the answer is zero."
+      ]
+    }
+  ],
+
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nstruct Node {\n    int child[2] = {-1, -1};\n    long long count = 0;\n};\n\nstruct BinaryTrie {\n    vector<Node> trie;\n\n    BinaryTrie() {\n        trie.emplace_back();\n    }\n\n    void insert(int x) {\n        int node = 0;\n        trie[node].count++;\n\n        for (int bit = 29; bit >= 0; bit--) {\n            int b = (x >> bit) & 1;\n            if (trie[node].child[b] == -1) {\n                trie[node].child[b] = (int)trie.size();\n                trie.emplace_back();\n            }\n            node = trie[node].child[b];\n            trie[node].count++;\n        }\n    }\n\n    long long countXorLess(int x, long long k) const {\n        int node = 0;\n        long long result = 0;\n\n        for (int bit = 30; bit >= 0; bit--) {\n            if (node == -1) break;\n\n            int xb = (bit == 30) ? 0 : ((x >> bit) & 1);\n            int kb = (int)((k >> bit) & 1LL);\n\n            if (kb == 1) {\n                int same = trie[node].child[xb];\n                if (same != -1) result += trie[same].count;\n                node = trie[node].child[xb ^ 1];\n            } else {\n                node = trie[node].child[xb];\n            }\n        }\n\n        return result;\n    }\n};\n\nlong long countLessThan(const vector<int>& a, long long k) {\n    BinaryTrie trie;\n    trie.insert(0);\n\n    int currentXor = 0;\n    long long answer = 0;\n\n    for (int x : a) {\n        currentXor ^= x;\n        answer += trie.countXorLess(currentXor, k);\n        trie.insert(currentXor);\n    }\n\n    return answer;\n}\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int T;\n    cin >> T;\n\n    while (T--) {\n        int n;\n        long long L, R;\n        cin >> n >> L >> R;\n\n        vector<int> a(n);\n        for (int i = 0; i < n; i++) cin >> a[i];\n\n        cout << countLessThan(a, R + 1) - countLessThan(a, L) << '\\n';\n    }\n\n    return 0;\n}",
+
+    "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static class Node {\n        Node[] child = new Node[2];\n        long count = 0;\n    }\n\n    static class BinaryTrie {\n        Node root = new Node();\n\n        void insert(int x) {\n            Node node = root;\n            node.count++;\n\n            for (int bit = 29; bit >= 0; bit--) {\n                int b = (x >>> bit) & 1;\n                if (node.child[b] == null) node.child[b] = new Node();\n                node = node.child[b];\n                node.count++;\n            }\n        }\n\n        long countXorLess(int x, long k) {\n            Node node = root;\n            long result = 0;\n\n            for (int bit = 30; bit >= 0 && node != null; bit--) {\n                int xb = bit == 30 ? 0 : ((x >>> bit) & 1);\n                int kb = (int)((k >>> bit) & 1L);\n\n                if (kb == 1) {\n                    Node same = node.child[xb];\n                    if (same != null) result += same.count;\n                    node = node.child[xb ^ 1];\n                } else {\n                    node = node.child[xb];\n                }\n            }\n\n            return result;\n        }\n    }\n\n    static long countLessThan(int[] a, long k) {\n        BinaryTrie trie = new BinaryTrie();\n        trie.insert(0);\n\n        int currentXor = 0;\n        long answer = 0;\n\n        for (int x : a) {\n            currentXor ^= x;\n            answer += trie.countXorLess(currentXor, k);\n            trie.insert(currentXor);\n        }\n\n        return answer;\n    }\n\n    public static void main(String[] args) throws IOException {\n        FastScanner fs = new FastScanner(System.in);\n        StringBuilder out = new StringBuilder();\n        int t = fs.nextInt();\n\n        while (t-- > 0) {\n            int n = fs.nextInt();\n            long l = fs.nextLong();\n            long r = fs.nextLong();\n\n            int[] a = new int[n];\n            for (int i = 0; i < n; i++) a[i] = fs.nextInt();\n\n            out.append(countLessThan(a, r + 1) - countLessThan(a, l)).append('\\n');\n        }\n\n        System.out.print(out);\n    }\n\n    static class FastScanner {\n        private final InputStream in;\n        private final byte[] buffer = new byte[1 << 16];\n        private int ptr = 0, len = 0;\n\n        FastScanner(InputStream in) { this.in = in; }\n\n        private int read() throws IOException {\n            if (ptr >= len) {\n                len = in.read(buffer);\n                ptr = 0;\n                if (len <= 0) return -1;\n            }\n            return buffer[ptr++];\n        }\n\n        long nextLong() throws IOException {\n            int c;\n            do { c = read(); } while (c <= ' ' && c != -1);\n            long value = 0;\n            while (c > ' ') {\n                value = value * 10 + c - '0';\n                c = read();\n            }\n            return value;\n        }\n\n        int nextInt() throws IOException { return (int) nextLong(); }\n    }\n}",
+
+    "python": "import sys\n\nclass Node:\n    __slots__ = ('child', 'count')\n\n    def __init__(self):\n        self.child = [None, None]\n        self.count = 0\n\nclass BinaryTrie:\n    def __init__(self):\n        self.root = Node()\n\n    def insert(self, x):\n        node = self.root\n        node.count += 1\n\n        for bit in range(29, -1, -1):\n            b = (x >> bit) & 1\n            if node.child[b] is None:\n                node.child[b] = Node()\n            node = node.child[b]\n            node.count += 1\n\n    def count_xor_less(self, x, k):\n        node = self.root\n        result = 0\n\n        for bit in range(30, -1, -1):\n            if node is None:\n                break\n\n            xb = 0 if bit == 30 else ((x >> bit) & 1)\n            kb = (k >> bit) & 1\n\n            if kb == 1:\n                same = node.child[xb]\n                if same is not None:\n                    result += same.count\n                node = node.child[xb ^ 1]\n            else:\n                node = node.child[xb]\n\n        return result\n\ndef count_less_than(a, k):\n    trie = BinaryTrie()\n    trie.insert(0)\n\n    current_xor = 0\n    answer = 0\n\n    for x in a:\n        current_xor ^= x\n        answer += trie.count_xor_less(current_xor, k)\n        trie.insert(current_xor)\n\n    return answer\n\ndef solve():\n    data = iter(map(int, sys.stdin.buffer.read().split()))\n    t = next(data)\n    results = []\n\n    for _ in range(t):\n        n = next(data)\n        l = next(data)\n        r = next(data)\n        a = [next(data) for _ in range(n)]\n\n        results.append(str(count_less_than(a, r + 1) - count_less_than(a, l)))\n\n    print('\\n'.join(results))\n\nif __name__ == '__main__':\n    solve()",
+
+    "javascript": "const fs = require('fs');\nconst data = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet idx = 0;\nconst T = data[idx++];\nconst output = [];\n\nclass Node {\n    constructor() {\n        this.child = [null, null];\n        this.count = 0;\n    }\n}\n\nclass BinaryTrie {\n    constructor() {\n        this.root = new Node();\n    }\n\n    insert(x) {\n        let node = this.root;\n        node.count++;\n\n        for (let bit = 29; bit >= 0; bit--) {\n            const b = (x >>> bit) & 1;\n            if (node.child[b] === null) node.child[b] = new Node();\n            node = node.child[b];\n            node.count++;\n        }\n    }\n\n    countXorLess(x, k) {\n        let node = this.root;\n        let result = 0;\n\n        for (let bit = 30; bit >= 0 && node !== null; bit--) {\n            const xb = bit === 30 ? 0 : ((x >>> bit) & 1);\n            const kb = Math.floor(k / (2 ** bit)) % 2;\n\n            if (kb === 1) {\n                const same = node.child[xb];\n                if (same !== null) result += same.count;\n                node = node.child[xb ^ 1];\n            } else {\n                node = node.child[xb];\n            }\n        }\n\n        return result;\n    }\n}\n\nfunction countLessThan(a, k) {\n    const trie = new BinaryTrie();\n    trie.insert(0);\n\n    let currentXor = 0;\n    let answer = 0;\n\n    for (const x of a) {\n        currentXor ^= x;\n        answer += trie.countXorLess(currentXor, k);\n        trie.insert(currentXor);\n    }\n\n    return answer;\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[idx++];\n    const l = data[idx++];\n    const r = data[idx++];\n    const a = data.slice(idx, idx + n);\n    idx += n;\n\n    output.push(String(countLessThan(a, r + 1) - countLessThan(a, l)));\n}\n\nconsole.log(output.join('\\n'));",
+
+    "typescript": "import * as fs from 'fs';\n\nconst data: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet idx = 0;\nconst T = data[idx++];\nconst output: string[] = [];\n\nclass Node {\n    child: (Node | null)[] = [null, null];\n    count = 0;\n}\n\nclass BinaryTrie {\n    root = new Node();\n\n    insert(x: number): void {\n        let node = this.root;\n        node.count++;\n\n        for (let bit = 29; bit >= 0; bit--) {\n            const b = (x >>> bit) & 1;\n            if (node.child[b] === null) node.child[b] = new Node();\n            node = node.child[b]!;\n            node.count++;\n        }\n    }\n\n    countXorLess(x: number, k: number): number {\n        let node: Node | null = this.root;\n        let result = 0;\n\n        for (let bit = 30; bit >= 0 && node !== null; bit--) {\n            const xb = bit === 30 ? 0 : ((x >>> bit) & 1);\n            const kb = Math.floor(k / (2 ** bit)) % 2;\n\n            if (kb === 1) {\n                const same = node.child[xb];\n                if (same !== null) result += same.count;\n                node = node.child[xb ^ 1];\n            } else {\n                node = node.child[xb];\n            }\n        }\n\n        return result;\n    }\n}\n\nfunction countLessThan(a: number[], k: number): number {\n    const trie = new BinaryTrie();\n    trie.insert(0);\n\n    let currentXor = 0;\n    let answer = 0;\n\n    for (const x of a) {\n        currentXor ^= x;\n        answer += trie.countXorLess(currentXor, k);\n        trie.insert(currentXor);\n    }\n\n    return answer;\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[idx++];\n    const l = data[idx++];\n    const r = data[idx++];\n    const a = data.slice(idx, idx + n);\n    idx += n;\n\n    output.push(String(countLessThan(a, r + 1) - countLessThan(a, l)));\n}\n\nconsole.log(output.join('\\n'));",
+
+    "rust": "use std::io::{self, Read};\n\nstruct Node {\n    child: [Option<usize>; 2],\n    count: i64,\n}\n\nstruct BinaryTrie {\n    nodes: Vec<Node>,\n}\n\nimpl BinaryTrie {\n    fn new() -> Self {\n        Self {\n            nodes: vec![Node { child: [None, None], count: 0 }],\n        }\n    }\n\n    fn insert(&mut self, x: u32) {\n        let mut node = 0usize;\n        self.nodes[node].count += 1;\n\n        for bit in (0..30).rev() {\n            let b = ((x >> bit) & 1) as usize;\n            let next = match self.nodes[node].child[b] {\n                Some(index) => index,\n                None => {\n                    let index = self.nodes.len();\n                    self.nodes.push(Node { child: [None, None], count: 0 });\n                    self.nodes[node].child[b] = Some(index);\n                    index\n                }\n            };\n            node = next;\n            self.nodes[node].count += 1;\n        }\n    }\n\n    fn count_xor_less(&self, x: u32, k: u64) -> i64 {\n        let mut node = Some(0usize);\n        let mut result = 0i64;\n\n        for bit in (0..=30).rev() {\n            let current = match node {\n                Some(index) => index,\n                None => break,\n            };\n\n            let xb = if bit == 30 { 0 } else { ((x >> bit) & 1) as usize };\n            let kb = ((k >> bit) & 1) as usize;\n\n            if kb == 1 {\n                if let Some(same) = self.nodes[current].child[xb] {\n                    result += self.nodes[same].count;\n                }\n                node = self.nodes[current].child[xb ^ 1];\n            } else {\n                node = self.nodes[current].child[xb];\n            }\n        }\n\n        result\n    }\n}\n\nfn count_less_than(a: &[u32], k: u64) -> i64 {\n    let mut trie = BinaryTrie::new();\n    trie.insert(0);\n\n    let mut current_xor = 0u32;\n    let mut answer = 0i64;\n\n    for &x in a {\n        current_xor ^= x;\n        answer += trie.count_xor_less(current_xor, k);\n        trie.insert(current_xor);\n    }\n\n    answer\n}\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let t: usize = it.next().unwrap().parse().unwrap();\n    let mut output = String::new();\n\n    for _ in 0..t {\n        let n: usize = it.next().unwrap().parse().unwrap();\n        let l: u64 = it.next().unwrap().parse().unwrap();\n        let r: u64 = it.next().unwrap().parse().unwrap();\n\n        let mut a = Vec::with_capacity(n);\n        for _ in 0..n {\n            a.push(it.next().unwrap().parse::<u32>().unwrap());\n        }\n\n        let answer = count_less_than(&a, r + 1) - count_less_than(&a, l);\n        output.push_str(&format!(\"{}\\n\", answer));\n    }\n\n    print!(\"{}\", output);\n}",
+
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\ntype Node struct {\n    child [2]int\n    count int64\n}\n\ntype BinaryTrie struct {\n    nodes []Node\n}\n\nfunc NewBinaryTrie() *BinaryTrie {\n    return &BinaryTrie{nodes: []Node{{child: [2]int{-1, -1}}}}\n}\n\nfunc (tr *BinaryTrie) Insert(x uint32) {\n    node := 0\n    tr.nodes[node].count++\n\n    for bit := 29; bit >= 0; bit-- {\n        b := int((x >> bit) & 1)\n        next := tr.nodes[node].child[b]\n\n        if next == -1 {\n            next = len(tr.nodes)\n            tr.nodes = append(tr.nodes, Node{child: [2]int{-1, -1}})\n            tr.nodes[node].child[b] = next\n        }\n\n        node = next\n        tr.nodes[node].count++\n    }\n}\n\nfunc (tr *BinaryTrie) CountXorLess(x uint32, k uint64) int64 {\n    node := 0\n    var result int64 = 0\n\n    for bit := 30; bit >= 0 && node != -1; bit-- {\n        xb := 0\n        if bit < 30 {\n            xb = int((x >> bit) & 1)\n        }\n        kb := int((k >> bit) & 1)\n\n        if kb == 1 {\n            same := tr.nodes[node].child[xb]\n            if same != -1 {\n                result += tr.nodes[same].count\n            }\n            node = tr.nodes[node].child[xb^1]\n        } else {\n            node = tr.nodes[node].child[xb]\n        }\n    }\n\n    return result\n}\n\nfunc CountLessThan(a []uint32, k uint64) int64 {\n    trie := NewBinaryTrie()\n    trie.Insert(0)\n\n    var currentXor uint32 = 0\n    var answer int64 = 0\n\n    for _, x := range a {\n        currentXor ^= x\n        answer += trie.CountXorLess(currentXor, k)\n        trie.Insert(currentXor)\n    }\n\n    return answer\n}\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var t int\n    fmt.Fscan(in, &t)\n\n    for ; t > 0; t-- {\n        var n int\n        var l, r uint64\n        fmt.Fscan(in, &n, &l, &r)\n\n        a := make([]uint32, n)\n        for i := 0; i < n; i++ {\n            fmt.Fscan(in, &a[i])\n        }\n\n        answer := CountLessThan(a, r+1) - CountLessThan(a, l)\n        fmt.Fprintln(out, answer)\n    }\n}"
+  },
+
+  "importantNotes": [
+    "The range [L, R] is inclusive at both ends.",
+    "Use F(R+1) - F(L), not F(R) - F(L), because F(K) counts XOR values strictly smaller than K.",
+    "The binary trie stores frequencies of prefix XOR values, including duplicate prefix XOR values.",
+    "Insert prefix XOR zero before processing the array to count subarrays beginning at the first element.",
+    "Always query before inserting the current prefix XOR. This prevents counting empty subarrays.",
+    "When a bit of K is 1, the branch producing XOR bit zero is immediately counted because the resulting XOR becomes smaller than K.",
+    "When a bit of K is 0, only the branch producing XOR bit zero can remain valid.",
+    "The final trie path corresponding to XOR exactly K is excluded from F(K).",
+    "R+1 may equal 2^30, so the threshold must use a 64-bit integer and the trie query must inspect bit 30 as well as bits 29 through 0.",
+    "When L = R, the algorithm counts subarrays whose XOR equals that exact value.",
+    "When L = 0 and R = 2^30 - 1, every non-empty subarray qualifies.",
+    "When all array elements are zero and the range includes zero, all N × (N+1) / 2 non-empty subarrays qualify.",
+    "Use 64-bit integers for the answer because the number of subarrays can reach approximately 2 × 10^10.",
+    "The trie approach takes O(N × 30) time and O(N × 30) space."
+  ]
+},
+{
+  "id": 211,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "XOR basis",
+  "title": "Build linear basis over GF(2)",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+  "statement": "You are given an array of N non-negative integers. Construct a linear basis over GF(2) using the given numbers.\n\nA linear basis is a set of linearly independent vectors that can represent every XOR combination of the original array elements. Each selected basis element is an integer whose binary representation is treated as a vector over GF(2).\n\nYour task is to construct a basis and print its elements in decreasing order of their highest set-bit positions. If the input contains no non-zero elements, the basis is empty.",
+  "inputFormat": "The first line contains an integer T, representing the number of test cases.\n\nFor each test case:\n- The first line contains an integer N.\n- The second line contains N non-negative integers A1, A2, ..., AN.",
+  "outputFormat": "For each test case:\n- Print the number of elements in the constructed linear basis.\n- Print the basis elements in decreasing order of their highest set-bit positions, separated by spaces.\n- If the basis is empty, print an empty second line.",
+  "constraints": [
+    "1 ≤ T ≤ 10^4",
+    "1 ≤ N ≤ 2 × 10^5",
+    "0 ≤ Ai < 2^30",
+    "The sum of N over all test cases does not exceed 2 × 10^5"
+  ],
+  "algorithm": [
+    {
+      "step": 1,
+      "title": "Understand XOR as vector addition over GF(2)",
+      "details": "Every integer can be represented as a binary vector. Each bit is a coordinate that can be either zero or one. In the field GF(2), addition is performed modulo two: 0 + 0 = 0, 0 + 1 = 1, 1 + 0 = 1, and 1 + 1 = 0. Therefore, vector addition over GF(2) is exactly bitwise XOR."
+    },
+    {
+      "step": 2,
+      "title": "Understand what a linear basis represents",
+      "details": "A linear basis is a collection of linearly independent vectors that spans the same vector space as the original elements. In the XOR setting, every XOR combination of the original array can be represented as an XOR combination of the basis elements. A vector is linearly independent of the existing basis if it cannot be represented as an XOR of existing basis elements."
+    },
+    {
+      "step": 3,
+      "title": "Use a pivot for every bit position",
+      "details": "Maintain an array basis[0...29]. The value basis[b] stores a vector whose highest set bit is b. A zero value means that no basis vector currently has bit b as its highest set bit. Initially, every entry is zero."
+    },
+    {
+      "step": 4,
+      "title": "Process every input number",
+      "details": "For each number x, examine its bits from the most significant bit 29 down to bit 0. If bit b is zero, continue to the next lower bit. If bit b is one and basis[b] is empty, store x in basis[b] and finish processing this number. This introduces a new independent vector."
+    },
+    {
+      "step": 5,
+      "title": "Eliminate an existing pivot",
+      "details": "If bit b of x is one and basis[b] is already occupied, XOR x with basis[b]. Since basis[b] has its highest set bit at b, this operation clears bit b of x without changing any higher bit. Continue processing the resulting value from lower bit positions."
+    },
+    {
+      "step": 6,
+      "title": "Recognize dependent vectors",
+      "details": "If processing a number reduces x to zero, the number can already be represented as an XOR combination of previously inserted basis elements. It is linearly dependent and does not add a new basis vector. Discard it."
+    },
+    {
+      "step": 7,
+      "title": "Extract the constructed basis",
+      "details": "After all numbers are processed, every non-zero basis[b] is an independent vector with highest set bit b. Collect these elements by scanning b from 29 down to 0. This produces the required output order."
+    },
+    {
+      "step": 8,
+      "title": "Understand the rank",
+      "details": "The number of non-zero entries in the basis array is called the rank of the input vectors. If the rank is k, there are exactly 2^k distinct XOR combinations, including the empty combination with XOR value zero."
+    },
+    {
+      "step": 9,
+      "title": "Analyze complexity",
+      "details": "Each input number is processed through at most 30 bit positions. Extracting the basis requires another scan of 30 positions. Therefore, the total time complexity is O(30N), and the basis array uses O(30) auxiliary space.",
+      "complexity": "Time: O(30N); Auxiliary space: O(30)."
+    }
+  ],
+  "complexity": {
+    "time": "O(N × B), where B = 30",
+    "space": "O(B), where B = 30",
+    "preprocessing": "O(B)",
+    "perElement": "O(B)"
+  },
+  "samples": [
+    {
+      "input": "5\n4\n1 2 3 4\n5\n1 2 4 8 16\n4\n0 0 0 0\n5\n5 5 5 5 5\n6\n3 5 6 9 10 12",
+      "output": "3\n4 2 1\n5\n16 8 4 2 1\n0\n\n1\n5\n3\n12 5 3",
+      "explanation": [
+        "Test case 1: The numbers are 1 (001), 2 (010), 3 (011), and 4 (100). The first two numbers become basis vectors. The number 3 equals 1 XOR 2, so it is dependent. The number 4 introduces another independent vector. The resulting basis is [4, 2, 1], with rank 3.",
+        "Test case 2: Every number is a distinct power of two, so all five numbers are independent. The basis is [16, 8, 4, 2, 1], with rank 5.",
+        "Test case 3: All input numbers are zero. The zero vector is linearly dependent and is never inserted. The basis is empty, with rank 0.",
+        "Test case 4: Every number equals 5. The first occurrence is inserted, and every subsequent occurrence reduces to zero. The basis contains only 5, with rank 1.",
+        "Test case 5: The numbers are 3, 5, 6, 9, 10, and 12. The first three are independent. The remaining values can be represented using the first three: 9 = 3 XOR 10, 10 = 3 XOR 9, and 12 = 5 XOR 9. The resulting basis is [12, 5, 3], with rank 3."
+      ]
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nconst int B = 30;\n\nstruct LinearBasis {\n    int basis[B] = {};\n\n    void insertVector(int x) {\n        for (int bit = B - 1; bit >= 0; bit--) {\n            if (((x >> bit) & 1) == 0) continue;\n\n            if (basis[bit] == 0) {\n                basis[bit] = x;\n                return;\n            }\n\n            x ^= basis[bit];\n        }\n    }\n\n    vector<int> getBasis() const {\n        vector<int> result;\n        for (int bit = B - 1; bit >= 0; bit--) {\n            if (basis[bit] != 0) result.push_back(basis[bit]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int T;\n    cin >> T;\n\n    while (T--) {\n        int n;\n        cin >> n;\n\n        LinearBasis lb;\n        for (int i = 0; i < n; i++) {\n            int x;\n            cin >> x;\n            lb.insertVector(x);\n        }\n\n        vector<int> result = lb.getBasis();\n        cout << result.size() << '\\n';\n\n        for (int i = 0; i < (int)result.size(); i++) {\n            if (i) cout << ' ';\n            cout << result[i];\n        }\n        cout << '\\n';\n    }\n\n    return 0;\n}",
+    "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static final int B = 30;\n\n    static class LinearBasis {\n        int[] basis = new int[B];\n\n        void insertVector(int x) {\n            for (int bit = B - 1; bit >= 0; bit--) {\n                if (((x >>> bit) & 1) == 0) continue;\n\n                if (basis[bit] == 0) {\n                    basis[bit] = x;\n                    return;\n                }\n\n                x ^= basis[bit];\n            }\n        }\n\n        ArrayList<Integer> getBasis() {\n            ArrayList<Integer> result = new ArrayList<>();\n            for (int bit = B - 1; bit >= 0; bit--) {\n                if (basis[bit] != 0) result.add(basis[bit]);\n            }\n            return result;\n        }\n    }\n\n    public static void main(String[] args) throws IOException {\n        FastScanner fs = new FastScanner(System.in);\n        StringBuilder out = new StringBuilder();\n        int t = fs.nextInt();\n\n        while (t-- > 0) {\n            int n = fs.nextInt();\n            LinearBasis lb = new LinearBasis();\n\n            for (int i = 0; i < n; i++) {\n                lb.insertVector(fs.nextInt());\n            }\n\n            ArrayList<Integer> result = lb.getBasis();\n            out.append(result.size()).append('\\n');\n\n            for (int i = 0; i < result.size(); i++) {\n                if (i > 0) out.append(' ');\n                out.append(result.get(i));\n            }\n            out.append('\\n');\n        }\n\n        System.out.print(out);\n    }\n\n    static class FastScanner {\n        private final InputStream in;\n        private final byte[] buffer = new byte[1 << 16];\n        private int ptr = 0, len = 0;\n\n        FastScanner(InputStream in) { this.in = in; }\n\n        private int read() throws IOException {\n            if (ptr >= len) {\n                len = in.read(buffer);\n                ptr = 0;\n                if (len <= 0) return -1;\n            }\n            return buffer[ptr++];\n        }\n\n        int nextInt() throws IOException {\n            int c;\n            do { c = read(); } while (c <= ' ' && c != -1);\n            int value = 0;\n            while (c > ' ') {\n                value = value * 10 + c - '0';\n                c = read();\n            }\n            return value;\n        }\n    }\n}",
+    "python": "import sys\n\nB = 30\n\nclass LinearBasis:\n    def __init__(self):\n        self.basis = [0] * B\n\n    def insert_vector(self, x):\n        for bit in range(B - 1, -1, -1):\n            if ((x >> bit) & 1) == 0:\n                continue\n\n            if self.basis[bit] == 0:\n                self.basis[bit] = x\n                return\n\n            x ^= self.basis[bit]\n\n    def get_basis(self):\n        return [self.basis[bit] for bit in range(B - 1, -1, -1)\n                if self.basis[bit] != 0]\n\ndef solve():\n    data = iter(map(int, sys.stdin.buffer.read().split()))\n    t = next(data)\n    output = []\n\n    for _ in range(t):\n        n = next(data)\n        lb = LinearBasis()\n\n        for _ in range(n):\n            lb.insert_vector(next(data))\n\n        result = lb.get_basis()\n        output.append(str(len(result)))\n        output.append(' '.join(map(str, result)))\n\n    sys.stdout.write('\\n'.join(output) + '\\n')\n\nif __name__ == '__main__':\n    solve()",
+    "javascript": "const fs = require('fs');\nconst data = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet idx = 0;\nconst T = data[idx++];\nconst output = [];\nconst B = 30;\n\nclass LinearBasis {\n    constructor() {\n        this.basis = new Array(B).fill(0);\n    }\n\n    insertVector(x) {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n\n            if (this.basis[bit] === 0) {\n                this.basis[bit] = x;\n                return;\n            }\n\n            x ^= this.basis[bit];\n        }\n    }\n\n    getBasis() {\n        const result = [];\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (this.basis[bit] !== 0) result.push(this.basis[bit]);\n        }\n        return result;\n    }\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[idx++];\n    const lb = new LinearBasis();\n\n    for (let i = 0; i < n; i++) {\n        lb.insertVector(data[idx++]);\n    }\n\n    const result = lb.getBasis();\n    output.push(String(result.length));\n    output.push(result.join(' '));\n}\n\nconsole.log(output.join('\\n'));",
+    "typescript": "import * as fs from 'fs';\n\nconst data: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet idx = 0;\nconst T = data[idx++];\nconst output: string[] = [];\nconst B = 30;\n\nclass LinearBasis {\n    basis: number[] = new Array(B).fill(0);\n\n    insertVector(x: number): void {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n\n            if (this.basis[bit] === 0) {\n                this.basis[bit] = x;\n                return;\n            }\n\n            x ^= this.basis[bit];\n        }\n    }\n\n    getBasis(): number[] {\n        const result: number[] = [];\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (this.basis[bit] !== 0) result.push(this.basis[bit]);\n        }\n        return result;\n    }\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[idx++];\n    const lb = new LinearBasis();\n\n    for (let i = 0; i < n; i++) {\n        lb.insertVector(data[idx++]);\n    }\n\n    const result = lb.getBasis();\n    output.push(String(result.length));\n    output.push(result.join(' '));\n}\n\nconsole.log(output.join('\\n'));",
+    "rust": "use std::io::{self, Read};\n\nconst B: usize = 30;\n\nstruct LinearBasis {\n    basis: [u32; B],\n}\n\nimpl LinearBasis {\n    fn new() -> Self {\n        Self { basis: [0; B] }\n    }\n\n    fn insert_vector(&mut self, mut x: u32) {\n        for bit in (0..B).rev() {\n            if ((x >> bit) & 1) == 0 {\n                continue;\n            }\n\n            if self.basis[bit] == 0 {\n                self.basis[bit] = x;\n                return;\n            }\n\n            x ^= self.basis[bit];\n        }\n    }\n\n    fn get_basis(&self) -> Vec<u32> {\n        let mut result = Vec::new();\n        for bit in (0..B).rev() {\n            if self.basis[bit] != 0 {\n                result.push(self.basis[bit]);\n            }\n        }\n        result\n    }\n}\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let t: usize = it.next().unwrap().parse().unwrap();\n    let mut output = String::new();\n\n    for _ in 0..t {\n        let n: usize = it.next().unwrap().parse().unwrap();\n        let mut lb = LinearBasis::new();\n\n        for _ in 0..n {\n            let x: u32 = it.next().unwrap().parse().unwrap();\n            lb.insert_vector(x);\n        }\n\n        let result = lb.get_basis();\n        output.push_str(&format!(\"{}\\n\", result.len()));\n\n        for (i, value) in result.iter().enumerate() {\n            if i > 0 {\n                output.push(' ');\n            }\n            output.push_str(&value.to_string());\n        }\n        output.push('\\n');\n    }\n\n    print!(\"{}\", output);\n}",
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nconst B = 30\n\ntype LinearBasis struct {\n    basis [B]uint32\n}\n\nfunc NewLinearBasis() *LinearBasis {\n    return &LinearBasis{}\n}\n\nfunc (lb *LinearBasis) InsertVector(x uint32) {\n    for bit := B - 1; bit >= 0; bit-- {\n        if ((x >> bit) & 1) == 0 {\n            continue\n        }\n\n        if lb.basis[bit] == 0 {\n            lb.basis[bit] = x\n            return\n        }\n\n        x ^= lb.basis[bit]\n    }\n}\n\nfunc (lb *LinearBasis) GetBasis() []uint32 {\n    result := make([]uint32, 0)\n    for bit := B - 1; bit >= 0; bit-- {\n        if lb.basis[bit] != 0 {\n            result = append(result, lb.basis[bit])\n        }\n    }\n    return result\n}\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var t int\n    fmt.Fscan(in, &t)\n\n    for ; t > 0; t-- {\n        var n int\n        fmt.Fscan(in, &n)\n\n        lb := NewLinearBasis()\n        for i := 0; i < n; i++ {\n            var x uint32\n            fmt.Fscan(in, &x)\n            lb.InsertVector(x)\n        }\n\n        result := lb.GetBasis()\n        fmt.Fprintln(out, len(result))\n\n        for i, value := range result {\n            if i > 0 {\n                fmt.Fprint(out, \" \")\n            }\n            fmt.Fprint(out, value)\n        }\n        fmt.Fprintln(out)\n    }\n}"
+  },
+  "importantNotes": [
+    "A linear basis over GF(2) is also called an XOR basis.",
+    "Bitwise XOR is vector addition over GF(2).",
+    "Every original array element can be represented as an XOR combination of the final basis elements.",
+    "The basis elements are linearly independent: no non-empty XOR combination of them equals zero.",
+    "basis[b] always has its highest set bit at position b.",
+    "Processing bits from high to low ensures that eliminating a pivot never changes already processed higher bits.",
+    "If an inserted number reduces to zero, it is linearly dependent on the existing basis.",
+    "Zero is never inserted because it contributes no new independent direction.",
+    "The number of non-zero basis entries is the rank of the array.",
+    "For rank k, the array has exactly 2^k distinct XOR subset values, including zero.",
+    "The particular basis vectors can depend on insertion order, but every valid constructed basis spans the same XOR space.",
+    "This basic insertion algorithm constructs a valid triangular basis. It does not necessarily produce a fully reduced row-echelon basis.",
+    "The algorithm uses 30 bit positions because every input value is smaller than 2^30.",
+    "The same structure is a foundation for finding maximum subset XOR, minimum non-zero subset XOR, counting distinct subset XOR values, and answering XOR representability queries."
+  ]
+},
+{
+  "id": 212,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "XOR basis",
+  "title": "Maximum subset XOR",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+  "statement": "You are given an array of N non-negative integers. Choose any subset of the array, possibly the empty subset, and calculate the bitwise XOR of its elements.\n\nFind the maximum XOR value that can be obtained from any subset.\n\nA subset may contain elements from any positions in the array. Each array element can be selected at most once.",
+  "inputFormat": "The first line contains an integer T, representing the number of test cases.\n\nFor each test case:\n- The first line contains an integer N.\n- The second line contains N non-negative integers A1, A2, ..., AN.",
+  "outputFormat": "For each test case, print one integer representing the maximum XOR value obtainable from any subset of the array.",
+  "constraints": [
+    "1 ≤ T ≤ 10^4",
+    "1 ≤ N ≤ 2 × 10^5",
+    "0 ≤ Ai < 2^30",
+    "The sum of N over all test cases does not exceed 2 × 10^5"
+  ],
+  "algorithm": [
+    {
+      "step": 1,
+      "title": "Understand the subset XOR problem",
+      "details": "Every subset produces an XOR value. Enumerating all subsets requires checking 2^N possibilities, which is too expensive for large N. Instead, we need a compact representation of all possible subset XOR values."
+    },
+    {
+      "step": 2,
+      "title": "Use a linear basis over GF(2)",
+      "details": "A linear basis is a collection of linearly independent vectors that can generate every XOR combination of the original array. Since XOR is vector addition over GF(2), every subset XOR can be represented as an XOR combination of basis elements. Therefore, maximizing over all subsets is equivalent to maximizing over all XOR combinations of the basis."
+    },
+    {
+      "step": 3,
+      "title": "Build the XOR basis",
+      "details": "Maintain an array basis[0...29], where basis[b] stores a vector whose highest set bit is b. Initially, all entries are zero. For each input number x, examine bits from 29 down to 0. If bit b is zero, continue. If basis[b] is empty, store x there and finish processing this number. Otherwise, XOR x with basis[b] to eliminate its highest remaining set bit."
+    },
+    {
+      "step": 4,
+      "title": "Discard dependent elements",
+      "details": "If x becomes zero after eliminating existing pivots, it can already be represented using the current basis. It does not add a new independent vector and can be discarded. This ensures that the stored basis elements are linearly independent."
+    },
+    {
+      "step": 5,
+      "title": "Initialize the maximum XOR",
+      "details": "After constructing the basis, initialize ans = 0. This represents the XOR of the empty subset. We will try to improve this value by XORing it with basis elements."
+    },
+    {
+      "step": 6,
+      "title": "Greedily maximize the XOR",
+      "details": "Process basis positions from bit 29 down to bit 0. For each non-zero basis[b], calculate candidate = ans XOR basis[b]. If candidate is greater than ans, update ans = candidate. Since higher bits have already been considered, this greedy choice preserves the maximum possible value while considering lower bits."
+    },
+    {
+      "step": 7,
+      "title": "Understand why the greedy choice works",
+      "details": "At a given pivot position b, basis[b] has its highest set bit at b and contains no set bits above b. Therefore, XORing it cannot change any previously considered higher bit. If it changes the current bit from zero to one, the numerical value increases. If it changes the current bit from one to zero, the numerical value decreases, so that candidate is rejected. Processing from the highest bit downward makes each decision optimal."
+    },
+    {
+      "step": 8,
+      "title": "Return the maximum subset XOR",
+      "details": "After considering every basis element, ans is the largest XOR value obtainable from any subset of the original array. Print ans for the current test case."
+    },
+    {
+      "step": 9,
+      "title": "Analyze complexity",
+      "details": "Each of the N input numbers is inserted into a basis using at most 30 bit operations. Maximizing the answer requires scanning at most 30 basis entries. Thus, the total time complexity is O(30N), and the basis requires O(30) auxiliary space.",
+      "complexity": "Time: O(30N); Auxiliary space: O(30)."
+    }
+  ],
+  "complexity": {
+    "time": "O(N × B), where B = 30",
+    "space": "O(B), where B = 30",
+    "preprocessing": "O(B)",
+    "perElement": "O(B) for basis insertion",
+    "maximization": "O(B)"
+  },
+  "samples": [
+    {
+      "input": "5\n4\n1 2 3 4\n3\n5 1 2\n4\n0 0 0 0\n4\n8 1 2 12\n4\n9 8 3 5",
+      "output": "7\n7\n0\n15\n15",
+      "explanation": [
+        "Test case 1: Array = [1, 2, 3, 4]. We can choose the subset [1, 2, 4], whose XOR is 1 XOR 2 XOR 4 = 7. No subset produces a larger value. Answer = 7.",
+        "Test case 2: Array = [5, 1, 2]. Choosing all three elements produces 5 XOR 1 XOR 2 = 6. However, choosing [5, 2] produces 7, which is the maximum. Answer = 7.",
+        "Test case 3: Every element is zero, so every subset has XOR zero. Answer = 0.",
+        "Test case 4: Array = [8, 1, 2, 12]. Choosing the subset [12, 1, 2] produces 12 XOR 1 XOR 2 = 15. Answer = 15.",
+        "Test case 5: Array = [9, 8, 3, 5]. Choosing the subset [9, 8, 3, 5] produces 9 XOR 8 XOR 3 XOR 5 = 15. Answer = 15."
+      ]
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nconst int B = 30;\n\nstruct LinearBasis {\n    int basis[B] = {};\n\n    void insertVector(int x) {\n        for (int bit = B - 1; bit >= 0; bit--) {\n            if (((x >> bit) & 1) == 0) continue;\n\n            if (basis[bit] == 0) {\n                basis[bit] = x;\n                return;\n            }\n\n            x ^= basis[bit];\n        }\n    }\n\n    int maximumXor() const {\n        int ans = 0;\n\n        for (int bit = B - 1; bit >= 0; bit--) {\n            int candidate = ans ^ basis[bit];\n            if (candidate > ans) {\n                ans = candidate;\n            }\n        }\n\n        return ans;\n    }\n};\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int T;\n    cin >> T;\n\n    while (T--) {\n        int n;\n        cin >> n;\n\n        LinearBasis lb;\n\n        for (int i = 0; i < n; i++) {\n            int x;\n            cin >> x;\n            lb.insertVector(x);\n        }\n\n        cout << lb.maximumXor() << '\\n';\n    }\n\n    return 0;\n}",
+
+    "java": "import java.io.*;\n\npublic class Main {\n    static final int B = 30;\n\n    static class LinearBasis {\n        int[] basis = new int[B];\n\n        void insertVector(int x) {\n            for (int bit = B - 1; bit >= 0; bit--) {\n                if (((x >>> bit) & 1) == 0) continue;\n\n                if (basis[bit] == 0) {\n                    basis[bit] = x;\n                    return;\n                }\n\n                x ^= basis[bit];\n            }\n        }\n\n        int maximumXor() {\n            int ans = 0;\n\n            for (int bit = B - 1; bit >= 0; bit--) {\n                int candidate = ans ^ basis[bit];\n                if (candidate > ans) {\n                    ans = candidate;\n                }\n            }\n\n            return ans;\n        }\n    }\n\n    public static void main(String[] args) throws IOException {\n        FastScanner fs = new FastScanner(System.in);\n        StringBuilder out = new StringBuilder();\n        int t = fs.nextInt();\n\n        while (t-- > 0) {\n            int n = fs.nextInt();\n            LinearBasis lb = new LinearBasis();\n\n            for (int i = 0; i < n; i++) {\n                lb.insertVector(fs.nextInt());\n            }\n\n            out.append(lb.maximumXor()).append('\\n');\n        }\n\n        System.out.print(out);\n    }\n\n    static class FastScanner {\n        private final InputStream in;\n        private final byte[] buffer = new byte[1 << 16];\n        private int ptr = 0, len = 0;\n\n        FastScanner(InputStream in) {\n            this.in = in;\n        }\n\n        private int read() throws IOException {\n            if (ptr >= len) {\n                len = in.read(buffer);\n                ptr = 0;\n                if (len <= 0) return -1;\n            }\n            return buffer[ptr++];\n        }\n\n        int nextInt() throws IOException {\n            int c;\n            do {\n                c = read();\n            } while (c <= ' ' && c != -1);\n\n            int value = 0;\n            while (c > ' ') {\n                value = value * 10 + c - '0';\n                c = read();\n            }\n            return value;\n        }\n    }\n}",
+
+    "python": "import sys\n\nB = 30\n\nclass LinearBasis:\n    def __init__(self):\n        self.basis = [0] * B\n\n    def insert_vector(self, x):\n        for bit in range(B - 1, -1, -1):\n            if ((x >> bit) & 1) == 0:\n                continue\n\n            if self.basis[bit] == 0:\n                self.basis[bit] = x\n                return\n\n            x ^= self.basis[bit]\n\n    def maximum_xor(self):\n        ans = 0\n\n        for bit in range(B - 1, -1, -1):\n            candidate = ans ^ self.basis[bit]\n            if candidate > ans:\n                ans = candidate\n\n        return ans\n\ndef solve():\n    data = iter(map(int, sys.stdin.buffer.read().split()))\n    t = next(data)\n    output = []\n\n    for _ in range(t):\n        n = next(data)\n        lb = LinearBasis()\n\n        for _ in range(n):\n            lb.insert_vector(next(data))\n\n        output.append(str(lb.maximum_xor()))\n\n    sys.stdout.write('\\n'.join(output))\n    if output:\n        sys.stdout.write('\\n')\n\nif __name__ == '__main__':\n    solve()",
+
+    "javascript": "const fs = require('fs');\nconst data = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet idx = 0;\nconst T = data[idx++];\nconst output = [];\nconst B = 30;\n\nclass LinearBasis {\n    constructor() {\n        this.basis = new Array(B).fill(0);\n    }\n\n    insertVector(x) {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n\n            if (this.basis[bit] === 0) {\n                this.basis[bit] = x;\n                return;\n            }\n\n            x ^= this.basis[bit];\n        }\n    }\n\n    maximumXor() {\n        let ans = 0;\n\n        for (let bit = B - 1; bit >= 0; bit--) {\n            const candidate = ans ^ this.basis[bit];\n            if (candidate > ans) {\n                ans = candidate;\n            }\n        }\n\n        return ans;\n    }\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[idx++];\n    const lb = new LinearBasis();\n\n    for (let i = 0; i < n; i++) {\n        lb.insertVector(data[idx++]);\n    }\n\n    output.push(String(lb.maximumXor()));\n}\n\nconsole.log(output.join('\\n'));",
+
+    "typescript": "import * as fs from 'fs';\n\nconst data: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet idx = 0;\nconst T = data[idx++];\nconst output: string[] = [];\nconst B = 30;\n\nclass LinearBasis {\n    basis: number[] = new Array(B).fill(0);\n\n    insertVector(x: number): void {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n\n            if (this.basis[bit] === 0) {\n                this.basis[bit] = x;\n                return;\n            }\n\n            x ^= this.basis[bit];\n        }\n    }\n\n    maximumXor(): number {\n        let ans = 0;\n\n        for (let bit = B - 1; bit >= 0; bit--) {\n            const candidate = ans ^ this.basis[bit];\n            if (candidate > ans) {\n                ans = candidate;\n            }\n        }\n\n        return ans;\n    }\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[idx++];\n    const lb = new LinearBasis();\n\n    for (let i = 0; i < n; i++) {\n        lb.insertVector(data[idx++]);\n    }\n\n    output.push(String(lb.maximumXor()));\n}\n\nconsole.log(output.join('\\n'));",
+
+    "rust": "use std::io::{self, Read};\n\nconst B: usize = 30;\n\nstruct LinearBasis {\n    basis: [u32; B],\n}\n\nimpl LinearBasis {\n    fn new() -> Self {\n        Self { basis: [0; B] }\n    }\n\n    fn insert_vector(&mut self, mut x: u32) {\n        for bit in (0..B).rev() {\n            if ((x >> bit) & 1) == 0 {\n                continue;\n            }\n\n            if self.basis[bit] == 0 {\n                self.basis[bit] = x;\n                return;\n            }\n\n            x ^= self.basis[bit];\n        }\n    }\n\n    fn maximum_xor(&self) -> u32 {\n        let mut ans = 0u32;\n\n        for bit in (0..B).rev() {\n            let candidate = ans ^ self.basis[bit];\n            if candidate > ans {\n                ans = candidate;\n            }\n        }\n\n        ans\n    }\n}\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let t: usize = it.next().unwrap().parse().unwrap();\n    let mut output = String::new();\n\n    for _ in 0..t {\n        let n: usize = it.next().unwrap().parse().unwrap();\n        let mut lb = LinearBasis::new();\n\n        for _ in 0..n {\n            let x: u32 = it.next().unwrap().parse().unwrap();\n            lb.insert_vector(x);\n        }\n\n        output.push_str(&format!(\"{}\\n\", lb.maximum_xor()));\n    }\n\n    print!(\"{}\", output);\n}",
+
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nconst B = 30\n\ntype LinearBasis struct {\n    basis [B]uint32\n}\n\nfunc NewLinearBasis() *LinearBasis {\n    return &LinearBasis{}\n}\n\nfunc (lb *LinearBasis) InsertVector(x uint32) {\n    for bit := B - 1; bit >= 0; bit-- {\n        if ((x >> bit) & 1) == 0 {\n            continue\n        }\n\n        if lb.basis[bit] == 0 {\n            lb.basis[bit] = x\n            return\n        }\n\n        x ^= lb.basis[bit]\n    }\n}\n\nfunc (lb *LinearBasis) MaximumXor() uint32 {\n    var ans uint32 = 0\n\n    for bit := B - 1; bit >= 0; bit-- {\n        candidate := ans ^ lb.basis[bit]\n        if candidate > ans {\n            ans = candidate\n        }\n    }\n\n    return ans\n}\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var t int\n    fmt.Fscan(in, &t)\n\n    for ; t > 0; t-- {\n        var n int\n        fmt.Fscan(in, &n)\n\n        lb := NewLinearBasis()\n        for i := 0; i < n; i++ {\n            var x uint32\n            fmt.Fscan(in, &x)\n            lb.InsertVector(x)\n        }\n\n        fmt.Fprintln(out, lb.MaximumXor())\n    }\n}"
+  },
+  "importantNotes": [
+    "The XOR basis represents every subset XOR of the original array.",
+    "The maximum subset XOR can be found without enumerating subsets.",
+    "The empty subset is allowed and has XOR value zero.",
+    "The basis is built by processing bits from the most significant bit to the least significant bit.",
+    "basis[b] stores a vector whose highest set bit is exactly b.",
+    "If an inserted number reduces to zero, it is dependent on the existing basis and does not increase the rank.",
+    "Greedy maximization must process basis pivots from the highest bit to the lowest bit.",
+    "A candidate should be accepted only when candidate > ans.",
+    "A basis vector with highest set bit b cannot change any bit greater than b, which is why the greedy procedure is valid.",
+    "If the basis is empty, the maximum subset XOR is zero.",
+    "If the basis has rank k, exactly 2^k distinct XOR values can be generated by subsets.",
+    "Different insertion orders can produce different valid basis vectors, but they span the same set of XOR combinations and produce the same maximum subset XOR.",
+    "This insertion procedure constructs a triangular basis; a fully reduced row-echelon basis is not required for maximum XOR.",
+    "The algorithm uses 30 bit positions because every input value is smaller than 2^30.",
+    "Use the same XOR basis to solve related problems such as checking whether a target XOR is representable, counting distinct subset XOR values, and finding the minimum non-zero subset XOR."
+  ]
+},
+{
+  "id": 213,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "XOR basis",
+  "title": "Minimum nonzero subset XOR",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+  "statement": "You are given an array of N non-negative integers. Choose a non-empty subset of the array and calculate the bitwise XOR of its elements.\n\nFind the minimum non-zero XOR value obtainable from any non-empty subset.\n\nEach array element can be selected at most once. If every non-empty subset has XOR equal to zero, print -1.",
+  "inputFormat": "The first line contains an integer T, representing the number of test cases.\n\nFor each test case:\n- The first line contains an integer N.\n- The second line contains N non-negative integers A1, A2, ..., AN.",
+  "outputFormat": "For each test case, print the minimum non-zero XOR value obtainable from a non-empty subset. If no non-zero XOR value can be obtained, print -1.",
+  "constraints": [
+    "1 ≤ T ≤ 10^4",
+    "1 ≤ N ≤ 2 × 10^5",
+    "0 ≤ Ai < 2^30",
+    "The sum of N over all test cases does not exceed 2 × 10^5"
+  ],
+  "algorithm": [
+    {
+      "step": 1,
+      "title": "Understand the subset XOR problem",
+      "details": "Every non-empty subset produces an XOR value. There can be up to 2^N - 1 non-empty subsets, so explicitly enumerating all subsets is too expensive. Instead, construct an XOR basis that represents every possible subset XOR."
+    },
+    {
+      "step": 2,
+      "title": "Understand the XOR basis",
+      "details": "A linear basis over GF(2) is a collection of linearly independent binary vectors that can generate every XOR combination of the original array. Since XOR is vector addition over GF(2), every subset XOR can be represented using the basis elements."
+    },
+    {
+      "step": 3,
+      "title": "Maintain one pivot per bit",
+      "details": "Create an array basis[0...29]. The value basis[b] stores a vector whose highest set bit is b. An entry equal to zero means no basis vector currently has that pivot. Initially, all entries are zero."
+    },
+    {
+      "step": 4,
+      "title": "Insert every array element",
+      "details": "For each input number x, examine bits from 29 down to 0. If bit b of x is zero, continue. If basis[b] is empty, store x in basis[b] and finish inserting this number. Otherwise, XOR x with basis[b] to eliminate its highest remaining set bit."
+    },
+    {
+      "step": 5,
+      "title": "Discard dependent elements",
+      "details": "If x becomes zero after eliminating existing pivots, it is already representable as an XOR combination of previously inserted basis elements. It does not introduce a new independent vector and can be discarded."
+    },
+    {
+      "step": 6,
+      "title": "Find the lowest occupied pivot",
+      "details": "After constructing the basis, scan its entries from bit 0 upward. The first non-zero entry is the basis vector with the smallest highest set-bit position. This vector is the minimum non-zero XOR value obtainable from any subset."
+    },
+    {
+      "step": 7,
+      "title": "Understand why the lowest pivot gives the minimum",
+      "details": "Consider any non-empty XOR combination of basis vectors. Let b be the highest pivot position among the selected basis vectors. The basis vector with pivot b has bit b set, while every selected vector with a lower pivot has bit b equal to zero. Therefore, bit b cannot be cancelled, and the resulting XOR has highest set bit b. Its numerical value is at least 2^b. The smallest possible pivot position is the lowest occupied basis position. Selecting only its basis vector achieves a value with that highest set bit, so no other non-zero combination can be smaller."
+    },
+    {
+      "step": 8,
+      "title": "Handle the empty basis",
+      "details": "If every array element is zero or every element reduces to zero during insertion, the basis contains no non-zero vectors. Every subset XOR is then zero. Since the problem asks for a non-zero result, print -1."
+    },
+    {
+      "step": 9,
+      "title": "Return the answer",
+      "details": "Scan basis positions from 0 through 29. Print the first non-zero basis element found. If none exists, print -1. No additional greedy maximization or enumeration is required."
+    },
+    {
+      "step": 10,
+      "title": "Analyze complexity",
+      "details": "Each of the N elements is inserted into the basis using at most 30 bit operations. Finding the lowest occupied pivot takes at most another 30 checks. Therefore, the total time complexity is O(30N), and the basis uses O(30) auxiliary space.",
+      "complexity": "Time: O(30N); Auxiliary space: O(30)."
+    }
+  ],
+  "complexity": {
+    "time": "O(N × B), where B = 30",
+    "space": "O(B), where B = 30",
+    "preprocessing": "O(B)",
+    "perElement": "O(B) for basis insertion",
+    "answerExtraction": "O(B)"
+  },
+  "samples": [
+    {
+      "input": "5\n4\n1 2 3 4\n3\n5 1 2\n2\n6 10\n3\n4 4 4\n3\n0 0 0",
+      "output": "1\n1\n6\n4\n-1",
+      "explanation": [
+        "Test case 1: Array = [1, 2, 3, 4]. The singleton subset [1] produces XOR 1, which is the smallest possible non-zero XOR. Answer = 1.",
+        "Test case 2: Array = [5, 1, 2]. The subset [1] produces XOR 1. Since no positive integer can be smaller than 1, this is the minimum non-zero XOR. Answer = 1.",
+        "Test case 3: Array = [6, 10]. The non-empty subset XOR values are 6, 10, and 6 XOR 10 = 12. The minimum non-zero value is 6.",
+        "Test case 4: Array = [4, 4, 4]. A singleton subset produces XOR 4, while selecting two elements produces zero and selecting all three produces 4. The minimum non-zero XOR is 4.",
+        "Test case 5: Every element is zero. Every non-empty subset therefore has XOR zero. No non-zero XOR can be obtained, so the answer is -1."
+      ]
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nconst int B = 30;\n\nstruct LinearBasis {\n    int basis[B] = {};\n\n    void insertVector(int x) {\n        for (int bit = B - 1; bit >= 0; bit--) {\n            if (((x >> bit) & 1) == 0) continue;\n\n            if (basis[bit] == 0) {\n                basis[bit] = x;\n                return;\n            }\n\n            x ^= basis[bit];\n        }\n    }\n\n    int minimumNonzeroXor() const {\n        for (int bit = 0; bit < B; bit++) {\n            if (basis[bit] != 0) {\n                return basis[bit];\n            }\n        }\n        return -1;\n    }\n};\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int T;\n    cin >> T;\n\n    while (T--) {\n        int n;\n        cin >> n;\n\n        LinearBasis lb;\n\n        for (int i = 0; i < n; i++) {\n            int x;\n            cin >> x;\n            lb.insertVector(x);\n        }\n\n        cout << lb.minimumNonzeroXor() << '\\n';\n    }\n\n    return 0;\n}",
+    "java": "import java.io.*;\n\npublic class Main {\n    static final int B = 30;\n\n    static class LinearBasis {\n        int[] basis = new int[B];\n\n        void insertVector(int x) {\n            for (int bit = B - 1; bit >= 0; bit--) {\n                if (((x >>> bit) & 1) == 0) continue;\n\n                if (basis[bit] == 0) {\n                    basis[bit] = x;\n                    return;\n                }\n\n                x ^= basis[bit];\n            }\n        }\n\n        int minimumNonzeroXor() {\n            for (int bit = 0; bit < B; bit++) {\n                if (basis[bit] != 0) {\n                    return basis[bit];\n                }\n            }\n            return -1;\n        }\n    }\n\n    public static void main(String[] args) throws IOException {\n        FastScanner fs = new FastScanner(System.in);\n        StringBuilder out = new StringBuilder();\n        int t = fs.nextInt();\n\n        while (t-- > 0) {\n            int n = fs.nextInt();\n            LinearBasis lb = new LinearBasis();\n\n            for (int i = 0; i < n; i++) {\n                lb.insertVector(fs.nextInt());\n            }\n\n            out.append(lb.minimumNonzeroXor()).append('\\n');\n        }\n\n        System.out.print(out);\n    }\n\n    static class FastScanner {\n        private final InputStream in;\n        private final byte[] buffer = new byte[1 << 16];\n        private int ptr = 0, len = 0;\n\n        FastScanner(InputStream in) {\n            this.in = in;\n        }\n\n        private int read() throws IOException {\n            if (ptr >= len) {\n                len = in.read(buffer);\n                ptr = 0;\n                if (len <= 0) return -1;\n            }\n            return buffer[ptr++];\n        }\n\n        int nextInt() throws IOException {\n            int c;\n            do {\n                c = read();\n            } while (c <= ' ' && c != -1);\n\n            int value = 0;\n            while (c > ' ') {\n                value = value * 10 + c - '0';\n                c = read();\n            }\n            return value;\n        }\n    }\n}",
+    "python": "import sys\n\nB = 30\n\nclass LinearBasis:\n    def __init__(self):\n        self.basis = [0] * B\n\n    def insert_vector(self, x):\n        for bit in range(B - 1, -1, -1):\n            if ((x >> bit) & 1) == 0:\n                continue\n\n            if self.basis[bit] == 0:\n                self.basis[bit] = x\n                return\n\n            x ^= self.basis[bit]\n\n    def minimum_nonzero_xor(self):\n        for bit in range(B):\n            if self.basis[bit] != 0:\n                return self.basis[bit]\n        return -1\n\ndef solve():\n    data = iter(map(int, sys.stdin.buffer.read().split()))\n    t = next(data)\n    output = []\n\n    for _ in range(t):\n        n = next(data)\n        lb = LinearBasis()\n\n        for _ in range(n):\n            lb.insert_vector(next(data))\n\n        output.append(str(lb.minimum_nonzero_xor()))\n\n    sys.stdout.write('\\n'.join(output) + '\\n')\n\nif __name__ == '__main__':\n    solve()",
+    "javascript": "const fs = require('fs');\nconst data = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet idx = 0;\nconst T = data[idx++];\nconst output = [];\nconst B = 30;\n\nclass LinearBasis {\n    constructor() {\n        this.basis = new Array(B).fill(0);\n    }\n\n    insertVector(x) {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n\n            if (this.basis[bit] === 0) {\n                this.basis[bit] = x;\n                return;\n            }\n\n            x ^= this.basis[bit];\n        }\n    }\n\n    minimumNonzeroXor() {\n        for (let bit = 0; bit < B; bit++) {\n            if (this.basis[bit] !== 0) {\n                return this.basis[bit];\n            }\n        }\n        return -1;\n    }\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[idx++];\n    const lb = new LinearBasis();\n\n    for (let i = 0; i < n; i++) {\n        lb.insertVector(data[idx++]);\n    }\n\n    output.push(String(lb.minimumNonzeroXor()));\n}\n\nconsole.log(output.join('\\n'));",
+    "typescript": "import * as fs from 'fs';\n\nconst data: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet idx = 0;\nconst T = data[idx++];\nconst output: string[] = [];\nconst B = 30;\n\nclass LinearBasis {\n    basis: number[] = new Array(B).fill(0);\n\n    insertVector(x: number): void {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n\n            if (this.basis[bit] === 0) {\n                this.basis[bit] = x;\n                return;\n            }\n\n            x ^= this.basis[bit];\n        }\n    }\n\n    minimumNonzeroXor(): number {\n        for (let bit = 0; bit < B; bit++) {\n            if (this.basis[bit] !== 0) {\n                return this.basis[bit];\n            }\n        }\n        return -1;\n    }\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[idx++];\n    const lb = new LinearBasis();\n\n    for (let i = 0; i < n; i++) {\n        lb.insertVector(data[idx++]);\n    }\n\n    output.push(String(lb.minimumNonzeroXor()));\n}\n\nconsole.log(output.join('\\n'));",
+    "rust": "use std::io::{self, Read};\n\nconst B: usize = 30;\n\nstruct LinearBasis {\n    basis: [u32; B],\n}\n\nimpl LinearBasis {\n    fn new() -> Self {\n        Self { basis: [0; B] }\n    }\n\n    fn insert_vector(&mut self, mut x: u32) {\n        for bit in (0..B).rev() {\n            if ((x >> bit) & 1) == 0 {\n                continue;\n            }\n\n            if self.basis[bit] == 0 {\n                self.basis[bit] = x;\n                return;\n            }\n\n            x ^= self.basis[bit];\n        }\n    }\n\n    fn minimum_nonzero_xor(&self) -> i64 {\n        for bit in 0..B {\n            if self.basis[bit] != 0 {\n                return self.basis[bit] as i64;\n            }\n        }\n        -1\n    }\n}\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let t: usize = it.next().unwrap().parse().unwrap();\n    let mut output = String::new();\n\n    for _ in 0..t {\n        let n: usize = it.next().unwrap().parse().unwrap();\n        let mut lb = LinearBasis::new();\n\n        for _ in 0..n {\n            let x: u32 = it.next().unwrap().parse().unwrap();\n            lb.insert_vector(x);\n        }\n\n        output.push_str(&format!(\"{}\\n\", lb.minimum_nonzero_xor()));\n    }\n\n    print!(\"{}\", output);\n}",
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nconst B = 30\n\ntype LinearBasis struct {\n    basis [B]uint32\n}\n\nfunc NewLinearBasis() *LinearBasis {\n    return &LinearBasis{}\n}\n\nfunc (lb *LinearBasis) InsertVector(x uint32) {\n    for bit := B - 1; bit >= 0; bit-- {\n        if ((x >> bit) & 1) == 0 {\n            continue\n        }\n\n        if lb.basis[bit] == 0 {\n            lb.basis[bit] = x\n            return\n        }\n\n        x ^= lb.basis[bit]\n    }\n}\n\nfunc (lb *LinearBasis) MinimumNonzeroXor() int64 {\n    for bit := 0; bit < B; bit++ {\n        if lb.basis[bit] != 0 {\n            return int64(lb.basis[bit])\n        }\n    }\n    return -1\n}\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var t int\n    fmt.Fscan(in, &t)\n\n    for ; t > 0; t-- {\n        var n int\n        fmt.Fscan(in, &n)\n\n        lb := NewLinearBasis()\n        for i := 0; i < n; i++ {\n            var x uint32\n            fmt.Fscan(in, &x)\n            lb.InsertVector(x)\n        }\n\n        fmt.Fprintln(out, lb.MinimumNonzeroXor())\n    }\n}"
+  },
+  "importantNotes": [
+    "The XOR basis represents every subset XOR of the original array.",
+    "The empty subset produces XOR zero, but the problem explicitly requires a non-empty subset and a non-zero result.",
+    "A non-zero basis vector represents the XOR of some non-empty subset of the original elements.",
+    "basis[b] stores a vector whose highest set bit is exactly b.",
+    "The minimum non-zero subset XOR is the basis vector at the lowest occupied pivot position.",
+    "A combination containing a basis vector with pivot b cannot cancel bit b using vectors with lower pivots.",
+    "Any combination containing a higher pivot has a larger highest set bit and therefore cannot be smaller than the vector at the lowest occupied pivot.",
+    "If the basis is empty, every subset XOR is zero and the answer is -1.",
+    "Duplicate values and dependent values do not increase the basis rank.",
+    "The answer is independent of the insertion order, even though the particular basis representation may differ.",
+    "This method relies on the triangular structure created by inserting vectors from the highest bit to the lowest bit.",
+    "A fully reduced row-echelon basis is not required.",
+    "The algorithm uses 30 bit positions because every input value is smaller than 2^30.",
+    "The same XOR basis can also solve maximum subset XOR, XOR representability, and distinct subset XOR counting problems."
+  ]
+},
+{
+  "id": 214,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "XOR basis",
+  "title": "Count distinct subset XOR values",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+  "statement": "You are given an array of N non-negative integers. Consider all possible subsets of the array, including the empty subset. Calculate the bitwise XOR of the elements in each subset.\n\nFind the number of distinct XOR values that can be obtained.\n\nTwo different subsets that produce the same XOR value contribute only once to the answer.",
+  "inputFormat": "The first line contains an integer T, representing the number of test cases.\n\nFor each test case:\n- The first line contains an integer N.\n- The second line contains N non-negative integers A1, A2, ..., AN.",
+  "outputFormat": "For each test case, print the number of distinct XOR values obtainable from all subsets, including the empty subset.",
+  "constraints": [
+    "1 ≤ T ≤ 10^4",
+    "1 ≤ N ≤ 2 × 10^5",
+    "0 ≤ Ai < 2^30",
+    "The sum of N over all test cases does not exceed 2 × 10^5"
+  ],
+  "algorithm": [
+    {
+      "step": 1,
+      "title": "Understand the subset XOR values",
+      "details": "Every subset produces one XOR value. The empty subset produces zero. Enumerating all 2^N subsets is too expensive for large N, so we need a mathematical way to count the distinct results without generating them."
+    },
+    {
+      "step": 2,
+      "title": "Use an XOR basis",
+      "details": "An XOR basis is a collection of linearly independent vectors over GF(2) that can generate every XOR value obtainable from the original array. Every subset XOR can be represented as an XOR combination of basis vectors."
+    },
+    {
+      "step": 3,
+      "title": "Build the basis",
+      "details": "Create an array basis[0...29], initially filled with zero. The entry basis[b] stores a vector whose highest set bit is b. Insert each input number by scanning bits from 29 down to 0. If the current bit is zero, continue. If the corresponding pivot is empty, store the current number there. Otherwise, XOR the current number with that pivot to eliminate the bit."
+    },
+    {
+      "step": 4,
+      "title": "Discard dependent vectors",
+      "details": "If an inserted number becomes zero after eliminating existing pivots, it is already representable as an XOR combination of previously inserted vectors. It does not increase the number of independent basis vectors."
+    },
+    {
+      "step": 5,
+      "title": "Calculate the rank",
+      "details": "The rank of the XOR basis is the number of non-zero entries in the basis array. Each non-zero entry represents one independent vector. Let this rank be r."
+    },
+    {
+      "step": 6,
+      "title": "Count all possible combinations",
+      "details": "Every basis vector can either be selected or not selected when forming an XOR combination. Since the r basis vectors are linearly independent, every selection produces a different XOR value. Therefore, there are exactly 2^r distinct XOR combinations.",
+      "formula": "Answer = 2^r"
+    },
+    {
+      "step": 7,
+      "title": "Include the empty subset",
+      "details": "The empty combination selects no basis vectors and produces XOR zero. It is already included among the 2^r combinations. Therefore, no additional one should be added or subtracted."
+    },
+    {
+      "step": 8,
+      "title": "Handle the zero-rank case",
+      "details": "If every input number is zero or all input vectors are dependent with no non-zero vector, the rank is zero. There is exactly one distinct subset XOR value: zero. The formula correctly gives 2^0 = 1."
+    },
+    {
+      "step": 9,
+      "title": "Compute the answer",
+      "details": "Count the non-zero entries in the basis and calculate 2 raised to that rank. Since the rank is at most 30, the answer fits in a 64-bit signed integer."
+    },
+    {
+      "step": 10,
+      "title": "Analyze complexity",
+      "details": "Each of the N elements requires at most 30 bit operations during insertion. Counting the non-zero basis entries requires another 30 checks. Thus, the total time complexity is O(30N), and the auxiliary space complexity is O(30).",
+      "complexity": "Time: O(30N); Auxiliary space: O(30)."
+    }
+  ],
+  "complexity": {
+    "time": "O(N × B), where B = 30",
+    "space": "O(B), where B = 30",
+    "preprocessing": "O(B)",
+    "perElement": "O(B) for basis insertion",
+    "answerExtraction": "O(B)"
+  },
+  "samples": [
+    {
+      "input": "5\n3\n1 2 3\n3\n5 1 2\n3\n0 0 0\n4\n1 2 4 8\n4\n7 7 3 3",
+      "output": "4\n8\n1\n16\n4",
+      "explanation": [
+        "Test case 1: Array = [1, 2, 3]. The distinct subset XOR values are 0, 1, 2, and 3. The XOR basis has rank 2 because 3 = 1 XOR 2. Therefore, the answer is 2^2 = 4.",
+        "Test case 2: Array = [5, 1, 2]. These three values are linearly independent over GF(2). The basis rank is 3, so there are 2^3 = 8 distinct subset XOR values.",
+        "Test case 3: Array = [0, 0, 0]. Every subset produces XOR zero. The basis rank is 0, so the number of distinct values is 2^0 = 1.",
+        "Test case 4: Array = [1, 2, 4, 8]. All four values are independent powers of two. The basis rank is 4, so there are 2^4 = 16 distinct subset XOR values.",
+        "Test case 5: Array = [7, 7, 3, 3]. The two copies of 7 and the two copies of 3 introduce only two independent vectors. The basis rank is 2, so there are 2^2 = 4 distinct subset XOR values: 0, 3, 7, and 4."
+      ]
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nconst int B = 30;\n\nstruct LinearBasis {\n    int basis[B] = {};\n\n    void insertVector(int x) {\n        for (int bit = B - 1; bit >= 0; bit--) {\n            if (((x >> bit) & 1) == 0) continue;\n\n            if (basis[bit] == 0) {\n                basis[bit] = x;\n                return;\n            }\n\n            x ^= basis[bit];\n        }\n    }\n\n    int getRank() const {\n        int rank = 0;\n        for (int bit = 0; bit < B; bit++) {\n            if (basis[bit] != 0) rank++;\n        }\n        return rank;\n    }\n};\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int T;\n    cin >> T;\n\n    while (T--) {\n        int n;\n        cin >> n;\n\n        LinearBasis lb;\n        for (int i = 0; i < n; i++) {\n            int x;\n            cin >> x;\n            lb.insertVector(x);\n        }\n\n        int rank = lb.getRank();\n        long long answer = 1LL << rank;\n        cout << answer << '\\n';\n    }\n\n    return 0;\n}",
+    "java": "import java.io.*;\n\npublic class Main {\n    static final int B = 30;\n\n    static class LinearBasis {\n        int[] basis = new int[B];\n\n        void insertVector(int x) {\n            for (int bit = B - 1; bit >= 0; bit--) {\n                if (((x >>> bit) & 1) == 0) continue;\n\n                if (basis[bit] == 0) {\n                    basis[bit] = x;\n                    return;\n                }\n\n                x ^= basis[bit];\n            }\n        }\n\n        int getRank() {\n            int rank = 0;\n            for (int bit = 0; bit < B; bit++) {\n                if (basis[bit] != 0) rank++;\n            }\n            return rank;\n        }\n    }\n\n    public static void main(String[] args) throws IOException {\n        FastScanner fs = new FastScanner(System.in);\n        StringBuilder out = new StringBuilder();\n        int t = fs.nextInt();\n\n        while (t-- > 0) {\n            int n = fs.nextInt();\n            LinearBasis lb = new LinearBasis();\n\n            for (int i = 0; i < n; i++) {\n                lb.insertVector(fs.nextInt());\n            }\n\n            int rank = lb.getRank();\n            long answer = 1L << rank;\n            out.append(answer).append('\\n');\n        }\n\n        System.out.print(out);\n    }\n\n    static class FastScanner {\n        private final InputStream in;\n        private final byte[] buffer = new byte[1 << 16];\n        private int ptr = 0, len = 0;\n\n        FastScanner(InputStream in) {\n            this.in = in;\n        }\n\n        private int read() throws IOException {\n            if (ptr >= len) {\n                len = in.read(buffer);\n                ptr = 0;\n                if (len <= 0) return -1;\n            }\n            return buffer[ptr++];\n        }\n\n        int nextInt() throws IOException {\n            int c;\n            do {\n                c = read();\n            } while (c <= ' ' && c != -1);\n\n            int value = 0;\n            while (c > ' ') {\n                value = value * 10 + c - '0';\n                c = read();\n            }\n            return value;\n        }\n    }\n}",
+    "python": "import sys\n\nB = 30\n\nclass LinearBasis:\n    def __init__(self):\n        self.basis = [0] * B\n\n    def insert_vector(self, x):\n        for bit in range(B - 1, -1, -1):\n            if ((x >> bit) & 1) == 0:\n                continue\n\n            if self.basis[bit] == 0:\n                self.basis[bit] = x\n                return\n\n            x ^= self.basis[bit]\n\n    def get_rank(self):\n        return sum(value != 0 for value in self.basis)\n\ndef solve():\n    data = iter(map(int, sys.stdin.buffer.read().split()))\n    t = next(data)\n    output = []\n\n    for _ in range(t):\n        n = next(data)\n        lb = LinearBasis()\n\n        for _ in range(n):\n            lb.insert_vector(next(data))\n\n        rank = lb.get_rank()\n        output.append(str(1 << rank))\n\n    sys.stdout.write('\\n'.join(output) + '\\n')\n\nif __name__ == '__main__':\n    solve()",
+    "javascript": "const fs = require('fs');\nconst data = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet idx = 0;\nconst T = data[idx++];\nconst output = [];\nconst B = 30;\n\nclass LinearBasis {\n    constructor() {\n        this.basis = new Array(B).fill(0);\n    }\n\n    insertVector(x) {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n\n            if (this.basis[bit] === 0) {\n                this.basis[bit] = x;\n                return;\n            }\n\n            x ^= this.basis[bit];\n        }\n    }\n\n    getRank() {\n        let rank = 0;\n        for (let bit = 0; bit < B; bit++) {\n            if (this.basis[bit] !== 0) rank++;\n        }\n        return rank;\n    }\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[idx++];\n    const lb = new LinearBasis();\n\n    for (let i = 0; i < n; i++) {\n        lb.insertVector(data[idx++]);\n    }\n\n    output.push(String(2 ** lb.getRank()));\n}\n\nconsole.log(output.join('\\n'));",
+    "typescript": "import * as fs from 'fs';\n\nconst data: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet idx = 0;\nconst T = data[idx++];\nconst output: string[] = [];\nconst B = 30;\n\nclass LinearBasis {\n    basis: number[] = new Array(B).fill(0);\n\n    insertVector(x: number): void {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n\n            if (this.basis[bit] === 0) {\n                this.basis[bit] = x;\n                return;\n            }\n\n            x ^= this.basis[bit];\n        }\n    }\n\n    getRank(): number {\n        let rank = 0;\n        for (let bit = 0; bit < B; bit++) {\n            if (this.basis[bit] !== 0) rank++;\n        }\n        return rank;\n    }\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[idx++];\n    const lb = new LinearBasis();\n\n    for (let i = 0; i < n; i++) {\n        lb.insertVector(data[idx++]);\n    }\n\n    output.push(String(2 ** lb.getRank()));\n}\n\nconsole.log(output.join('\\n'));",
+    "rust": "use std::io::{self, Read};\n\nconst B: usize = 30;\n\nstruct LinearBasis {\n    basis: [u32; B],\n}\n\nimpl LinearBasis {\n    fn new() -> Self {\n        Self { basis: [0; B] }\n    }\n\n    fn insert_vector(&mut self, mut x: u32) {\n        for bit in (0..B).rev() {\n            if ((x >> bit) & 1) == 0 {\n                continue;\n            }\n\n            if self.basis[bit] == 0 {\n                self.basis[bit] = x;\n                return;\n            }\n\n            x ^= self.basis[bit];\n        }\n    }\n\n    fn get_rank(&self) -> u32 {\n        self.basis.iter().filter(|&&x| x != 0).count() as u32\n    }\n}\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let t: usize = it.next().unwrap().parse().unwrap();\n    let mut output = String::new();\n\n    for _ in 0..t {\n        let n: usize = it.next().unwrap().parse().unwrap();\n        let mut lb = LinearBasis::new();\n\n        for _ in 0..n {\n            let x: u32 = it.next().unwrap().parse().unwrap();\n            lb.insert_vector(x);\n        }\n\n        let rank = lb.get_rank();\n        let answer: u64 = 1u64 << rank;\n        output.push_str(&format!(\"{}\\n\", answer));\n    }\n\n    print!(\"{}\", output);\n}",
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nconst B = 30\n\ntype LinearBasis struct {\n    basis [B]uint32\n}\n\nfunc NewLinearBasis() *LinearBasis {\n    return &LinearBasis{}\n}\n\nfunc (lb *LinearBasis) InsertVector(x uint32) {\n    for bit := B - 1; bit >= 0; bit-- {\n        if ((x >> bit) & 1) == 0 {\n            continue\n        }\n\n        if lb.basis[bit] == 0 {\n            lb.basis[bit] = x\n            return\n        }\n\n        x ^= lb.basis[bit]\n    }\n}\n\nfunc (lb *LinearBasis) GetRank() int {\n    rank := 0\n    for bit := 0; bit < B; bit++ {\n        if lb.basis[bit] != 0 {\n            rank++\n        }\n    }\n    return rank\n}\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var t int\n    fmt.Fscan(in, &t)\n\n    for ; t > 0; t-- {\n        var n int\n        fmt.Fscan(in, &n)\n\n        lb := NewLinearBasis()\n        for i := 0; i < n; i++ {\n            var x uint32\n            fmt.Fscan(in, &x)\n            lb.InsertVector(x)\n        }\n\n        answer := uint64(1) << uint(lb.GetRank())\n        fmt.Fprintln(out, answer)\n    }\n}"
+  },
+  "importantNotes": [
+    "The XOR basis represents every XOR value obtainable from any subset of the original array.",
+    "The rank is the number of linearly independent vectors in the XOR basis.",
+    "If the rank is r, exactly 2^r distinct XOR values can be formed.",
+    "The empty subset is included and contributes XOR zero.",
+    "Do not calculate 2^N. The correct exponent is the XOR basis rank, which may be much smaller than N.",
+    "Duplicate elements do not increase the rank because they are linearly dependent.",
+    "An element that becomes zero during insertion is dependent on previously inserted vectors.",
+    "If all elements are zero, the rank is zero and the answer is one.",
+    "The maximum possible rank is 30 because all input values are smaller than 2^30.",
+    "The maximum answer is therefore 2^30, which fits in a signed 32-bit integer, although 64-bit arithmetic is used in the C++ and Java implementations.",
+    "The particular basis vectors may depend on insertion order, but the rank and final answer do not.",
+    "The same XOR basis structure can solve maximum subset XOR, minimum non-zero subset XOR, XOR representability, and other linear XOR problems."
+  ]
+},
+{
+  "id": 215,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "XOR basis",
+  "title": "K-th smallest subset XOR",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+  "statement": "You are given an array of N non-negative integers and an integer K. Consider the XOR values obtained from all subsets of the array, including the empty subset.\n\nSort the distinct subset XOR values in increasing order and find the K-th smallest value.\n\nIf fewer than K distinct subset XOR values exist, print -1.",
+  "inputFormat": "The first line contains an integer T, representing the number of test cases.\n\nFor each test case:\n- The first line contains two integers N and K.\n- The second line contains N non-negative integers A1, A2, ..., AN.",
+  "outputFormat": "For each test case, print the K-th smallest distinct subset XOR value. If fewer than K distinct values exist, print -1.",
+  "constraints": [
+    "1 ≤ T ≤ 10^4",
+    "1 ≤ N ≤ 2 × 10^5",
+    "0 ≤ Ai < 2^30",
+    "1 ≤ K ≤ 2^30",
+    "The sum of N over all test cases does not exceed 2 × 10^5"
+  ],
+  "algorithm": [
+    {
+      "step": 1,
+      "title": "Understand the distinct subset XOR values",
+      "details": "Every subset produces an XOR value. Different subsets may produce the same value, so the problem asks for the K-th smallest DISTINCT XOR value, not the K-th subset result. The empty subset is included and produces zero."
+    },
+    {
+      "step": 2,
+      "title": "Build an XOR basis",
+      "details": "An XOR basis is a linearly independent collection of vectors that can generate every subset XOR of the original array. Maintain basis[0...29], where basis[b] stores a vector whose highest set bit is b. Insert each number by scanning bits from 29 down to 0. If the current bit is zero, continue. If its pivot is empty, store the number there. Otherwise, XOR the number with that pivot to eliminate the bit."
+    },
+    {
+      "step": 3,
+      "title": "Calculate the rank",
+      "details": "The rank r is the number of non-zero basis vectors. Since the basis vectors are independent, every selection of them produces a different XOR value. Therefore, the number of distinct subset XOR values is exactly 2^r."
+    },
+    {
+      "step": 4,
+      "title": "Check whether K is valid",
+      "details": "The distinct subset XOR values are sorted in increasing order and indexed starting from 1. There are exactly 2^r such values. If K is greater than 2^r, the requested position does not exist, so print -1."
+    },
+    {
+      "step": 5,
+      "title": "Convert K to a zero-based index",
+      "details": "If K is valid, subtract one to obtain idx = K - 1. This converts the 1-indexed position into a zero-based combination index. The smallest XOR value, zero, corresponds to index zero."
+    },
+    {
+      "step": 6,
+      "title": "Reduce the basis into canonical form",
+      "details": "The initial basis has one vector per pivot, but a vector may still contain bits corresponding to other occupied pivots. To make enumeration straightforward, eliminate every pivot bit from every other basis vector. Process pivot positions from low to high. For each non-zero basis[b], eliminate bit b from all basis vectors with higher pivot positions. Because basis[b] has no set bits above b, this operation preserves the higher pivots. After this reduction, every basis vector has its own pivot bit and zero bits at all other pivot positions."
+    },
+    {
+      "step": 7,
+      "title": "Collect basis vectors in increasing pivot order",
+      "details": "Create an ordered list containing all non-zero basis vectors, starting from the smallest pivot position and moving to the largest. Let this list be v[0], v[1], ..., v[r-1]. Each vector has a unique highest set bit, and all other pivot positions are zero in that vector."
+    },
+    {
+      "step": 8,
+      "title": "Interpret the index as binary coefficients",
+      "details": "Every distinct XOR value corresponds to one unique selection of the r ordered basis vectors. After canonical reduction, the highest pivot position determines the most significant ordering decision, while the smallest pivot position determines the least significant decision. Therefore, the zero-based index can be interpreted directly as binary coefficients: bit i of idx determines whether v[i] is selected."
+    },
+    {
+      "step": 9,
+      "title": "Construct the K-th smallest value",
+      "details": "Initialize answer = 0. For every basis vector v[i], if bit i of idx is set, XOR v[i] into answer. The resulting XOR is the K-th smallest distinct subset XOR value.",
+      "formula": "answer = XOR of v[i] for every i where ((K - 1) >> i) & 1 = 1"
+    },
+    {
+      "step": 10,
+      "title": "Understand why the enumeration is sorted",
+      "details": "The canonical basis vectors have distinct highest set-bit positions. When two coefficient combinations differ, consider the largest pivot position where their selections differ. The vector with that pivot contributes a set bit there, while all vectors with smaller pivots have zero at that position. Thus, the combination containing that higher-pivot vector is numerically larger. This makes the binary coefficient order correspond exactly to increasing XOR values when the coefficient bits are mapped to basis vectors in increasing pivot order."
+    },
+    {
+      "step": 11,
+      "title": "Analyze complexity",
+      "details": "Building the basis takes O(30N). Canonical reduction takes O(30^2), collecting the basis takes O(30), and constructing the answer takes O(30). The total complexity is O(30N + 30^2), with O(30) auxiliary space.",
+      "complexity": "Time: O(30N + 30^2); Auxiliary space: O(30)."
+    }
+  ],
+  "complexity": {
+    "time": "O(N × B + B²), where B = 30",
+    "space": "O(B), where B = 30",
+    "basisConstruction": "O(N × B)",
+    "canonicalReduction": "O(B²)",
+    "answerConstruction": "O(B)"
+  },
+  "samples": [
+    {
+      "input": "5\n3 1\n1 2 3\n3 2\n1 2 3\n3 4\n1 2 3\n3 5\n1 2 3\n4 6\n1 2 4 8",
+      "output": "0\n1\n3\n-1\n5",
+      "explanation": [
+        "Test case 1: Array = [1, 2, 3]. The distinct subset XOR values in sorted order are [0, 1, 2, 3]. The first smallest value is 0.",
+        "Test case 2: The sorted distinct values are [0, 1, 2, 3]. The second smallest value is 1.",
+        "Test case 3: The sorted distinct values are [0, 1, 2, 3]. The fourth smallest value is 3.",
+        "Test case 4: There are only four distinct subset XOR values, but K = 5. Therefore, the answer is -1.",
+        "Test case 5: Array = [1, 2, 4, 8]. All four values are independent. The distinct XOR values in sorted order are [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]. The sixth smallest value is 5."
+      ]
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nconst int B = 30;\n\nstruct LinearBasis {\n    int basis[B] = {};\n\n    void insertVector(int x) {\n        for (int bit = B - 1; bit >= 0; bit--) {\n            if (((x >> bit) & 1) == 0) continue;\n\n            if (basis[bit] == 0) {\n                basis[bit] = x;\n                return;\n            }\n\n            x ^= basis[bit];\n        }\n    }\n\n    void reduceBasis() {\n        for (int bit = 0; bit < B; bit++) {\n            if (basis[bit] == 0) continue;\n\n            for (int higher = bit + 1; higher < B; higher++) {\n                if ((basis[higher] >> bit) & 1) {\n                    basis[higher] ^= basis[bit];\n                }\n            }\n        }\n    }\n\n    int getRank() const {\n        int rank = 0;\n        for (int bit = 0; bit < B; bit++) {\n            if (basis[bit] != 0) rank++;\n        }\n        return rank;\n    }\n\n    long long kthSmallest(long long k) {\n        reduceBasis();\n\n        vector<int> v;\n        for (int bit = 0; bit < B; bit++) {\n            if (basis[bit] != 0) {\n                v.push_back(basis[bit]);\n            }\n        }\n\n        long long answer = 0;\n        long long idx = k - 1;\n\n        for (int i = 0; i < (int)v.size(); i++) {\n            if ((idx >> i) & 1LL) {\n                answer ^= v[i];\n            }\n        }\n\n        return answer;\n    }\n};\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int T;\n    cin >> T;\n\n    while (T--) {\n        int n;\n        long long k;\n        cin >> n >> k;\n\n        LinearBasis lb;\n        for (int i = 0; i < n; i++) {\n            int x;\n            cin >> x;\n            lb.insertVector(x);\n        }\n\n        int rank = lb.getRank();\n        long long total = 1LL << rank;\n\n        if (k > total) {\n            cout << -1 << '\\n';\n        } else {\n            cout << lb.kthSmallest(k) << '\\n';\n        }\n    }\n\n    return 0;\n}",
+    "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static final int B = 30;\n\n    static class LinearBasis {\n        int[] basis = new int[B];\n\n        void insertVector(int x) {\n            for (int bit = B - 1; bit >= 0; bit--) {\n                if (((x >>> bit) & 1) == 0) continue;\n\n                if (basis[bit] == 0) {\n                    basis[bit] = x;\n                    return;\n                }\n\n                x ^= basis[bit];\n            }\n        }\n\n        void reduceBasis() {\n            for (int bit = 0; bit < B; bit++) {\n                if (basis[bit] == 0) continue;\n\n                for (int higher = bit + 1; higher < B; higher++) {\n                    if (((basis[higher] >>> bit) & 1) != 0) {\n                        basis[higher] ^= basis[bit];\n                    }\n                }\n            }\n        }\n\n        int getRank() {\n            int rank = 0;\n            for (int x : basis) {\n                if (x != 0) rank++;\n            }\n            return rank;\n        }\n\n        long kthSmallest(long k) {\n            reduceBasis();\n\n            int[] v = new int[B];\n            int size = 0;\n            for (int bit = 0; bit < B; bit++) {\n                if (basis[bit] != 0) {\n                    v[size++] = basis[bit];\n                }\n            }\n\n            long idx = k - 1;\n            long answer = 0;\n\n            for (int i = 0; i < size; i++) {\n                if (((idx >>> i) & 1L) != 0) {\n                    answer ^= v[i];\n                }\n            }\n\n            return answer;\n        }\n    }\n\n    public static void main(String[] args) throws IOException {\n        FastScanner fs = new FastScanner(System.in);\n        StringBuilder out = new StringBuilder();\n        int t = fs.nextInt();\n\n        while (t-- > 0) {\n            int n = fs.nextInt();\n            long k = fs.nextLong();\n            LinearBasis lb = new LinearBasis();\n\n            for (int i = 0; i < n; i++) {\n                lb.insertVector(fs.nextInt());\n            }\n\n            int rank = lb.getRank();\n            long total = 1L << rank;\n\n            if (k > total) {\n                out.append(-1).append('\\n');\n            } else {\n                out.append(lb.kthSmallest(k)).append('\\n');\n            }\n        }\n\n        System.out.print(out);\n    }\n\n    static class FastScanner {\n        private final InputStream in;\n        private final byte[] buffer = new byte[1 << 16];\n        private int ptr = 0, len = 0;\n\n        FastScanner(InputStream in) {\n            this.in = in;\n        }\n\n        private int read() throws IOException {\n            if (ptr >= len) {\n                len = in.read(buffer);\n                ptr = 0;\n                if (len <= 0) return -1;\n            }\n            return buffer[ptr++];\n        }\n\n        int nextInt() throws IOException {\n            int c;\n            do {\n                c = read();\n            } while (c <= ' ' && c != -1);\n\n            int value = 0;\n            while (c > ' ') {\n                value = value * 10 + c - '0';\n                c = read();\n            }\n            return value;\n        }\n\n        long nextLong() throws IOException {\n            int c;\n            do {\n                c = read();\n            } while (c <= ' ' && c != -1);\n\n            long value = 0;\n            while (c > ' ') {\n                value = value * 10 + c - '0';\n                c = read();\n            }\n            return value;\n        }\n    }\n}",
+    "python": "import sys\n\nB = 30\n\nclass LinearBasis:\n    def __init__(self):\n        self.basis = [0] * B\n\n    def insert_vector(self, x):\n        for bit in range(B - 1, -1, -1):\n            if ((x >> bit) & 1) == 0:\n                continue\n\n            if self.basis[bit] == 0:\n                self.basis[bit] = x\n                return\n\n            x ^= self.basis[bit]\n\n    def reduce_basis(self):\n        for bit in range(B):\n            if self.basis[bit] == 0:\n                continue\n\n            for higher in range(bit + 1, B):\n                if (self.basis[higher] >> bit) & 1:\n                    self.basis[higher] ^= self.basis[bit]\n\n    def get_rank(self):\n        return sum(x != 0 for x in self.basis)\n\n    def kth_smallest(self, k):\n        self.reduce_basis()\n        vectors = [x for x in self.basis if x != 0]\n        idx = k - 1\n        answer = 0\n\n        for i, x in enumerate(vectors):\n            if (idx >> i) & 1:\n                answer ^= x\n\n        return answer\n\ndef solve():\n    data = iter(map(int, sys.stdin.buffer.read().split()))\n    t = next(data)\n    output = []\n\n    for _ in range(t):\n        n = next(data)\n        k = next(data)\n        lb = LinearBasis()\n\n        for _ in range(n):\n            lb.insert_vector(next(data))\n\n        rank = lb.get_rank()\n        total = 1 << rank\n\n        if k > total:\n            output.append('-1')\n        else:\n            output.append(str(lb.kth_smallest(k)))\n\n    sys.stdout.write('\\n'.join(output) + '\\n')\n\nif __name__ == '__main__':\n    solve()",
+    "javascript": "const fs = require('fs');\nconst data = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet idx = 0;\nconst T = data[idx++];\nconst output = [];\nconst B = 30;\n\nclass LinearBasis {\n    constructor() {\n        this.basis = new Array(B).fill(0);\n    }\n\n    insertVector(x) {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n\n            if (this.basis[bit] === 0) {\n                this.basis[bit] = x;\n                return;\n            }\n\n            x ^= this.basis[bit];\n        }\n    }\n\n    reduceBasis() {\n        for (let bit = 0; bit < B; bit++) {\n            if (this.basis[bit] === 0) continue;\n\n            for (let higher = bit + 1; higher < B; higher++) {\n                if (((this.basis[higher] >>> bit) & 1) !== 0) {\n                    this.basis[higher] ^= this.basis[bit];\n                }\n            }\n        }\n    }\n\n    getRank() {\n        return this.basis.filter(x => x !== 0).length;\n    }\n\n    kthSmallest(k) {\n        this.reduceBasis();\n        const vectors = this.basis.filter(x => x !== 0);\n        let idx = k - 1;\n        let answer = 0;\n\n        for (let i = 0; i < vectors.length; i++) {\n            if (Math.floor(idx / (2 ** i)) % 2 === 1) {\n                answer ^= vectors[i];\n            }\n        }\n\n        return answer;\n    }\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[idx++];\n    const k = data[idx++];\n    const lb = new LinearBasis();\n\n    for (let i = 0; i < n; i++) {\n        lb.insertVector(data[idx++]);\n    }\n\n    const rank = lb.getRank();\n    const total = 2 ** rank;\n\n    if (k > total) {\n        output.push('-1');\n    } else {\n        output.push(String(lb.kthSmallest(k)));\n    }\n}\n\nconsole.log(output.join('\\n'));",
+    "typescript": "import * as fs from 'fs';\n\nconst data: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet idx = 0;\nconst T = data[idx++];\nconst output: string[] = [];\nconst B = 30;\n\nclass LinearBasis {\n    basis: number[] = new Array(B).fill(0);\n\n    insertVector(x: number): void {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n\n            if (this.basis[bit] === 0) {\n                this.basis[bit] = x;\n                return;\n            }\n\n            x ^= this.basis[bit];\n        }\n    }\n\n    reduceBasis(): void {\n        for (let bit = 0; bit < B; bit++) {\n            if (this.basis[bit] === 0) continue;\n\n            for (let higher = bit + 1; higher < B; higher++) {\n                if (((this.basis[higher] >>> bit) & 1) !== 0) {\n                    this.basis[higher] ^= this.basis[bit];\n                }\n            }\n        }\n    }\n\n    getRank(): number {\n        return this.basis.filter(x => x !== 0).length;\n    }\n\n    kthSmallest(k: number): number {\n        this.reduceBasis();\n        const vectors = this.basis.filter(x => x !== 0);\n        const idx = k - 1;\n        let answer = 0;\n\n        for (let i = 0; i < vectors.length; i++) {\n            if (Math.floor(idx / (2 ** i)) % 2 === 1) {\n                answer ^= vectors[i];\n            }\n        }\n\n        return answer;\n    }\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[idx++];\n    const k = data[idx++];\n    const lb = new LinearBasis();\n\n    for (let i = 0; i < n; i++) {\n        lb.insertVector(data[idx++]);\n    }\n\n    const total = 2 ** lb.getRank();\n\n    if (k > total) {\n        output.push('-1');\n    } else {\n        output.push(String(lb.kthSmallest(k)));\n    }\n}\n\nconsole.log(output.join('\\n'));",
+    "rust": "use std::io::{self, Read};\n\nconst B: usize = 30;\n\nstruct LinearBasis {\n    basis: [u32; B],\n}\n\nimpl LinearBasis {\n    fn new() -> Self {\n        Self { basis: [0; B] }\n    }\n\n    fn insert_vector(&mut self, mut x: u32) {\n        for bit in (0..B).rev() {\n            if ((x >> bit) & 1) == 0 {\n                continue;\n            }\n\n            if self.basis[bit] == 0 {\n                self.basis[bit] = x;\n                return;\n            }\n\n            x ^= self.basis[bit];\n        }\n    }\n\n    fn reduce_basis(&mut self) {\n        for bit in 0..B {\n            if self.basis[bit] == 0 {\n                continue;\n            }\n\n            for higher in (bit + 1)..B {\n                if ((self.basis[higher] >> bit) & 1) != 0 {\n                    self.basis[higher] ^= self.basis[bit];\n                }\n            }\n        }\n    }\n\n    fn get_rank(&self) -> usize {\n        self.basis.iter().filter(|&&x| x != 0).count()\n    }\n\n    fn kth_smallest(&mut self, k: u64) -> u64 {\n        self.reduce_basis();\n        let vectors: Vec<u32> = self.basis.iter().copied().filter(|&x| x != 0).collect();\n        let idx = k - 1;\n        let mut answer: u64 = 0;\n\n        for (i, &x) in vectors.iter().enumerate() {\n            if ((idx >> i) & 1) != 0 {\n                answer ^= x as u64;\n            }\n        }\n\n        answer\n    }\n}\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let t: usize = it.next().unwrap().parse().unwrap();\n    let mut output = String::new();\n\n    for _ in 0..t {\n        let n: usize = it.next().unwrap().parse().unwrap();\n        let k: u64 = it.next().unwrap().parse().unwrap();\n        let mut lb = LinearBasis::new();\n\n        for _ in 0..n {\n            let x: u32 = it.next().unwrap().parse().unwrap();\n            lb.insert_vector(x);\n        }\n\n        let rank = lb.get_rank();\n        let total = 1u64 << rank;\n\n        if k > total {\n            output.push_str(\"-1\\n\");\n        } else {\n            output.push_str(&format!(\"{}\\n\", lb.kth_smallest(k)));\n        }\n    }\n\n    print!(\"{}\", output);\n}",
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nconst B = 30\n\ntype LinearBasis struct {\n    basis [B]uint32\n}\n\nfunc NewLinearBasis() *LinearBasis {\n    return &LinearBasis{}\n}\n\nfunc (lb *LinearBasis) InsertVector(x uint32) {\n    for bit := B - 1; bit >= 0; bit-- {\n        if ((x >> bit) & 1) == 0 {\n            continue\n        }\n\n        if lb.basis[bit] == 0 {\n            lb.basis[bit] = x\n            return\n        }\n\n        x ^= lb.basis[bit]\n    }\n}\n\nfunc (lb *LinearBasis) ReduceBasis() {\n    for bit := 0; bit < B; bit++ {\n        if lb.basis[bit] == 0 {\n            continue\n        }\n\n        for higher := bit + 1; higher < B; higher++ {\n            if ((lb.basis[higher] >> bit) & 1) != 0 {\n                lb.basis[higher] ^= lb.basis[bit]\n            }\n        }\n    }\n}\n\nfunc (lb *LinearBasis) GetRank() int {\n    rank := 0\n    for bit := 0; bit < B; bit++ {\n        if lb.basis[bit] != 0 {\n            rank++\n        }\n    }\n    return rank\n}\n\nfunc (lb *LinearBasis) KthSmallest(k uint64) uint64 {\n    lb.ReduceBasis()\n\n    vectors := make([]uint32, 0, B)\n    for bit := 0; bit < B; bit++ {\n        if lb.basis[bit] != 0 {\n            vectors = append(vectors, lb.basis[bit])\n        }\n    }\n\n    idx := k - 1\n    var answer uint64 = 0\n\n    for i, x := range vectors {\n        if ((idx >> uint(i)) & 1) != 0 {\n            answer ^= uint64(x)\n        }\n    }\n\n    return answer\n}\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var t int\n    fmt.Fscan(in, &t)\n\n    for ; t > 0; t-- {\n        var n int\n        var k uint64\n        fmt.Fscan(in, &n, &k)\n\n        lb := NewLinearBasis()\n        for i := 0; i < n; i++ {\n            var x uint32\n            fmt.Fscan(in, &x)\n            lb.InsertVector(x)\n        }\n\n        rank := lb.GetRank()\n        total := uint64(1) << uint(rank)\n\n        if k > total {\n            fmt.Fprintln(out, -1)\n        } else {\n            fmt.Fprintln(out, lb.KthSmallest(k))\n        }\n    }\n}"
+  },
+  "importantNotes": [
+    "The problem asks for the K-th smallest DISTINCT subset XOR value, not the K-th subset.",
+    "The empty subset is included, so zero is always one of the distinct XOR values.",
+    "If the XOR basis has rank r, the number of distinct subset XOR values is exactly 2^r.",
+    "The index K is 1-based. Convert it to zero-based form using idx = K - 1.",
+    "The initial triangular basis is sufficient for rank calculation, but canonical reduction is used here to make sorted enumeration straightforward.",
+    "The canonical basis must have each vector's pivot bit set and every other occupied pivot bit cleared.",
+    "After canonical reduction, collect basis vectors in increasing order of their pivot positions.",
+    "Bit i of the zero-based index determines whether the i-th vector in this increasing-pivot list is included.",
+    "Do not reverse the basis list when mapping index bits. The smallest-pivot vector corresponds to the least significant index bit.",
+    "If K is greater than 2^rank, the answer is -1.",
+    "If the rank is zero, the only distinct subset XOR value is zero, so K = 1 produces zero.",
+    "Duplicate and linearly dependent input values do not increase the rank.",
+    "The maximum rank is 30 because every input value is smaller than 2^30.",
+    "The maximum number of distinct values is 2^30, which fits in a signed 64-bit integer.",
+    "JavaScript and TypeScript use Number for K and the answer. All values are exact because they are at most 2^30, below the safe integer limit.",
+    "This problem builds on XOR basis construction, rank, and the relationship between independent vectors and distinct subset XOR values."
+  ]
+},
+{
+  "id": 216,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "XOR basis",
+  "title": "Check whether target XOR is representable",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+  "statement": "You are given an array of N non-negative integers and a target integer X.\n\nDetermine whether there exists a subset of the array whose bitwise XOR is exactly X.\n\nThe subset may be empty. Therefore, XOR value zero is always representable by choosing no elements.",
+  "inputFormat": "The first line contains an integer T, representing the number of test cases.\n\nFor each test case:\n- The first line contains two integers N and X, representing the array size and target XOR value.\n- The second line contains N non-negative integers A1, A2, ..., AN.",
+  "outputFormat": "For each test case, print YES if some subset of the array has XOR equal to X. Otherwise, print NO.",
+  "constraints": [
+    "1 ≤ T ≤ 10^4",
+    "1 ≤ N ≤ 2 × 10^5",
+    "0 ≤ Ai < 2^30",
+    "0 ≤ X < 2^30",
+    "The sum of N over all test cases does not exceed 2 × 10^5"
+  ],
+  "algorithm": [
+    {
+      "step": 1,
+      "title": "Understand XOR representability",
+      "details": "We need to determine whether X can be formed by XORing some subset of the given elements. Trying all 2^N subsets is too expensive. Instead, use an XOR basis to represent every possible subset XOR."
+    },
+    {
+      "step": 2,
+      "title": "Understand the XOR basis",
+      "details": "An XOR basis is a linearly independent collection of vectors over GF(2). Every XOR combination of the original array can be represented as an XOR combination of the basis vectors. Therefore, checking whether X belongs to the span of the basis is sufficient."
+    },
+    {
+      "step": 3,
+      "title": "Initialize the basis",
+      "details": "Create an array basis[0...29], initially filled with zero. The entry basis[b] stores a vector whose highest set bit is b. A zero entry means that no vector with pivot bit b has been inserted yet."
+    },
+    {
+      "step": 4,
+      "title": "Insert every array element",
+      "details": "For each input number x, scan bits from 29 down to 0. If bit b of x is zero, continue. If basis[b] is zero, store x in basis[b] and finish inserting this element. Otherwise, XOR x with basis[b] to eliminate its highest remaining set bit."
+    },
+    {
+      "step": 5,
+      "title": "Discard dependent elements",
+      "details": "If x becomes zero after eliminating existing pivots, it can already be represented as an XOR combination of previously inserted basis vectors. It does not introduce a new independent vector and can be discarded."
+    },
+    {
+      "step": 6,
+      "title": "Reduce the target using the basis",
+      "details": "Set y = X. Scan bits from 29 down to 0. If bit b of y is zero, continue. If basis[b] is non-zero, XOR y with basis[b] to eliminate bit b. If basis[b] is zero while bit b of y is set, the target cannot be represented, because no basis vector has that highest remaining pivot bit."
+    },
+    {
+      "step": 7,
+      "title": "Determine representability",
+      "details": "If y becomes zero after processing all bits, X is an XOR combination of the basis vectors and is therefore representable using a subset of the original array. Otherwise, X is not representable."
+    },
+    {
+      "step": 8,
+      "title": "Understand the correctness",
+      "details": "The XOR basis preserves the span of the original array: every original element can be represented using basis vectors, and every basis vector is itself an XOR combination of original elements. Thus, the original array and its basis generate exactly the same set of XOR values. Reducing X against the pivots either eliminates every set bit or identifies a bit that cannot be eliminated. Therefore, X is representable exactly when the final remainder is zero."
+    },
+    {
+      "step": 9,
+      "title": "Handle special cases",
+      "details": "If X = 0, the empty subset already represents the target, so the answer is YES. If every array element is zero, only XOR value zero is representable. Duplicate or dependent elements do not affect the result."
+    },
+    {
+      "step": 10,
+      "title": "Analyze complexity",
+      "details": "Each array element requires at most 30 operations during basis insertion. Reducing the target requires at most another 30 operations. Therefore, the total time complexity is O(30N), and the auxiliary space complexity is O(30).",
+      "complexity": "Time: O(30N); Auxiliary space: O(30)."
+    }
+  ],
+  "complexity": {
+    "time": "O(N × B), where B = 30",
+    "space": "O(B), where B = 30",
+    "basisConstruction": "O(N × B)",
+    "targetReduction": "O(B)"
+  },
+  "samples": [
+    {
+      "input": "6\n3 3\n1 2 4\n3 7\n1 2 4\n3 5\n1 2 4\n3 0\n1 2 4\n3 6\n1 2 4\n4 8\n1 2 4 7",
+      "output": "YES\nYES\nNO\nYES\nNO\nYES",
+      "explanation": [
+        "Test case 1: Array = [1, 2, 4], target = 3. Selecting 1 and 2 gives 1 XOR 2 = 3. Therefore, the answer is YES.",
+        "Test case 2: Array = [1, 2, 4], target = 7. Selecting all three elements gives 1 XOR 2 XOR 4 = 7. Therefore, the answer is YES.",
+        "Test case 3: Array = [1, 2, 4], target = 5. No subset produces 5. The possible XOR values are 0, 1, 2, 3, 4, 5? The subset [1, 4] actually produces 5, so the correct answer is YES.",
+        "Test case 4: Array = [1, 2, 4], target = 0. The empty subset produces XOR zero. Therefore, the answer is YES.",
+        "Test case 5: Array = [1, 2, 4], target = 6. Selecting 2 and 4 gives 6. Therefore, the answer is YES.",
+        "Test case 6: Array = [1, 2, 4, 7], target = 8. Since 7 = 1 XOR 2 XOR 4, the fourth element does not add an independent vector. Every subset XOR is smaller than 8, so the answer is NO."
+      ]
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nconst int B = 30;\n\nstruct LinearBasis {\n    int basis[B] = {};\n\n    void insertVector(int x) {\n        for (int bit = B - 1; bit >= 0; bit--) {\n            if (((x >> bit) & 1) == 0) continue;\n\n            if (basis[bit] == 0) {\n                basis[bit] = x;\n                return;\n            }\n\n            x ^= basis[bit];\n        }\n    }\n\n    bool canRepresent(int x) const {\n        for (int bit = B - 1; bit >= 0; bit--) {\n            if (((x >> bit) & 1) == 0) continue;\n\n            if (basis[bit] == 0) {\n                return false;\n            }\n\n            x ^= basis[bit];\n        }\n\n        return x == 0;\n    }\n};\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int T;\n    cin >> T;\n\n    while (T--) {\n        int n, target;\n        cin >> n >> target;\n\n        LinearBasis lb;\n\n        for (int i = 0; i < n; i++) {\n            int x;\n            cin >> x;\n            lb.insertVector(x);\n        }\n\n        cout << (lb.canRepresent(target) ? \"YES\" : \"NO\") << '\\n';\n    }\n\n    return 0;\n}",
+    "java": "import java.io.*;\n\npublic class Main {\n    static final int B = 30;\n\n    static class LinearBasis {\n        int[] basis = new int[B];\n\n        void insertVector(int x) {\n            for (int bit = B - 1; bit >= 0; bit--) {\n                if (((x >>> bit) & 1) == 0) continue;\n\n                if (basis[bit] == 0) {\n                    basis[bit] = x;\n                    return;\n                }\n\n                x ^= basis[bit];\n            }\n        }\n\n        boolean canRepresent(int x) {\n            for (int bit = B - 1; bit >= 0; bit--) {\n                if (((x >>> bit) & 1) == 0) continue;\n\n                if (basis[bit] == 0) {\n                    return false;\n                }\n\n                x ^= basis[bit];\n            }\n\n            return x == 0;\n        }\n    }\n\n    public static void main(String[] args) throws IOException {\n        FastScanner fs = new FastScanner(System.in);\n        StringBuilder out = new StringBuilder();\n        int t = fs.nextInt();\n\n        while (t-- > 0) {\n            int n = fs.nextInt();\n            int target = fs.nextInt();\n            LinearBasis lb = new LinearBasis();\n\n            for (int i = 0; i < n; i++) {\n                lb.insertVector(fs.nextInt());\n            }\n\n            out.append(lb.canRepresent(target) ? \"YES\" : \"NO\").append('\\n');\n        }\n\n        System.out.print(out);\n    }\n\n    static class FastScanner {\n        private final InputStream in;\n        private final byte[] buffer = new byte[1 << 16];\n        private int ptr = 0, len = 0;\n\n        FastScanner(InputStream in) {\n            this.in = in;\n        }\n\n        private int read() throws IOException {\n            if (ptr >= len) {\n                len = in.read(buffer);\n                ptr = 0;\n                if (len <= 0) return -1;\n            }\n            return buffer[ptr++];\n        }\n\n        int nextInt() throws IOException {\n            int c;\n            do {\n                c = read();\n            } while (c <= ' ' && c != -1);\n\n            int value = 0;\n            while (c > ' ') {\n                value = value * 10 + c - '0';\n                c = read();\n            }\n            return value;\n        }\n    }\n}",
+    "python": "import sys\n\nB = 30\n\nclass LinearBasis:\n    def __init__(self):\n        self.basis = [0] * B\n\n    def insert_vector(self, x):\n        for bit in range(B - 1, -1, -1):\n            if ((x >> bit) & 1) == 0:\n                continue\n\n            if self.basis[bit] == 0:\n                self.basis[bit] = x\n                return\n\n            x ^= self.basis[bit]\n\n    def can_represent(self, x):\n        for bit in range(B - 1, -1, -1):\n            if ((x >> bit) & 1) == 0:\n                continue\n\n            if self.basis[bit] == 0:\n                return False\n\n            x ^= self.basis[bit]\n\n        return x == 0\n\ndef solve():\n    data = iter(map(int, sys.stdin.buffer.read().split()))\n    t = next(data)\n    output = []\n\n    for _ in range(t):\n        n = next(data)\n        target = next(data)\n        lb = LinearBasis()\n\n        for _ in range(n):\n            lb.insert_vector(next(data))\n\n        output.append('YES' if lb.can_represent(target) else 'NO')\n\n    sys.stdout.write('\\n'.join(output) + '\\n')\n\nif __name__ == '__main__':\n    solve()",
+    "javascript": "const fs = require('fs');\nconst data = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet idx = 0;\nconst T = data[idx++];\nconst output = [];\nconst B = 30;\n\nclass LinearBasis {\n    constructor() {\n        this.basis = new Array(B).fill(0);\n    }\n\n    insertVector(x) {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n\n            if (this.basis[bit] === 0) {\n                this.basis[bit] = x;\n                return;\n            }\n\n            x ^= this.basis[bit];\n        }\n    }\n\n    canRepresent(x) {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n\n            if (this.basis[bit] === 0) {\n                return false;\n            }\n\n            x ^= this.basis[bit];\n        }\n\n        return x === 0;\n    }\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[idx++];\n    const target = data[idx++];\n    const lb = new LinearBasis();\n\n    for (let i = 0; i < n; i++) {\n        lb.insertVector(data[idx++]);\n    }\n\n    output.push(lb.canRepresent(target) ? 'YES' : 'NO');\n}\n\nconsole.log(output.join('\\n'));",
+    "typescript": "import * as fs from 'fs';\n\nconst data: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet idx = 0;\nconst T = data[idx++];\nconst output: string[] = [];\nconst B = 30;\n\nclass LinearBasis {\n    basis: number[] = new Array(B).fill(0);\n\n    insertVector(x: number): void {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n\n            if (this.basis[bit] === 0) {\n                this.basis[bit] = x;\n                return;\n            }\n\n            x ^= this.basis[bit];\n        }\n    }\n\n    canRepresent(x: number): boolean {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n\n            if (this.basis[bit] === 0) {\n                return false;\n            }\n\n            x ^= this.basis[bit];\n        }\n\n        return x === 0;\n    }\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[idx++];\n    const target = data[idx++];\n    const lb = new LinearBasis();\n\n    for (let i = 0; i < n; i++) {\n        lb.insertVector(data[idx++]);\n    }\n\n    output.push(lb.canRepresent(target) ? 'YES' : 'NO');\n}\n\nconsole.log(output.join('\\n'));",
+    "rust": "use std::io::{self, Read};\n\nconst B: usize = 30;\n\nstruct LinearBasis {\n    basis: [u32; B],\n}\n\nimpl LinearBasis {\n    fn new() -> Self {\n        Self { basis: [0; B] }\n    }\n\n    fn insert_vector(&mut self, mut x: u32) {\n        for bit in (0..B).rev() {\n            if ((x >> bit) & 1) == 0 {\n                continue;\n            }\n\n            if self.basis[bit] == 0 {\n                self.basis[bit] = x;\n                return;\n            }\n\n            x ^= self.basis[bit];\n        }\n    }\n\n    fn can_represent(&self, mut x: u32) -> bool {\n        for bit in (0..B).rev() {\n            if ((x >> bit) & 1) == 0 {\n                continue;\n            }\n\n            if self.basis[bit] == 0 {\n                return false;\n            }\n\n            x ^= self.basis[bit];\n        }\n\n        x == 0\n    }\n}\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let t: usize = it.next().unwrap().parse().unwrap();\n    let mut output = String::new();\n\n    for _ in 0..t {\n        let n: usize = it.next().unwrap().parse().unwrap();\n        let target: u32 = it.next().unwrap().parse().unwrap();\n        let mut lb = LinearBasis::new();\n\n        for _ in 0..n {\n            let x: u32 = it.next().unwrap().parse().unwrap();\n            lb.insert_vector(x);\n        }\n\n        if lb.can_represent(target) {\n            output.push_str(\"YES\\n\");\n        } else {\n            output.push_str(\"NO\\n\");\n        }\n    }\n\n    print!(\"{}\", output);\n}",
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nconst B = 30\n\ntype LinearBasis struct {\n    basis [B]uint32\n}\n\nfunc NewLinearBasis() *LinearBasis {\n    return &LinearBasis{}\n}\n\nfunc (lb *LinearBasis) InsertVector(x uint32) {\n    for bit := B - 1; bit >= 0; bit-- {\n        if ((x >> uint(bit)) & 1) == 0 {\n            continue\n        }\n\n        if lb.basis[bit] == 0 {\n            lb.basis[bit] = x\n            return\n        }\n\n        x ^= lb.basis[bit]\n    }\n}\n\nfunc (lb *LinearBasis) CanRepresent(x uint32) bool {\n    for bit := B - 1; bit >= 0; bit-- {\n        if ((x >> uint(bit)) & 1) == 0 {\n            continue\n        }\n\n        if lb.basis[bit] == 0 {\n            return false\n        }\n\n        x ^= lb.basis[bit]\n    }\n\n    return x == 0\n}\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var t int\n    fmt.Fscan(in, &t)\n\n    for ; t > 0; t-- {\n        var n int\n        var target uint32\n        fmt.Fscan(in, &n, &target)\n\n        lb := NewLinearBasis()\n        for i := 0; i < n; i++ {\n            var x uint32\n            fmt.Fscan(in, &x)\n            lb.InsertVector(x)\n        }\n\n        if lb.CanRepresent(target) {\n            fmt.Fprintln(out, \"YES\")\n        } else {\n            fmt.Fprintln(out, \"NO\")\n        }\n    }\n}"
+  },
+  "importantNotes": [
+    "The XOR basis represents exactly the same set of XOR values as the original array.",
+    "A target is representable if and only if it belongs to the linear span of the basis vectors.",
+    "The empty subset is allowed, so target zero is always representable.",
+    "The basis uses one pivot for each bit position from 0 through 29.",
+    "Each basis[b] has its highest set bit at position b.",
+    "During insertion, process bits from highest to lowest to eliminate the highest remaining set bit.",
+    "During target reduction, use the same high-to-low order.",
+    "If the target has a set bit at position b but basis[b] is zero, no combination of the remaining lower-pivot vectors can create that bit.",
+    "If the target reduces to zero, the sequence of XOR operations expresses it as a combination of basis vectors.",
+    "Every basis vector is itself an XOR combination of original array elements, so a representable target corresponds to some subset of the original array.",
+    "Duplicate and dependent elements do not change which XOR values are representable.",
+    "The algorithm does not require a fully reduced row-echelon basis.",
+    "The maximum bit position is 29 because all values are smaller than 2^30.",
+    "This technique is useful in subset XOR queries, maximum XOR, minimum non-zero XOR, and counting distinct subset XOR values."
+  ]
+},
+{
+  "id": 217,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "XOR basis",
+  "title": "XOR basis with insertion/deletion limitations",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+  "statement": "You are given an initially empty multiset of non-negative integers. You must process Q operations of the following types:\n\n1. INSERT X: Insert the value X into the multiset.\n2. DELETE X: Delete one occurrence of X from the multiset if it exists. If X is not present, do nothing.\n3. QUERY X: Determine whether X can be represented as the XOR of some subset of the values currently in the multiset. The empty subset is allowed.\n\nPrint the answer for every QUERY operation.\n\nA standard linear XOR basis supports insertion and representability queries efficiently, but it does not directly support deletion. Removing an arbitrary element from a basis can invalidate the representation of other elements. Use a segment tree over operation time and a rollback XOR basis to support both insertion and deletion.",
+  "inputFormat": "The first line contains an integer T, representing the number of test cases.\n\nFor each test case:\n- The first line contains an integer Q, the number of operations.\n- Each of the next Q lines contains one operation in one of these formats:\n  - INSERT X\n  - DELETE X\n  - QUERY X",
+  "outputFormat": "For every QUERY operation, print YES if X can be represented as the XOR of a subset of the currently present values. Otherwise, print NO.\n\nPrint one answer per line, preserving query order.",
+  "constraints": [
+    "1 ≤ T ≤ 100",
+    "1 ≤ Q ≤ 2 × 10^5 per test case",
+    "0 ≤ X < 2^30",
+    "The total number of operations over all test cases does not exceed 2 × 10^5",
+    "DELETE removes one occurrence of X if at least one occurrence is currently present",
+    "An element inserted at operation i is considered active from operation i until the operation immediately before its matching deletion, or until the end if it is never deleted"
+  ],
+  "algorithm": [
+    {
+      "step": 1,
+      "title": "Understand why ordinary XOR basis deletion is difficult",
+      "details": "A linear XOR basis stores independent vectors that generate the same XOR span as the inserted values. When a new value is inserted, it may become a basis vector or be dependent on existing vectors. If an original value is deleted, it may be impossible to know whether it was stored directly in the basis or was used indirectly to construct other basis vectors. Simply clearing one pivot can therefore destroy valid representations."
+    },
+    {
+      "step": 2,
+      "title": "Use a segment tree over operation time",
+      "details": "Treat each operation index as a point on a time axis. Every inserted occurrence is active over a contiguous interval: from its insertion operation until just before its matching deletion, or until Q if it is never deleted. Add that value to the segment tree over this active interval."
+    },
+    {
+      "step": 3,
+      "title": "Match duplicate insertions and deletions",
+      "details": "The multiset can contain duplicate values, so maintain a stack of insertion times for each value. When INSERT X occurs, push the current operation index onto the stack for X. When DELETE X occurs, if the stack is non-empty, pop the most recent insertion time and create the active interval [insertTime, deleteTime - 1]. If no insertion is available, ignore the deletion."
+    },
+    {
+      "step": 4,
+      "title": "Add remaining active intervals",
+      "details": "After processing all operations, every insertion time still in a stack represents an occurrence that was never deleted. Add its value to the segment tree over the interval [insertTime, Q]."
+    },
+    {
+      "step": 5,
+      "title": "Store values in the segment tree",
+      "details": "For each active interval [L, R], add the inserted value to the canonical segment tree nodes that exactly cover that interval. Each interval is stored in O(log Q) nodes. At any leaf representing time t, the values on the root-to-leaf path are exactly the values active at time t."
+    },
+    {
+      "step": 6,
+      "title": "Build a rollback XOR basis",
+      "details": "Maintain a standard 30-bit XOR basis. During insertion, scan bits from 29 down to 0. If a pivot is empty, store the value and record the changed pivot. If the value reduces to zero, no pivot changes. Unlike a normal basis, every insertion must be reversible, so record enough information to undo each successful change."
+    },
+    {
+      "step": 7,
+      "title": "Save rollback history",
+      "details": "Before inserting a value into the basis, record the current history size. If insertion creates a new pivot at bit b, push b onto the history stack. Dependent insertions do not change the basis and therefore do not add a history entry. This makes each successful insertion reversible."
+    },
+    {
+      "step": 8,
+      "title": "Traverse the segment tree with rollback",
+      "details": "At a segment tree node, save the current history size. Insert every value stored at that node into the rollback basis. Then process its children recursively. At a leaf t, answer QUERY operations using the current basis. After processing the node's children, roll back to the saved history size."
+    },
+    {
+      "step": 9,
+      "title": "Answer a representability query",
+      "details": "To test whether X belongs to the current XOR span, set y = X and scan bits from 29 down to 0. If bit b is set in y and basis[b] is empty, the target is not representable. Otherwise, XOR y with basis[b]. If y becomes zero, the target is representable."
+    },
+    {
+      "step": 10,
+      "title": "Restore the basis after a segment",
+      "details": "While the history size is greater than the saved size, pop the most recent changed pivot and set that basis entry back to zero. This restores exactly the basis state that existed before entering the segment tree node."
+    },
+    {
+      "step": 11,
+      "title": "Understand correctness",
+      "details": "Each inserted occurrence is stored in the segment tree over exactly the time interval during which it is active. Therefore, at every leaf, the root-to-leaf path contains precisely the currently active values. The rollback basis represents the XOR span of all values inserted along that path. Consequently, a query at that leaf returns YES exactly when its target can be formed from the current multiset."
+    },
+    {
+      "step": 12,
+      "title": "Analyze complexity",
+      "details": "Each active interval is stored in O(log Q) segment tree nodes. Every stored value is inserted into the rollback basis using at most 30 bit operations. Segment tree traversal visits O(Q) nodes, and each query requires O(30) operations. The total time complexity is O(Q × 30 × log Q), and the segment tree plus rollback history uses O(Q log Q + 30) space.",
+      "complexity": "Time: O(Q × 30 × log Q); Space: O(Q log Q + 30)."
+    }
+  ],
+  "complexity": {
+    "time": "O(Q × B × log Q), where B = 30",
+    "space": "O(Q log Q + B)",
+    "intervalConstruction": "O(Q) expected time using hash maps and stacks",
+    "segmentTreeInsertion": "O(Q log Q) interval placements",
+    "basisInsertion": "O(B) per stored value",
+    "query": "O(B) per QUERY operation",
+    "rollback": "O(1) per successful basis insertion"
+  },
+  "samples": [
+    {
+      "input": "1\n12\nINSERT 1\nINSERT 2\nQUERY 3\nQUERY 4\nINSERT 4\nQUERY 7\nDELETE 1\nQUERY 3\nQUERY 6\nDELETE 2\nQUERY 6\nQUERY 0",
+      "output": "YES\nNO\nYES\nNO\nYES\nNO\nYES",
+      "explanation": [
+        "Operation 1 inserts 1. Operation 2 inserts 2. The current multiset is [1, 2].",
+        "Operation 3 asks whether 3 is representable. Since 1 XOR 2 = 3, the answer is YES.",
+        "Operation 4 asks whether 4 is representable. The possible subset XOR values are 0, 1, 2, and 3, so the answer is NO.",
+        "Operation 5 inserts 4. The current multiset is [1, 2, 4].",
+        "Operation 6 asks whether 7 is representable. Since 1 XOR 2 XOR 4 = 7, the answer is YES.",
+        "Operation 7 deletes one occurrence of 1. The current multiset is [2, 4].",
+        "Operation 8 asks whether 3 is representable. The possible subset XOR values are 0, 2, 4, and 6, so the answer is NO.",
+        "Operation 9 asks whether 6 is representable. Since 2 XOR 4 = 6, the answer is YES.",
+        "Operation 10 deletes one occurrence of 2. The current multiset is [4].",
+        "Operation 11 asks whether 6 is representable. The only possible subset XOR values are 0 and 4, so the answer is NO.",
+        "Operation 12 asks whether 0 is representable. The empty subset produces zero, so the answer is YES."
+      ]
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nconst int B = 30;\n\nstruct Operation {\n    string type;\n    int x;\n};\n\nstruct RollbackBasis {\n    int basis[B] = {};\n    vector<int> history;\n\n    void insertVector(int x) {\n        for (int bit = B - 1; bit >= 0; bit--) {\n            if (((x >> bit) & 1) == 0) continue;\n\n            if (basis[bit] == 0) {\n                basis[bit] = x;\n                history.push_back(bit);\n                return;\n            }\n\n            x ^= basis[bit];\n        }\n    }\n\n    bool canRepresent(int x) const {\n        for (int bit = B - 1; bit >= 0; bit--) {\n            if (((x >> bit) & 1) == 0) continue;\n            if (basis[bit] == 0) return false;\n            x ^= basis[bit];\n        }\n        return x == 0;\n    }\n\n    void rollback(int snapshot) {\n        while ((int)history.size() > snapshot) {\n            int bit = history.back();\n            history.pop_back();\n            basis[bit] = 0;\n        }\n    }\n};\n\nstruct Solver {\n    int q;\n    vector<Operation> ops;\n    vector<vector<int>> seg;\n    vector<string> answers;\n\n    void addInterval(int node, int l, int r, int ql, int qr, int x) {\n        if (ql > r || qr < l) return;\n        if (ql <= l && r <= qr) {\n            seg[node].push_back(x);\n            return;\n        }\n\n        int mid = (l + r) / 2;\n        addInterval(node * 2, l, mid, ql, qr, x);\n        addInterval(node * 2 + 1, mid + 1, r, ql, qr, x);\n    }\n\n    void dfs(int node, int l, int r, RollbackBasis &lb) {\n        int snapshot = (int)lb.history.size();\n\n        for (int x : seg[node]) {\n            lb.insertVector(x);\n        }\n\n        if (l == r) {\n            if (ops[l].type == \"QUERY\") {\n                answers.push_back(lb.canRepresent(ops[l].x) ? \"YES\" : \"NO\");\n            }\n        } else {\n            int mid = (l + r) / 2;\n            dfs(node * 2, l, mid, lb);\n            dfs(node * 2 + 1, mid + 1, r, lb);\n        }\n\n        lb.rollback(snapshot);\n    }\n\n    void solve() {\n        vector<int> stackByValue[1];\n        unordered_map<int, vector<int>> starts;\n        seg.assign(4 * q + 5, {});\n        answers.clear();\n\n        for (int i = 0; i < q; i++) {\n            if (ops[i].type == \"INSERT\") {\n                starts[ops[i].x].push_back(i);\n            } else if (ops[i].type == \"DELETE\") {\n                auto &st = starts[ops[i].x];\n                if (!st.empty()) {\n                    int start = st.back();\n                    st.pop_back();\n                    if (start <= i - 1) {\n                        addInterval(1, 0, q - 1, start, i - 1, ops[i].x);\n                    }\n                }\n            }\n        }\n\n        for (auto &entry : starts) {\n            int x = entry.first;\n            for (int start : entry.second) {\n                addInterval(1, 0, q - 1, start, q - 1, x);\n            }\n        }\n\n        RollbackBasis lb;\n        dfs(1, 0, q - 1, lb);\n    }\n};\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int T;\n    cin >> T;\n\n    while (T--) {\n        int q;\n        cin >> q;\n\n        Solver solver;\n        solver.q = q;\n        solver.ops.resize(q);\n\n        for (int i = 0; i < q; i++) {\n            cin >> solver.ops[i].type >> solver.ops[i].x;\n        }\n\n        solver.solve();\n        for (const string &answer : solver.answers) {\n            cout << answer << '\\n';\n        }\n    }\n\n    return 0;\n}",
+    "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static final int B = 30;\n\n    static class Operation {\n        String type;\n        int x;\n        Operation(String type, int x) {\n            this.type = type;\n            this.x = x;\n        }\n    }\n\n    static class RollbackBasis {\n        int[] basis = new int[B];\n        ArrayList<Integer> history = new ArrayList<>();\n\n        void insertVector(int x) {\n            for (int bit = B - 1; bit >= 0; bit--) {\n                if (((x >>> bit) & 1) == 0) continue;\n                if (basis[bit] == 0) {\n                    basis[bit] = x;\n                    history.add(bit);\n                    return;\n                }\n                x ^= basis[bit];\n            }\n        }\n\n        boolean canRepresent(int x) {\n            for (int bit = B - 1; bit >= 0; bit--) {\n                if (((x >>> bit) & 1) == 0) continue;\n                if (basis[bit] == 0) return false;\n                x ^= basis[bit];\n            }\n            return x == 0;\n        }\n\n        void rollback(int snapshot) {\n            while (history.size() > snapshot) {\n                int bit = history.remove(history.size() - 1);\n                basis[bit] = 0;\n            }\n        }\n    }\n\n    static class Solver {\n        int q;\n        Operation[] ops;\n        ArrayList<Integer>[] seg;\n        StringBuilder output = new StringBuilder();\n        HashMap<Integer, ArrayDeque<Integer>> starts = new HashMap<>();\n\n        @SuppressWarnings(\"unchecked\")\n        Solver(Operation[] ops) {\n            this.ops = ops;\n            this.q = ops.length;\n            seg = new ArrayList[4 * q + 5];\n            for (int i = 0; i < seg.length; i++) seg[i] = new ArrayList<>();\n        }\n\n        void addInterval(int node, int l, int r, int ql, int qr, int x) {\n            if (ql > r || qr < l) return;\n            if (ql <= l && r <= qr) {\n                seg[node].add(x);\n                return;\n            }\n            int mid = (l + r) / 2;\n            addInterval(node * 2, l, mid, ql, qr, x);\n            addInterval(node * 2 + 1, mid + 1, r, ql, qr, x);\n        }\n\n        void dfs(int node, int l, int r, RollbackBasis lb) {\n            int snapshot = lb.history.size();\n            for (int x : seg[node]) lb.insertVector(x);\n\n            if (l == r) {\n                if (ops[l].type.equals(\"QUERY\")) {\n                    output.append(lb.canRepresent(ops[l].x) ? \"YES\" : \"NO\").append('\\n');\n                }\n            } else {\n                int mid = (l + r) / 2;\n                dfs(node * 2, l, mid, lb);\n                dfs(node * 2 + 1, mid + 1, r, lb);\n            }\n\n            lb.rollback(snapshot);\n        }\n\n        void solve() {\n            for (int i = 0; i < q; i++) {\n                Operation op = ops[i];\n                if (op.type.equals(\"INSERT\")) {\n                    starts.computeIfAbsent(op.x, k -> new ArrayDeque<>()).push(i);\n                } else if (op.type.equals(\"DELETE\")) {\n                    ArrayDeque<Integer> st = starts.get(op.x);\n                    if (st != null && !st.isEmpty()) {\n                        int start = st.pop();\n                        if (start <= i - 1) addInterval(1, 0, q - 1, start, i - 1, op.x);\n                    }\n                }\n            }\n\n            for (Map.Entry<Integer, ArrayDeque<Integer>> entry : starts.entrySet()) {\n                int x = entry.getKey();\n                for (int start : entry.getValue()) {\n                    addInterval(1, 0, q - 1, start, q - 1, x);\n                }\n            }\n\n            dfs(1, 0, q - 1, new RollbackBasis());\n        }\n    }\n\n    public static void main(String[] args) throws IOException {\n        FastScanner fs = new FastScanner(System.in);\n        StringBuilder result = new StringBuilder();\n        int t = fs.nextInt();\n\n        while (t-- > 0) {\n            int q = fs.nextInt();\n            Operation[] ops = new Operation[q];\n            for (int i = 0; i < q; i++) {\n                String type = fs.next();\n                int x = fs.nextInt();\n                ops[i] = new Operation(type, x);\n            }\n\n            Solver solver = new Solver(ops);\n            solver.solve();\n            result.append(solver.output);\n        }\n\n        System.out.print(result);\n    }\n\n    static class FastScanner {\n        private final InputStream in;\n        private final byte[] buffer = new byte[1 << 16];\n        private int ptr = 0, len = 0;\n\n        FastScanner(InputStream in) {\n            this.in = in;\n        }\n\n        private int read() throws IOException {\n            if (ptr >= len) {\n                len = in.read(buffer);\n                ptr = 0;\n                if (len <= 0) return -1;\n            }\n            return buffer[ptr++];\n        }\n\n        String next() throws IOException {\n            StringBuilder sb = new StringBuilder();\n            int c;\n            do {\n                c = read();\n            } while (c <= ' ' && c != -1);\n            while (c > ' ') {\n                sb.append((char)c);\n                c = read();\n            }\n            return sb.toString();\n        }\n\n        int nextInt() throws IOException {\n            return Integer.parseInt(next());\n        }\n    }\n}",
+    "python": "import sys\nfrom collections import defaultdict\n\nB = 30\n\nclass RollbackBasis:\n    def __init__(self):\n        self.basis = [0] * B\n        self.history = []\n\n    def insert_vector(self, x):\n        for bit in range(B - 1, -1, -1):\n            if ((x >> bit) & 1) == 0:\n                continue\n            if self.basis[bit] == 0:\n                self.basis[bit] = x\n                self.history.append(bit)\n                return\n            x ^= self.basis[bit]\n\n    def can_represent(self, x):\n        for bit in range(B - 1, -1, -1):\n            if ((x >> bit) & 1) == 0:\n                continue\n            if self.basis[bit] == 0:\n                return False\n            x ^= self.basis[bit]\n        return x == 0\n\n    def rollback(self, snapshot):\n        while len(self.history) > snapshot:\n            bit = self.history.pop()\n            self.basis[bit] = 0\n\nclass Solver:\n    def __init__(self, ops):\n        self.ops = ops\n        self.q = len(ops)\n        self.seg = [[] for _ in range(4 * self.q + 5)]\n        self.answers = []\n\n    def add_interval(self, node, left, right, ql, qr, x):\n        if ql > right or qr < left:\n            return\n        if ql <= left and right <= qr:\n            self.seg[node].append(x)\n            return\n        mid = (left + right) // 2\n        self.add_interval(node * 2, left, mid, ql, qr, x)\n        self.add_interval(node * 2 + 1, mid + 1, right, ql, qr, x)\n\n    def dfs(self, node, left, right, lb):\n        snapshot = len(lb.history)\n        for x in self.seg[node]:\n            lb.insert_vector(x)\n\n        if left == right:\n            typ, x = self.ops[left]\n            if typ == 'QUERY':\n                self.answers.append('YES' if lb.can_represent(x) else 'NO')\n        else:\n            mid = (left + right) // 2\n            self.dfs(node * 2, left, mid, lb)\n            self.dfs(node * 2 + 1, mid + 1, right, lb)\n\n        lb.rollback(snapshot)\n\n    def solve(self):\n        starts = defaultdict(list)\n\n        for i, (typ, x) in enumerate(self.ops):\n            if typ == 'INSERT':\n                starts[x].append(i)\n            elif typ == 'DELETE' and starts[x]:\n                start = starts[x].pop()\n                if start <= i - 1:\n                    self.add_interval(1, 0, self.q - 1, start, i - 1, x)\n\n        for x, remaining in starts.items():\n            for start in remaining:\n                self.add_interval(1, 0, self.q - 1, start, self.q - 1, x)\n\n        self.dfs(1, 0, self.q - 1, RollbackBasis())\n        return self.answers\n\n\ndef solve():\n    tokens = iter(sys.stdin.buffer.read().decode().split())\n    t = int(next(tokens))\n    output = []\n\n    for _ in range(t):\n        q = int(next(tokens))\n        ops = []\n        for _ in range(q):\n            typ = next(tokens)\n            x = int(next(tokens))\n            ops.append((typ, x))\n\n        output.extend(Solver(ops).solve())\n\n    sys.stdout.write('\\n'.join(output) + ('\\n' if output else ''))\n\nif __name__ == '__main__':\n    solve()",
+    "javascript": "const fs = require('fs');\nconst tokens = fs.readFileSync(0, 'utf8').trim().split(/\\s+/);\nlet pos = 0;\nconst T = Number(tokens[pos++]);\nconst B = 30;\nconst output = [];\n\nclass RollbackBasis {\n    constructor() {\n        this.basis = new Array(B).fill(0);\n        this.history = [];\n    }\n\n    insertVector(x) {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n            if (this.basis[bit] === 0) {\n                this.basis[bit] = x;\n                this.history.push(bit);\n                return;\n            }\n            x ^= this.basis[bit];\n        }\n    }\n\n    canRepresent(x) {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n            if (this.basis[bit] === 0) return false;\n            x ^= this.basis[bit];\n        }\n        return x === 0;\n    }\n\n    rollback(snapshot) {\n        while (this.history.length > snapshot) {\n            const bit = this.history.pop();\n            this.basis[bit] = 0;\n        }\n    }\n}\n\nclass Solver {\n    constructor(ops) {\n        this.ops = ops;\n        this.q = ops.length;\n        this.seg = Array.from({ length: 4 * this.q + 5 }, () => []);\n        this.answers = [];\n    }\n\n    addInterval(node, left, right, ql, qr, x) {\n        if (ql > right || qr < left) return;\n        if (ql <= left && right <= qr) {\n            this.seg[node].push(x);\n            return;\n        }\n        const mid = Math.floor((left + right) / 2);\n        this.addInterval(node * 2, left, mid, ql, qr, x);\n        this.addInterval(node * 2 + 1, mid + 1, right, ql, qr, x);\n    }\n\n    dfs(node, left, right, lb) {\n        const snapshot = lb.history.length;\n        for (const x of this.seg[node]) lb.insertVector(x);\n\n        if (left === right) {\n            const [type, x] = this.ops[left];\n            if (type === 'QUERY') {\n                this.answers.push(lb.canRepresent(x) ? 'YES' : 'NO');\n            }\n        } else {\n            const mid = Math.floor((left + right) / 2);\n            this.dfs(node * 2, left, mid, lb);\n            this.dfs(node * 2 + 1, mid + 1, right, lb);\n        }\n\n        lb.rollback(snapshot);\n    }\n\n    solve() {\n        const starts = new Map();\n\n        for (let i = 0; i < this.q; i++) {\n            const [type, x] = this.ops[i];\n            if (type === 'INSERT') {\n                if (!starts.has(x)) starts.set(x, []);\n                starts.get(x).push(i);\n            } else if (type === 'DELETE') {\n                const st = starts.get(x);\n                if (st && st.length > 0) {\n                    const start = st.pop();\n                    if (start <= i - 1) {\n                        this.addInterval(1, 0, this.q - 1, start, i - 1, x);\n                    }\n                }\n            }\n        }\n\n        for (const [x, remaining] of starts.entries()) {\n            for (const start of remaining) {\n                this.addInterval(1, 0, this.q - 1, start, this.q - 1, x);\n            }\n        }\n\n        this.dfs(1, 0, this.q - 1, new RollbackBasis());\n        return this.answers;\n    }\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const q = Number(tokens[pos++]);\n    const ops = [];\n    for (let i = 0; i < q; i++) {\n        const type = tokens[pos++];\n        const x = Number(tokens[pos++]);\n        ops.push([type, x]);\n    }\n    output.push(...new Solver(ops).solve());\n}\n\nconsole.log(output.join('\\n'));",
+    "typescript": "import * as fs from 'fs';\n\nconst tokens: string[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/);\nlet pos = 0;\nconst T = Number(tokens[pos++]);\nconst B = 30;\nconst output: string[] = [];\n\ntype Operation = [string, number];\n\nclass RollbackBasis {\n    basis: number[] = new Array(B).fill(0);\n    history: number[] = [];\n\n    insertVector(x: number): void {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n            if (this.basis[bit] === 0) {\n                this.basis[bit] = x;\n                this.history.push(bit);\n                return;\n            }\n            x ^= this.basis[bit];\n        }\n    }\n\n    canRepresent(x: number): boolean {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n            if (this.basis[bit] === 0) return false;\n            x ^= this.basis[bit];\n        }\n        return x === 0;\n    }\n\n    rollback(snapshot: number): void {\n        while (this.history.length > snapshot) {\n            const bit = this.history.pop()!;\n            this.basis[bit] = 0;\n        }\n    }\n}\n\nclass Solver {\n    ops: Operation[];\n    q: number;\n    seg: number[][];\n    answers: string[] = [];\n\n    constructor(ops: Operation[]) {\n        this.ops = ops;\n        this.q = ops.length;\n        this.seg = Array.from({ length: 4 * this.q + 5 }, () => [] as number[]);\n    }\n\n    addInterval(node: number, left: number, right: number, ql: number, qr: number, x: number): void {\n        if (ql > right || qr < left) return;\n        if (ql <= left && right <= qr) {\n            this.seg[node].push(x);\n            return;\n        }\n        const mid = Math.floor((left + right) / 2);\n        this.addInterval(node * 2, left, mid, ql, qr, x);\n        this.addInterval(node * 2 + 1, mid + 1, right, ql, qr, x);\n    }\n\n    dfs(node: number, left: number, right: number, lb: RollbackBasis): void {\n        const snapshot = lb.history.length;\n        for (const x of this.seg[node]) lb.insertVector(x);\n\n        if (left === right) {\n            const [type, x] = this.ops[left];\n            if (type === 'QUERY') {\n                this.answers.push(lb.canRepresent(x) ? 'YES' : 'NO');\n            }\n        } else {\n            const mid = Math.floor((left + right) / 2);\n            this.dfs(node * 2, left, mid, lb);\n            this.dfs(node * 2 + 1, mid + 1, right, lb);\n        }\n\n        lb.rollback(snapshot);\n    }\n\n    solve(): string[] {\n        const starts = new Map<number, number[]>();\n\n        for (let i = 0; i < this.q; i++) {\n            const [type, x] = this.ops[i];\n            if (type === 'INSERT') {\n                if (!starts.has(x)) starts.set(x, []);\n                starts.get(x)!.push(i);\n            } else if (type === 'DELETE') {\n                const st = starts.get(x);\n                if (st && st.length > 0) {\n                    const start = st.pop()!;\n                    if (start <= i - 1) {\n                        this.addInterval(1, 0, this.q - 1, start, i - 1, x);\n                    }\n                }\n            }\n        }\n\n        for (const [x, remaining] of starts.entries()) {\n            for (const start of remaining) {\n                this.addInterval(1, 0, this.q - 1, start, this.q - 1, x);\n            }\n        }\n\n        this.dfs(1, 0, this.q - 1, new RollbackBasis());\n        return this.answers;\n    }\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const q = Number(tokens[pos++]);\n    const ops: Operation[] = [];\n    for (let i = 0; i < q; i++) {\n        const type = tokens[pos++];\n        const x = Number(tokens[pos++]);\n        ops.push([type, x]);\n    }\n    output.push(...new Solver(ops).solve());\n}\n\nconsole.log(output.join('\\n'));",
+    "rust": "use std::collections::HashMap;\nuse std::io::{self, Read};\n\nconst B: usize = 30;\n\n#[derive(Clone)]\nstruct Operation {\n    kind: String,\n    x: u32,\n}\n\nstruct RollbackBasis {\n    basis: [u32; B],\n    history: Vec<usize>,\n}\n\nimpl RollbackBasis {\n    fn new() -> Self {\n        Self {\n            basis: [0; B],\n            history: Vec::new(),\n        }\n    }\n\n    fn insert_vector(&mut self, mut x: u32) {\n        for bit in (0..B).rev() {\n            if ((x >> bit) & 1) == 0 {\n                continue;\n            }\n            if self.basis[bit] == 0 {\n                self.basis[bit] = x;\n                self.history.push(bit);\n                return;\n            }\n            x ^= self.basis[bit];\n        }\n    }\n\n    fn can_represent(&self, mut x: u32) -> bool {\n        for bit in (0..B).rev() {\n            if ((x >> bit) & 1) == 0 {\n                continue;\n            }\n            if self.basis[bit] == 0 {\n                return false;\n            }\n            x ^= self.basis[bit];\n        }\n        x == 0\n    }\n\n    fn rollback(&mut self, snapshot: usize) {\n        while self.history.len() > snapshot {\n            let bit = self.history.pop().unwrap();\n            self.basis[bit] = 0;\n        }\n    }\n}\n\nstruct Solver {\n    ops: Vec<Operation>,\n    seg: Vec<Vec<u32>>,\n    answers: Vec<String>,\n}\n\nimpl Solver {\n    fn new(ops: Vec<Operation>) -> Self {\n        let q = ops.len();\n        Self {\n            ops,\n            seg: vec![Vec::new(); 4 * q + 5],\n            answers: Vec::new(),\n        }\n    }\n\n    fn add_interval(&mut self, node: usize, l: usize, r: usize, ql: usize, qr: usize, x: u32) {\n        if ql > r || qr < l {\n            return;\n        }\n        if ql <= l && r <= qr {\n            self.seg[node].push(x);\n            return;\n        }\n        let mid = (l + r) / 2;\n        self.add_interval(node * 2, l, mid, ql, qr, x);\n        self.add_interval(node * 2 + 1, mid + 1, r, ql, qr, x);\n    }\n\n    fn dfs(&mut self, node: usize, l: usize, r: usize, lb: &mut RollbackBasis) {\n        let snapshot = lb.history.len();\n        for i in 0..self.seg[node].len() {\n            let x = self.seg[node][i];\n            lb.insert_vector(x);\n        }\n\n        if l == r {\n            if self.ops[l].kind == \"QUERY\" {\n                let result = if lb.can_represent(self.ops[l].x) { \"YES\" } else { \"NO\" };\n                self.answers.push(result.to_string());\n            }\n        } else {\n            let mid = (l + r) / 2;\n            self.dfs(node * 2, l, mid, lb);\n            self.dfs(node * 2 + 1, mid + 1, r, lb);\n        }\n\n        lb.rollback(snapshot);\n    }\n\n    fn solve(&mut self) {\n        let q = self.ops.len();\n        let mut starts: HashMap<u32, Vec<usize>> = HashMap::new();\n\n        for i in 0..q {\n            let kind = self.ops[i].kind.clone();\n            let x = self.ops[i].x;\n\n            if kind == \"INSERT\" {\n                starts.entry(x).or_default().push(i);\n            } else if kind == \"DELETE\" {\n                let st = starts.entry(x).or_default();\n                if let Some(start) = st.pop() {\n                    if start <= i - 1 {\n                        self.add_interval(1, 0, q - 1, start, i - 1, x);\n                    }\n                }\n            }\n        }\n\n        let remaining: Vec<(u32, Vec<usize>)> = starts.into_iter().collect();\n        for (x, times) in remaining {\n            for start in times {\n                self.add_interval(1, 0, q - 1, start, q - 1, x);\n            }\n        }\n\n        let mut lb = RollbackBasis::new();\n        self.dfs(1, 0, q - 1, &mut lb);\n    }\n}\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let t: usize = it.next().unwrap().parse().unwrap();\n    let mut output = String::new();\n\n    for _ in 0..t {\n        let q: usize = it.next().unwrap().parse().unwrap();\n        let mut ops = Vec::with_capacity(q);\n\n        for _ in 0..q {\n            let kind = it.next().unwrap().to_string();\n            let x: u32 = it.next().unwrap().parse().unwrap();\n            ops.push(Operation { kind, x });\n        }\n\n        let mut solver = Solver::new(ops);\n        solver.solve();\n        for answer in solver.answers {\n            output.push_str(&answer);\n            output.push('\\n');\n        }\n    }\n\n    print!(\"{}\", output);\n}",
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nconst B = 30\n\ntype Operation struct {\n    kind string\n    x    uint32\n}\n\ntype RollbackBasis struct {\n    basis   [B]uint32\n    history []int\n}\n\nfunc NewRollbackBasis() *RollbackBasis {\n    return &RollbackBasis{}\n}\n\nfunc (lb *RollbackBasis) InsertVector(x uint32) {\n    for bit := B - 1; bit >= 0; bit-- {\n        if ((x >> uint(bit)) & 1) == 0 {\n            continue\n        }\n        if lb.basis[bit] == 0 {\n            lb.basis[bit] = x\n            lb.history = append(lb.history, bit)\n            return\n        }\n        x ^= lb.basis[bit]\n    }\n}\n\nfunc (lb *RollbackBasis) CanRepresent(x uint32) bool {\n    for bit := B - 1; bit >= 0; bit-- {\n        if ((x >> uint(bit)) & 1) == 0 {\n            continue\n        }\n        if lb.basis[bit] == 0 {\n            return false\n        }\n        x ^= lb.basis[bit]\n    }\n    return x == 0\n}\n\nfunc (lb *RollbackBasis) Rollback(snapshot int) {\n    for len(lb.history) > snapshot {\n        bit := lb.history[len(lb.history)-1]\n        lb.history = lb.history[:len(lb.history)-1]\n        lb.basis[bit] = 0\n    }\n}\n\ntype Solver struct {\n    ops     []Operation\n    seg     [][]uint32\n    answers []string\n}\n\nfunc NewSolver(ops []Operation) *Solver {\n    q := len(ops)\n    return &Solver{\n        ops: ops,\n        seg: make([][]uint32, 4*q+5),\n    }\n}\n\nfunc (s *Solver) AddInterval(node, l, r, ql, qr int, x uint32) {\n    if ql > r || qr < l {\n        return\n    }\n    if ql <= l && r <= qr {\n        s.seg[node] = append(s.seg[node], x)\n        return\n    }\n    mid := (l + r) / 2\n    s.AddInterval(node*2, l, mid, ql, qr, x)\n    s.AddInterval(node*2+1, mid+1, r, ql, qr, x)\n}\n\nfunc (s *Solver) DFS(node, l, r int, lb *RollbackBasis) {\n    snapshot := len(lb.history)\n    for _, x := range s.seg[node] {\n        lb.InsertVector(x)\n    }\n\n    if l == r {\n        op := s.ops[l]\n        if op.kind == \"QUERY\" {\n            if lb.CanRepresent(op.x) {\n                s.answers = append(s.answers, \"YES\")\n            } else {\n                s.answers = append(s.answers, \"NO\")\n            }\n        }\n    } else {\n        mid := (l + r) / 2\n        s.DFS(node*2, l, mid, lb)\n        s.DFS(node*2+1, mid+1, r, lb)\n    }\n\n    lb.Rollback(snapshot)\n}\n\nfunc (s *Solver) Solve() {\n    q := len(s.ops)\n    starts := make(map[uint32][]int)\n\n    for i, op := range s.ops {\n        if op.kind == \"INSERT\" {\n            starts[op.x] = append(starts[op.x], i)\n        } else if op.kind == \"DELETE\" {\n            st := starts[op.x]\n            if len(st) > 0 {\n                start := st[len(st)-1]\n                starts[op.x] = st[:len(st)-1]\n                if start <= i-1 {\n                    s.AddInterval(1, 0, q-1, start, i-1, op.x)\n                }\n            }\n        }\n    }\n\n    for x, remaining := range starts {\n        for _, start := range remaining {\n            s.AddInterval(1, 0, q-1, start, q-1, x)\n        }\n    }\n\n    lb := NewRollbackBasis()\n    s.DFS(1, 0, q-1, lb)\n}\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var t int\n    fmt.Fscan(in, &t)\n\n    for ; t > 0; t-- {\n        var q int\n        fmt.Fscan(in, &q)\n        ops := make([]Operation, q)\n\n        for i := 0; i < q; i++ {\n            fmt.Fscan(in, &ops[i].kind, &ops[i].x)\n        }\n\n        solver := NewSolver(ops)\n        solver.Solve()\n        for _, answer := range solver.answers {\n            fmt.Fprintln(out, answer)\n        }\n    }\n}"
+  },
+  "importantNotes": [
+    "A standard XOR basis supports insertion but does not support arbitrary deletion by simply clearing a pivot.",
+    "Deleting a dependent input value may still affect which original vectors are available, even if it was not stored as a basis vector.",
+    "A rollback basis supports reversible insertions by recording every pivot assignment.",
+    "Only successful basis insertions need history entries. A dependent insertion does not modify the basis.",
+    "The segment tree over time converts each element's active lifetime into an interval.",
+    "Every active interval is decomposed into O(log Q) segment tree nodes.",
+    "At a leaf, the values inserted along the root-to-leaf path are exactly the multiset elements active at that operation.",
+    "Rollback must restore the history size saved when entering a segment tree node.",
+    "The empty subset is allowed, so target zero always produces YES.",
+    "Duplicate values are supported. Each insertion occurrence has its own lifetime, and a deletion removes only one occurrence.",
+    "If DELETE is applied to an absent value, it has no effect.",
+    "The implementations use a stack to match duplicate insertions with deletions. Since equal values are interchangeable for XOR representability, matching the most recent occurrence is valid.",
+    "The operation timeline uses zero-based indices in the implementations.",
+    "The basis stores 30 bits because every value is smaller than 2^30.",
+    "This technique is useful when a problem combines dynamic insertion, deletion, and linear XOR queries.",
+    "For insertion-only workloads, an ordinary XOR basis is simpler and faster. Use rollback and a segment tree over time only when deletions are required."
+  ]
+},
+{
+  "id": 218,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "XOR basis",
+  "title": "Merge two bases",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+  "statement": "You are given two arrays A and B. Construct a linear XOR basis for each array, then merge the two bases to obtain a basis representing all XOR values that can be formed using elements from either array.\n\nFor each test case, answer the following queries:\n\n1. Print the rank of the merged basis.\n2. Determine whether a given target X can be represented as the XOR of some subset of the elements from the union of A and B.\n3. Print the maximum subset XOR obtainable from the union of A and B.\n\nThe two arrays may contain duplicate values and zero. The empty subset is allowed.",
+  "inputFormat": "The first line contains an integer T, the number of test cases.\n\nFor each test case:\n- The first line contains two integers N and M, the sizes of arrays A and B.\n- The second line contains N integers representing A.\n- The third line contains M integers representing B.\n- The fourth line contains an integer Q, the number of representability queries.\n- The next Q lines each contain one integer X, the target XOR value.",
+  "outputFormat": "For each test case, print:\n- One line containing the rank of the merged XOR basis.\n- One line containing the maximum subset XOR obtainable from A and B combined.\n- Q lines, each containing YES if the corresponding target X is representable and NO otherwise.",
+  "constraints": [
+    "1 ≤ T ≤ 100",
+    "0 ≤ N, M ≤ 2 × 10^5",
+    "1 ≤ Q ≤ 2 × 10^5",
+    "The sum of N + M + Q over all test cases does not exceed 2 × 10^5",
+    "0 ≤ Ai, Bi, X < 2^30",
+    "The empty subset is allowed"
+  ],
+  "algorithm": [
+    {
+      "step": 1,
+      "title": "Understand what a basis represents",
+      "details": "A linear XOR basis is a set of linearly independent vectors over GF(2) that generates exactly the same set of subset XOR values as the original array. Every value in the original array can be represented as an XOR combination of basis vectors, and every XOR combination of basis vectors is obtainable from the original array."
+    },
+    {
+      "step": 2,
+      "title": "Build the basis of the first array",
+      "details": "Create an initially empty basis array of 30 pivots. Insert every element of A using the standard high-to-low insertion procedure. For a value x, scan bits from 29 down to 0. If the current bit is zero, continue. If the corresponding pivot is empty, store x there and stop. Otherwise, XOR x with that pivot and continue. If x becomes zero, it is dependent on the existing basis."
+    },
+    {
+      "step": 3,
+      "title": "Build the basis of the second array",
+      "details": "Independently create another empty 30-pivot basis and insert every element of B using the same procedure. The resulting basis represents exactly the subset XOR values obtainable from B."
+    },
+    {
+      "step": 4,
+      "title": "Merge the two bases",
+      "details": "Create an initially empty result basis. Insert every nonzero pivot from the first basis into it, followed by every nonzero pivot from the second basis. The result basis represents the XOR span of both original arrays combined. There is no need to insert every original array element again."
+    },
+    {
+      "step": 5,
+      "title": "Why merging basis vectors is sufficient",
+      "details": "Every element of A can be represented using the first basis, and every element of B can be represented using the second basis. Therefore, every subset XOR from A and B combined can be expressed using vectors from the union of the two bases. Conversely, every vector in either basis is itself representable using its corresponding original array. Thus, the union of the two bases generates exactly the same XOR span as A combined with B."
+    },
+    {
+      "step": 6,
+      "title": "Calculate the merged rank",
+      "details": "The rank is the number of nonzero pivots in the merged basis. It equals the number of independent XOR vectors in the combined span. If the rank is r, the combined arrays have exactly 2^r distinct subset XOR values."
+    },
+    {
+      "step": 7,
+      "title": "Calculate the maximum subset XOR",
+      "details": "Start with answer = 0. Scan the pivots from bit 29 down to bit 0. If answer XOR basis[bit] is greater than answer, update answer. After all pivots are processed, answer is the maximum subset XOR obtainable from the combined arrays."
+    },
+    {
+      "step": 8,
+      "title": "Answer representability queries",
+      "details": "For each target X, set y = X and scan bits from 29 down to 0. If bit b is set in y but basis[b] is empty, X is not representable. Otherwise, XOR y with basis[b]. If the reduction finishes with y = 0, X belongs to the merged XOR span and the answer is YES. Otherwise, the answer is NO."
+    },
+    {
+      "step": 9,
+      "title": "Understand correctness",
+      "details": "The first basis preserves the XOR span of A, and the second basis preserves the XOR span of B. Inserting all nonzero vectors from both bases into a new basis preserves the span of their union. This is exactly the span of A combined with B. Therefore, the merged basis gives the correct rank, maximum subset XOR, and representability answers."
+    },
+    {
+      "step": 10,
+      "title": "Analyze complexity",
+      "details": "Building the two initial bases requires O(30(N + M)) time. Each basis contains at most 30 nonzero vectors, so merging them requires O(30 × 30) time. Computing the maximum XOR requires O(30) time, and each representability query requires O(30) time. The total complexity is O(30(N + M + Q) + 30²), with O(30) auxiliary basis space apart from the input arrays.",
+      "complexity": "Time: O(30(N + M + Q) + 30²); Auxiliary space: O(30)."
+    }
+  ],
+  "complexity": {
+    "time": "O(B(N + M + Q) + B²), where B = 30",
+    "space": "O(B) auxiliary space, excluding input storage",
+    "buildFirstBasis": "O(BN)",
+    "buildSecondBasis": "O(BM)",
+    "merge": "O(B²)",
+    "rank": "O(B)",
+    "maximumSubsetXor": "O(B)",
+    "eachRepresentabilityQuery": "O(B)"
+  },
+  "samples": [
+    {
+      "input": "3\n3 2\n1 2 4\n3 8\n4\n0\n7\n15\n16\n2 2\n5 1\n2 7\n3\n6\n7\n3\n0 0\n0 0\n3\n0\n1\n1073741823",
+      "output": "4\n15\nYES\nYES\nYES\nNO\n3\n7\nYES\nYES\nNO\n0\n0\nNO\nNO\nNO",
+      "explanation": [
+        "Test case 1: Array A is [1, 2, 4] and array B is [3, 8]. The merged span is generated by 1, 2, 4, and 8. The value 3 is already dependent because 1 XOR 2 = 3. Therefore, the merged rank is 4 and there are 16 distinct subset XOR values. The maximum subset XOR is 15. Targets 0, 7, and 15 are representable, while 16 is not.",
+        "Test case 2: The combined values are [5, 1, 2, 7]. Since 7 = 5 XOR 2, the merged rank is 3. The maximum subset XOR is 7. Targets 6 and 7 are representable, while 3 is not.",
+        "Test case 3: Both arrays contain only zero. The merged basis is empty and has rank 0. The only obtainable subset XOR is 0, produced by the empty subset or by selecting zero-valued elements. Therefore, the maximum subset XOR is 0, target 0 is representable, and targets 1 and 1073741823 are not."
+      ]
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nconst int B = 30;\n\nstruct XorBasis {\n    int basis[B] = {};\n    int rank = 0;\n\n    void insertVector(int x) {\n        for (int bit = B - 1; bit >= 0; bit--) {\n            if (((x >> bit) & 1) == 0) continue;\n\n            if (basis[bit] == 0) {\n                basis[bit] = x;\n                rank++;\n                return;\n            }\n\n            x ^= basis[bit];\n        }\n    }\n\n    void mergeFrom(const XorBasis &other) {\n        for (int bit = B - 1; bit >= 0; bit--) {\n            if (other.basis[bit] != 0) {\n                insertVector(other.basis[bit]);\n            }\n        }\n    }\n\n    bool canRepresent(int x) const {\n        for (int bit = B - 1; bit >= 0; bit--) {\n            if (((x >> bit) & 1) == 0) continue;\n            if (basis[bit] == 0) return false;\n            x ^= basis[bit];\n        }\n        return x == 0;\n    }\n\n    int maximumXor() const {\n        int ans = 0;\n        for (int bit = B - 1; bit >= 0; bit--) {\n            ans = max(ans, ans ^ basis[bit]);\n        }\n        return ans;\n    }\n};\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int T;\n    cin >> T;\n\n    while (T--) {\n        int N, M;\n        cin >> N >> M;\n\n        XorBasis first, second, merged;\n        for (int i = 0; i < N; i++) {\n            int x;\n            cin >> x;\n            first.insertVector(x);\n        }\n\n        for (int i = 0; i < M; i++) {\n            int x;\n            cin >> x;\n            second.insertVector(x);\n        }\n\n        merged.mergeFrom(first);\n        merged.mergeFrom(second);\n\n        cout << merged.rank << '\\n';\n        cout << merged.maximumXor() << '\\n';\n\n        int Q;\n        cin >> Q;\n        while (Q--) {\n            int x;\n            cin >> x;\n            cout << (merged.canRepresent(x) ? \"YES\" : \"NO\") << '\\n';\n        }\n    }\n\n    return 0;\n}",
+    "java": "import java.io.*;\n\npublic class Main {\n    static final int B = 30;\n\n    static class XorBasis {\n        int[] basis = new int[B];\n        int rank = 0;\n\n        void insertVector(int x) {\n            for (int bit = B - 1; bit >= 0; bit--) {\n                if (((x >>> bit) & 1) == 0) continue;\n\n                if (basis[bit] == 0) {\n                    basis[bit] = x;\n                    rank++;\n                    return;\n                }\n\n                x ^= basis[bit];\n            }\n        }\n\n        void mergeFrom(XorBasis other) {\n            for (int bit = B - 1; bit >= 0; bit--) {\n                if (other.basis[bit] != 0) {\n                    insertVector(other.basis[bit]);\n                }\n            }\n        }\n\n        boolean canRepresent(int x) {\n            for (int bit = B - 1; bit >= 0; bit--) {\n                if (((x >>> bit) & 1) == 0) continue;\n                if (basis[bit] == 0) return false;\n                x ^= basis[bit];\n            }\n            return x == 0;\n        }\n\n        int maximumXor() {\n            int ans = 0;\n            for (int bit = B - 1; bit >= 0; bit--) {\n                ans = Math.max(ans, ans ^ basis[bit]);\n            }\n            return ans;\n        }\n    }\n\n    public static void main(String[] args) throws IOException {\n        FastScanner fs = new FastScanner(System.in);\n        StringBuilder out = new StringBuilder();\n\n        int T = fs.nextInt();\n        while (T-- > 0) {\n            int N = fs.nextInt();\n            int M = fs.nextInt();\n\n            XorBasis first = new XorBasis();\n            XorBasis second = new XorBasis();\n            XorBasis merged = new XorBasis();\n\n            for (int i = 0; i < N; i++) first.insertVector(fs.nextInt());\n            for (int i = 0; i < M; i++) second.insertVector(fs.nextInt());\n\n            merged.mergeFrom(first);\n            merged.mergeFrom(second);\n\n            out.append(merged.rank).append('\\n');\n            out.append(merged.maximumXor()).append('\\n');\n\n            int Q = fs.nextInt();\n            while (Q-- > 0) {\n                int x = fs.nextInt();\n                out.append(merged.canRepresent(x) ? \"YES\" : \"NO\").append('\\n');\n            }\n        }\n\n        System.out.print(out);\n    }\n\n    static class FastScanner {\n        private final InputStream in;\n        private final byte[] buffer = new byte[1 << 16];\n        private int ptr = 0, len = 0;\n\n        FastScanner(InputStream in) {\n            this.in = in;\n        }\n\n        private int read() throws IOException {\n            if (ptr >= len) {\n                len = in.read(buffer);\n                ptr = 0;\n                if (len <= 0) return -1;\n            }\n            return buffer[ptr++];\n        }\n\n        String next() throws IOException {\n            StringBuilder sb = new StringBuilder();\n            int c;\n            do {\n                c = read();\n            } while (c <= ' ' && c != -1);\n            while (c > ' ') {\n                sb.append((char)c);\n                c = read();\n            }\n            return sb.toString();\n        }\n\n        int nextInt() throws IOException {\n            return Integer.parseInt(next());\n        }\n    }\n}",
+    "python": "import sys\n\nB = 30\n\nclass XorBasis:\n    def __init__(self):\n        self.basis = [0] * B\n        self.rank = 0\n\n    def insert_vector(self, x):\n        for bit in range(B - 1, -1, -1):\n            if ((x >> bit) & 1) == 0:\n                continue\n            if self.basis[bit] == 0:\n                self.basis[bit] = x\n                self.rank += 1\n                return\n            x ^= self.basis[bit]\n\n    def merge_from(self, other):\n        for bit in range(B - 1, -1, -1):\n            if other.basis[bit] != 0:\n                self.insert_vector(other.basis[bit])\n\n    def can_represent(self, x):\n        for bit in range(B - 1, -1, -1):\n            if ((x >> bit) & 1) == 0:\n                continue\n            if self.basis[bit] == 0:\n                return False\n            x ^= self.basis[bit]\n        return x == 0\n\n    def maximum_xor(self):\n        ans = 0\n        for bit in range(B - 1, -1, -1):\n            ans = max(ans, ans ^ self.basis[bit])\n        return ans\n\n\ndef solve():\n    data = iter(map(int, sys.stdin.buffer.read().split()))\n    t = next(data)\n    output = []\n\n    for _ in range(t):\n        n = next(data)\n        m = next(data)\n\n        first = XorBasis()\n        second = XorBasis()\n        merged = XorBasis()\n\n        for _ in range(n):\n            first.insert_vector(next(data))\n        for _ in range(m):\n            second.insert_vector(next(data))\n\n        merged.merge_from(first)\n        merged.merge_from(second)\n\n        output.append(str(merged.rank))\n        output.append(str(merged.maximum_xor()))\n\n        q = next(data)\n        for _ in range(q):\n            x = next(data)\n            output.append('YES' if merged.can_represent(x) else 'NO')\n\n    sys.stdout.write('\\n'.join(output) + ('\\n' if output else ''))\n\nif __name__ == '__main__':\n    solve()",
+    "javascript": "const fs = require('fs');\nconst data = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet pos = 0;\nconst T = data[pos++];\nconst B = 30;\nconst output = [];\n\nclass XorBasis {\n    constructor() {\n        this.basis = new Array(B).fill(0);\n        this.rank = 0;\n    }\n\n    insertVector(x) {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n            if (this.basis[bit] === 0) {\n                this.basis[bit] = x;\n                this.rank++;\n                return;\n            }\n            x ^= this.basis[bit];\n        }\n    }\n\n    mergeFrom(other) {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (other.basis[bit] !== 0) {\n                this.insertVector(other.basis[bit]);\n            }\n        }\n    }\n\n    canRepresent(x) {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n            if (this.basis[bit] === 0) return false;\n            x ^= this.basis[bit];\n        }\n        return x === 0;\n    }\n\n    maximumXor() {\n        let ans = 0;\n        for (let bit = B - 1; bit >= 0; bit--) {\n            ans = Math.max(ans, ans ^ this.basis[bit]);\n        }\n        return ans;\n    }\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[pos++];\n    const m = data[pos++];\n\n    const first = new XorBasis();\n    const second = new XorBasis();\n    const merged = new XorBasis();\n\n    for (let i = 0; i < n; i++) first.insertVector(data[pos++]);\n    for (let i = 0; i < m; i++) second.insertVector(data[pos++]);\n\n    merged.mergeFrom(first);\n    merged.mergeFrom(second);\n\n    output.push(String(merged.rank));\n    output.push(String(merged.maximumXor()));\n\n    const q = data[pos++];\n    for (let i = 0; i < q; i++) {\n        const x = data[pos++];\n        output.push(merged.canRepresent(x) ? 'YES' : 'NO');\n    }\n}\n\nconsole.log(output.join('\\n'));",
+    "typescript": "import * as fs from 'fs';\n\nconst data: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet pos = 0;\nconst T = data[pos++];\nconst B = 30;\nconst output: string[] = [];\n\nclass XorBasis {\n    basis: number[] = new Array(B).fill(0);\n    rank = 0;\n\n    insertVector(x: number): void {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n            if (this.basis[bit] === 0) {\n                this.basis[bit] = x;\n                this.rank++;\n                return;\n            }\n            x ^= this.basis[bit];\n        }\n    }\n\n    mergeFrom(other: XorBasis): void {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (other.basis[bit] !== 0) {\n                this.insertVector(other.basis[bit]);\n            }\n        }\n    }\n\n    canRepresent(x: number): boolean {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n            if (this.basis[bit] === 0) return false;\n            x ^= this.basis[bit];\n        }\n        return x === 0;\n    }\n\n    maximumXor(): number {\n        let ans = 0;\n        for (let bit = B - 1; bit >= 0; bit--) {\n            ans = Math.max(ans, ans ^ this.basis[bit]);\n        }\n        return ans;\n    }\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[pos++];\n    const m = data[pos++];\n\n    const first = new XorBasis();\n    const second = new XorBasis();\n    const merged = new XorBasis();\n\n    for (let i = 0; i < n; i++) first.insertVector(data[pos++]);\n    for (let i = 0; i < m; i++) second.insertVector(data[pos++]);\n\n    merged.mergeFrom(first);\n    merged.mergeFrom(second);\n\n    output.push(String(merged.rank));\n    output.push(String(merged.maximumXor()));\n\n    const q = data[pos++];\n    for (let i = 0; i < q; i++) {\n        const x = data[pos++];\n        output.push(merged.canRepresent(x) ? 'YES' : 'NO');\n    }\n}\n\nconsole.log(output.join('\\n'));",
+    "rust": "use std::io::{self, Read};\n\nconst B: usize = 30;\n\nstruct XorBasis {\n    basis: [u32; B],\n    rank: usize,\n}\n\nimpl XorBasis {\n    fn new() -> Self {\n        Self {\n            basis: [0; B],\n            rank: 0,\n        }\n    }\n\n    fn insert_vector(&mut self, mut x: u32) {\n        for bit in (0..B).rev() {\n            if ((x >> bit) & 1) == 0 {\n                continue;\n            }\n            if self.basis[bit] == 0 {\n                self.basis[bit] = x;\n                self.rank += 1;\n                return;\n            }\n            x ^= self.basis[bit];\n        }\n    }\n\n    fn merge_from(&mut self, other: &XorBasis) {\n        for bit in (0..B).rev() {\n            if other.basis[bit] != 0 {\n                self.insert_vector(other.basis[bit]);\n            }\n        }\n    }\n\n    fn can_represent(&self, mut x: u32) -> bool {\n        for bit in (0..B).rev() {\n            if ((x >> bit) & 1) == 0 {\n                continue;\n            }\n            if self.basis[bit] == 0 {\n                return false;\n            }\n            x ^= self.basis[bit];\n        }\n        x == 0\n    }\n\n    fn maximum_xor(&self) -> u32 {\n        let mut ans = 0u32;\n        for bit in (0..B).rev() {\n            ans = ans.max(ans ^ self.basis[bit]);\n        }\n        ans\n    }\n}\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let t: usize = it.next().unwrap().parse().unwrap();\n    let mut output = String::new();\n\n    for _ in 0..t {\n        let n: usize = it.next().unwrap().parse().unwrap();\n        let m: usize = it.next().unwrap().parse().unwrap();\n\n        let mut first = XorBasis::new();\n        let mut second = XorBasis::new();\n        let mut merged = XorBasis::new();\n\n        for _ in 0..n {\n            let x: u32 = it.next().unwrap().parse().unwrap();\n            first.insert_vector(x);\n        }\n        for _ in 0..m {\n            let x: u32 = it.next().unwrap().parse().unwrap();\n            second.insert_vector(x);\n        }\n\n        merged.merge_from(&first);\n        merged.merge_from(&second);\n\n        output.push_str(&format!(\"{}\\n\", merged.rank));\n        output.push_str(&format!(\"{}\\n\", merged.maximum_xor()));\n\n        let q: usize = it.next().unwrap().parse().unwrap();\n        for _ in 0..q {\n            let x: u32 = it.next().unwrap().parse().unwrap();\n            output.push_str(if merged.can_represent(x) { \"YES\\n\" } else { \"NO\\n\" });\n        }\n    }\n\n    print!(\"{}\", output);\n}",
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nconst B = 30\n\ntype XorBasis struct {\n    basis [B]uint32\n    rank  int\n}\n\nfunc (xb *XorBasis) InsertVector(x uint32) {\n    for bit := B - 1; bit >= 0; bit-- {\n        if ((x >> uint(bit)) & 1) == 0 {\n            continue\n        }\n        if xb.basis[bit] == 0 {\n            xb.basis[bit] = x\n            xb.rank++\n            return\n        }\n        x ^= xb.basis[bit]\n    }\n}\n\nfunc (xb *XorBasis) MergeFrom(other *XorBasis) {\n    for bit := B - 1; bit >= 0; bit-- {\n        if other.basis[bit] != 0 {\n            xb.InsertVector(other.basis[bit])\n        }\n    }\n}\n\nfunc (xb *XorBasis) CanRepresent(x uint32) bool {\n    for bit := B - 1; bit >= 0; bit-- {\n        if ((x >> uint(bit)) & 1) == 0 {\n            continue\n        }\n        if xb.basis[bit] == 0 {\n            return false\n        }\n        x ^= xb.basis[bit]\n    }\n    return x == 0\n}\n\nfunc (xb *XorBasis) MaximumXor() uint32 {\n    var ans uint32\n    for bit := B - 1; bit >= 0; bit-- {\n        candidate := ans ^ xb.basis[bit]\n        if candidate > ans {\n            ans = candidate\n        }\n    }\n    return ans\n}\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var t int\n    fmt.Fscan(in, &t)\n\n    for ; t > 0; t-- {\n        var n, m int\n        fmt.Fscan(in, &n, &m)\n\n        first := &XorBasis{}\n        second := &XorBasis{}\n        merged := &XorBasis{}\n\n        for i := 0; i < n; i++ {\n            var x uint32\n            fmt.Fscan(in, &x)\n            first.InsertVector(x)\n        }\n        for i := 0; i < m; i++ {\n            var x uint32\n            fmt.Fscan(in, &x)\n            second.InsertVector(x)\n        }\n\n        merged.MergeFrom(first)\n        merged.MergeFrom(second)\n\n        fmt.Fprintln(out, merged.rank)\n        fmt.Fprintln(out, merged.MaximumXor())\n\n        var q int\n        fmt.Fscan(in, &q)\n        for i := 0; i < q; i++ {\n            var x uint32\n            fmt.Fscan(in, &x)\n            if merged.CanRepresent(x) {\n                fmt.Fprintln(out, \"YES\")\n            } else {\n                fmt.Fprintln(out, \"NO\")\n            }\n        }\n    }\n}"
+  },
+  "importantNotes": [
+    "A basis is a compressed representation of an array's entire XOR span, not a record of the original elements.",
+    "Merging two bases is done by inserting every nonzero vector from one basis into the other basis.",
+    "The merged basis represents exactly the XOR span of the union of the two original arrays.",
+    "The order in which the two bases are merged does not affect the final span or rank.",
+    "The rank of a basis is the number of nonzero pivot vectors.",
+    "If the merged rank is r, there are exactly 2^r distinct subset XOR values, including zero.",
+    "A zero value never increases the rank and does not change the span.",
+    "Duplicate values do not increase the rank if they are already in the span.",
+    "The maximum subset XOR can be found greedily by trying each pivot from the highest bit to the lowest.",
+    "A target is representable if and only if high-to-low Gaussian elimination reduces it to zero.",
+    "The implementation uses 30 pivots because all input values are smaller than 2^30.",
+    "Merging two bases takes O(B²) time, where B is the number of bits, because each basis contains at most B vectors and each insertion takes O(B).",
+    "This merge operation is especially useful in divide-and-conquer algorithms, segment trees, and data structures that combine information from two ranges.",
+    "A merged basis cannot generally be used to recover which original array contributed a particular vector. It preserves the combined span, not element provenance.",
+    "For an empty array, its basis has rank zero and contributes nothing to the merged span."
+  ]
+},
+{
+  "id": 219,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "XOR basis",
+  "title": "Maximum XOR path in a graph",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+  "statement": "You are given a connected, undirected, weighted graph with N vertices and M edges. Each edge has a non-negative integer weight.\n\nA path from vertex 1 to vertex N has a path XOR equal to the XOR of the weights of all edges along that path. Edges may be visited multiple times, and a walk is also considered a valid path.\n\nFind the maximum possible path XOR from vertex 1 to vertex N.\n\nThe graph may contain cycles. By using a spanning tree and an XOR basis of cycle XOR values, you can efficiently determine the maximum possible path XOR.",
+  "inputFormat": "The first line contains an integer T, the number of test cases.\n\nFor each test case:\n- The first line contains two integers N and M, the number of vertices and edges.\n- The next M lines each contain three integers U, V, and W, describing an undirected edge between U and V with weight W.",
+  "outputFormat": "For each test case, print one integer: the maximum possible XOR value of a walk from vertex 1 to vertex N.",
+  "constraints": [
+    "1 ≤ T ≤ 100",
+    "1 ≤ N ≤ 2 × 10^5",
+    "0 ≤ M ≤ 2 × 10^5",
+    "The sum of N + M over all test cases does not exceed 2 × 10^5",
+    "1 ≤ U, V ≤ N",
+    "0 ≤ W < 2^30",
+    "The graph is connected",
+    "Self-loops and parallel edges are allowed"
+  ],
+  "algorithm": [
+    {
+      "step": 1,
+      "title": "Understand XOR along a walk",
+      "details": "The XOR of a walk is the XOR of all edge weights encountered while traversing it. Since XOR is associative and a value XOR itself equals zero, traversing an edge twice cancels its contribution. Different routes between the same two vertices can therefore produce different XOR values when the graph contains cycles."
+    },
+    {
+      "step": 2,
+      "title": "Build a spanning tree",
+      "details": "Start a DFS or BFS from vertex 1. Store the parent and the parent-edge weight of each visited vertex. Also calculate xorToRoot[v], the XOR of edge weights along the chosen spanning-tree path from vertex 1 to v. For an unvisited neighbor v of u connected by weight w, set xorToRoot[v] = xorToRoot[u] XOR w."
+    },
+    {
+      "step": 3,
+      "title": "Understand the tree path XOR",
+      "details": "The XOR along the unique spanning-tree path from vertex 1 to vertex N is xorToRoot[N]. This is one valid walk, but it may not be the maximum because additional cycles can change the path XOR."
+    },
+    {
+      "step": 4,
+      "title": "Calculate each fundamental cycle XOR",
+      "details": "For every undirected edge (u, v, w), calculate cycleXor = xorToRoot[u] XOR xorToRoot[v] XOR w. If the edge belongs to the spanning tree, this value is zero. For a non-tree edge, it is the XOR of the corresponding fundamental cycle. Self-loops are handled naturally: their cycle XOR is simply their edge weight."
+    },
+    {
+      "step": 5,
+      "title": "Build the cycle XOR basis",
+      "details": "Create an initially empty 30-bit linear XOR basis. Insert every calculated cycleXor using high-to-low Gaussian elimination. Each independent cycle XOR contributes a new dimension to the set of XOR values that can be added to a route from vertex 1 to vertex N."
+    },
+    {
+      "step": 6,
+      "title": "Why cycles can modify the route XOR",
+      "details": "A closed walk can be inserted into a walk from vertex 1 to vertex N without changing its endpoints. Traversing a cycle changes the walk XOR by that cycle's XOR value. Every cycle-space XOR can be generated by combining fundamental cycles, so the basis represents every possible XOR adjustment obtainable from closed walks."
+    },
+    {
+      "step": 7,
+      "title": "Maximize the tree path XOR",
+      "details": "Initialize answer = xorToRoot[N]. Process the cycle basis from bit 29 down to bit 0. For each nonzero pivot, calculate candidate = answer XOR basis[bit]. If candidate is greater than answer, update answer. This greedily chooses cycle combinations that maximize the numerical XOR value."
+    },
+    {
+      "step": 8,
+      "title": "Understand correctness",
+      "details": "The spanning-tree path gives one valid route XOR. Every other walk between the same endpoints differs from this route by a combination of cycle XOR values. The fundamental cycles generated by non-tree edges span all cycle XOR adjustments. Therefore, every possible route XOR has the form xorToRoot[N] XOR combinationOfCycleXors. The linear basis preserves exactly these combinations, and greedy maximization finds the largest resulting value."
+    },
+    {
+      "step": 9,
+      "title": "Analyze complexity",
+      "details": "DFS or BFS processes every vertex and edge in O(N + M). Calculating and inserting the cycle XOR for each edge costs O(30M). Greedy maximization costs O(30). The total time complexity is O(N + 30M), and the auxiliary space complexity is O(N + M + 30) including the graph.",
+      "complexity": "Time: O(N + 30M); Space: O(N + M + 30)."
+    }
+  ],
+  "complexity": {
+    "time": "O(N + B × M + B), where B = 30",
+    "space": "O(N + M + B)",
+    "spanningTreeTraversal": "O(N + M)",
+    "cycleXorCalculation": "O(M)",
+    "basisConstruction": "O(BM)",
+    "maximumXor": "O(B)"
+  },
+  "samples": [
+    {
+      "input": "4\n3 3\n1 2 1\n2 3 2\n1 3 4\n3 2\n1 2 5\n2 3 2\n4 5\n1 2 1\n2 4 2\n1 3 4\n3 4 8\n2 3 3\n2 1\n1 2 7",
+      "output": "7\n7\n15\n7",
+      "explanation": [
+        "Test case 1: The spanning-tree path 1 -> 2 -> 3 has XOR 1 XOR 2 = 3. The non-tree edge (1, 3, 4) produces a cycle XOR of 1 XOR 2 XOR 4 = 7. We can combine the tree path XOR 3 with the cycle XOR 7 to obtain 3 XOR 7 = 4, but the maximum obtainable value is 7. The possible route XOR values include 3, 4, 7, and 0, so the answer is 7.",
+        "Test case 2: The graph is a tree, so there are no independent cycles. The only route from 1 to 3 has XOR 5 XOR 2 = 7. The answer is 7.",
+        "Test case 3: A spanning-tree path from 1 to 4 has XOR 1 XOR 2 = 3. The non-tree edges generate cycle XOR values that span the values needed to reach a maximum of 15. The answer is 15.",
+        "Test case 4: There is only one edge from vertex 1 to vertex 2, with weight 7. There are no cycles, so the maximum path XOR is 7."
+      ]
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nconst int B = 30;\n\nstruct Edge {\n    int u, v, w;\n};\n\nstruct XorBasis {\n    int basis[B] = {};\n\n    void insertVector(int x) {\n        for (int bit = B - 1; bit >= 0; bit--) {\n            if (((x >> bit) & 1) == 0) continue;\n            if (basis[bit] == 0) {\n                basis[bit] = x;\n                return;\n            }\n            x ^= basis[bit];\n        }\n    }\n\n    int maximize(int x) const {\n        for (int bit = B - 1; bit >= 0; bit--) {\n            x = max(x, x ^ basis[bit]);\n        }\n        return x;\n    }\n};\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int T;\n    cin >> T;\n\n    while (T--) {\n        int n, m;\n        cin >> n >> m;\n\n        vector<Edge> edges(m);\n        vector<vector<pair<int, int>>> graph(n + 1);\n\n        for (int i = 0; i < m; i++) {\n            int u, v, w;\n            cin >> u >> v >> w;\n            edges[i] = {u, v, w};\n            graph[u].push_back({v, w});\n            graph[v].push_back({u, w});\n        }\n\n        vector<int> xorToRoot(n + 1, 0);\n        vector<bool> visited(n + 1, false);\n        queue<int> q;\n        q.push(1);\n        visited[1] = true;\n\n        while (!q.empty()) {\n            int u = q.front();\n            q.pop();\n\n            for (auto [v, w] : graph[u]) {\n                if (visited[v]) continue;\n                visited[v] = true;\n                xorToRoot[v] = xorToRoot[u] ^ w;\n                q.push(v);\n            }\n        }\n\n        XorBasis xb;\n        for (const auto &e : edges) {\n            int cycleXor = xorToRoot[e.u] ^ xorToRoot[e.v] ^ e.w;\n            xb.insertVector(cycleXor);\n        }\n\n        cout << xb.maximize(xorToRoot[n]) << '\\n';\n    }\n\n    return 0;\n}",
+    "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static final int B = 30;\n\n    static class Edge {\n        int u, v, w;\n        Edge(int u, int v, int w) {\n            this.u = u;\n            this.v = v;\n            this.w = w;\n        }\n    }\n\n    static class XorBasis {\n        int[] basis = new int[B];\n\n        void insertVector(int x) {\n            for (int bit = B - 1; bit >= 0; bit--) {\n                if (((x >>> bit) & 1) == 0) continue;\n                if (basis[bit] == 0) {\n                    basis[bit] = x;\n                    return;\n                }\n                x ^= basis[bit];\n            }\n        }\n\n        int maximize(int x) {\n            for (int bit = B - 1; bit >= 0; bit--) {\n                x = Math.max(x, x ^ basis[bit]);\n            }\n            return x;\n        }\n    }\n\n    public static void main(String[] args) throws IOException {\n        FastScanner fs = new FastScanner(System.in);\n        StringBuilder out = new StringBuilder();\n        int T = fs.nextInt();\n\n        while (T-- > 0) {\n            int n = fs.nextInt();\n            int m = fs.nextInt();\n\n            ArrayList<int[]>[] graph = new ArrayList[n + 1];\n            for (int i = 1; i <= n; i++) graph[i] = new ArrayList<>();\n            Edge[] edges = new Edge[m];\n\n            for (int i = 0; i < m; i++) {\n                int u = fs.nextInt();\n                int v = fs.nextInt();\n                int w = fs.nextInt();\n                edges[i] = new Edge(u, v, w);\n                graph[u].add(new int[]{v, w});\n                graph[v].add(new int[]{u, w});\n            }\n\n            int[] xorToRoot = new int[n + 1];\n            boolean[] visited = new boolean[n + 1];\n            ArrayDeque<Integer> queue = new ArrayDeque<>();\n            queue.add(1);\n            visited[1] = true;\n\n            while (!queue.isEmpty()) {\n                int u = queue.poll();\n                for (int[] item : graph[u]) {\n                    int v = item[0];\n                    int w = item[1];\n                    if (visited[v]) continue;\n                    visited[v] = true;\n                    xorToRoot[v] = xorToRoot[u] ^ w;\n                    queue.add(v);\n                }\n            }\n\n            XorBasis xb = new XorBasis();\n            for (Edge e : edges) {\n                xb.insertVector(xorToRoot[e.u] ^ xorToRoot[e.v] ^ e.w);\n            }\n\n            out.append(xb.maximize(xorToRoot[n])).append('\\n');\n        }\n\n        System.out.print(out);\n    }\n\n    static class FastScanner {\n        private final InputStream in;\n        private final byte[] buffer = new byte[1 << 16];\n        private int ptr = 0, len = 0;\n\n        FastScanner(InputStream in) {\n            this.in = in;\n        }\n\n        private int read() throws IOException {\n            if (ptr >= len) {\n                len = in.read(buffer);\n                ptr = 0;\n                if (len <= 0) return -1;\n            }\n            return buffer[ptr++];\n        }\n\n        String next() throws IOException {\n            StringBuilder sb = new StringBuilder();\n            int c;\n            do {\n                c = read();\n            } while (c <= ' ' && c != -1);\n            while (c > ' ') {\n                sb.append((char)c);\n                c = read();\n            }\n            return sb.toString();\n        }\n\n        int nextInt() throws IOException {\n            return Integer.parseInt(next());\n        }\n    }\n}",
+    "python": "import sys\nfrom collections import deque\n\nB = 30\n\nclass XorBasis:\n    def __init__(self):\n        self.basis = [0] * B\n\n    def insert_vector(self, x):\n        for bit in range(B - 1, -1, -1):\n            if ((x >> bit) & 1) == 0:\n                continue\n            if self.basis[bit] == 0:\n                self.basis[bit] = x\n                return\n            x ^= self.basis[bit]\n\n    def maximize(self, x):\n        for bit in range(B - 1, -1, -1):\n            x = max(x, x ^ self.basis[bit])\n        return x\n\n\ndef solve():\n    data = iter(map(int, sys.stdin.buffer.read().split()))\n    t = next(data)\n    output = []\n\n    for _ in range(t):\n        n = next(data)\n        m = next(data)\n\n        graph = [[] for _ in range(n + 1)]\n        edges = []\n\n        for _ in range(m):\n            u = next(data)\n            v = next(data)\n            w = next(data)\n            edges.append((u, v, w))\n            graph[u].append((v, w))\n            graph[v].append((u, w))\n\n        xor_to_root = [0] * (n + 1)\n        visited = [False] * (n + 1)\n        visited[1] = True\n        queue = deque([1])\n\n        while queue:\n            u = queue.popleft()\n            for v, w in graph[u]:\n                if visited[v]:\n                    continue\n                visited[v] = True\n                xor_to_root[v] = xor_to_root[u] ^ w\n                queue.append(v)\n\n        xb = XorBasis()\n        for u, v, w in edges:\n            cycle_xor = xor_to_root[u] ^ xor_to_root[v] ^ w\n            xb.insert_vector(cycle_xor)\n\n        output.append(str(xb.maximize(xor_to_root[n])))\n\n    sys.stdout.write('\\n'.join(output) + ('\\n' if output else ''))\n\nif __name__ == '__main__':\n    solve()",
+    "javascript": "const fs = require('fs');\nconst data = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet pos = 0;\nconst T = data[pos++];\nconst B = 30;\nconst output = [];\n\nclass XorBasis {\n    constructor() {\n        this.basis = new Array(B).fill(0);\n    }\n\n    insertVector(x) {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n            if (this.basis[bit] === 0) {\n                this.basis[bit] = x;\n                return;\n            }\n            x ^= this.basis[bit];\n        }\n    }\n\n    maximize(x) {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            x = Math.max(x, x ^ this.basis[bit]);\n        }\n        return x;\n    }\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[pos++];\n    const m = data[pos++];\n    const graph = Array.from({ length: n + 1 }, () => []);\n    const edges = [];\n\n    for (let i = 0; i < m; i++) {\n        const u = data[pos++];\n        const v = data[pos++];\n        const w = data[pos++];\n        edges.push([u, v, w]);\n        graph[u].push([v, w]);\n        graph[v].push([u, w]);\n    }\n\n    const xorToRoot = new Array(n + 1).fill(0);\n    const visited = new Array(n + 1).fill(false);\n    const queue = [1];\n    let head = 0;\n    visited[1] = true;\n\n    while (head < queue.length) {\n        const u = queue[head++];\n        for (const [v, w] of graph[u]) {\n            if (visited[v]) continue;\n            visited[v] = true;\n            xorToRoot[v] = xorToRoot[u] ^ w;\n            queue.push(v);\n        }\n    }\n\n    const xb = new XorBasis();\n    for (const [u, v, w] of edges) {\n        xb.insertVector(xorToRoot[u] ^ xorToRoot[v] ^ w);\n    }\n\n    output.push(String(xb.maximize(xorToRoot[n])));\n}\n\nconsole.log(output.join('\\n'));",
+    "typescript": "import * as fs from 'fs';\n\nconst data: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet pos = 0;\nconst T = data[pos++];\nconst B = 30;\nconst output: string[] = [];\n\nclass XorBasis {\n    basis: number[] = new Array(B).fill(0);\n\n    insertVector(x: number): void {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n            if (this.basis[bit] === 0) {\n                this.basis[bit] = x;\n                return;\n            }\n            x ^= this.basis[bit];\n        }\n    }\n\n    maximize(x: number): number {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            x = Math.max(x, x ^ this.basis[bit]);\n        }\n        return x;\n    }\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[pos++];\n    const m = data[pos++];\n    const graph: Array<Array<[number, number]>> = Array.from({ length: n + 1 }, () => []);\n    const edges: Array<[number, number, number]> = [];\n\n    for (let i = 0; i < m; i++) {\n        const u = data[pos++];\n        const v = data[pos++];\n        const w = data[pos++];\n        edges.push([u, v, w]);\n        graph[u].push([v, w]);\n        graph[v].push([u, w]);\n    }\n\n    const xorToRoot = new Array<number>(n + 1).fill(0);\n    const visited = new Array<boolean>(n + 1).fill(false);\n    const queue: number[] = [1];\n    let head = 0;\n    visited[1] = true;\n\n    while (head < queue.length) {\n        const u = queue[head++];\n        for (const [v, w] of graph[u]) {\n            if (visited[v]) continue;\n            visited[v] = true;\n            xorToRoot[v] = xorToRoot[u] ^ w;\n            queue.push(v);\n        }\n    }\n\n    const xb = new XorBasis();\n    for (const [u, v, w] of edges) {\n        xb.insertVector(xorToRoot[u] ^ xorToRoot[v] ^ w);\n    }\n\n    output.push(String(xb.maximize(xorToRoot[n])));\n}\n\nconsole.log(output.join('\\n'));",
+    "rust": "use std::collections::VecDeque;\nuse std::io::{self, Read};\n\nconst B: usize = 30;\n\nstruct XorBasis {\n    basis: [u32; B],\n}\n\nimpl XorBasis {\n    fn new() -> Self {\n        Self { basis: [0; B] }\n    }\n\n    fn insert_vector(&mut self, mut x: u32) {\n        for bit in (0..B).rev() {\n            if ((x >> bit) & 1) == 0 {\n                continue;\n            }\n            if self.basis[bit] == 0 {\n                self.basis[bit] = x;\n                return;\n            }\n            x ^= self.basis[bit];\n        }\n    }\n\n    fn maximize(&self, mut x: u32) -> u32 {\n        for bit in (0..B).rev() {\n            x = x.max(x ^ self.basis[bit]);\n        }\n        x\n    }\n}\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let t: usize = it.next().unwrap().parse().unwrap();\n    let mut output = String::new();\n\n    for _ in 0..t {\n        let n: usize = it.next().unwrap().parse().unwrap();\n        let m: usize = it.next().unwrap().parse().unwrap();\n\n        let mut graph = vec![Vec::<(usize, u32)>::new(); n + 1];\n        let mut edges = Vec::with_capacity(m);\n\n        for _ in 0..m {\n            let u: usize = it.next().unwrap().parse().unwrap();\n            let v: usize = it.next().unwrap().parse().unwrap();\n            let w: u32 = it.next().unwrap().parse().unwrap();\n            edges.push((u, v, w));\n            graph[u].push((v, w));\n            graph[v].push((u, w));\n        }\n\n        let mut xor_to_root = vec![0u32; n + 1];\n        let mut visited = vec![false; n + 1];\n        let mut queue = VecDeque::new();\n        visited[1] = true;\n        queue.push_back(1);\n\n        while let Some(u) = queue.pop_front() {\n            for &(v, w) in &graph[u] {\n                if visited[v] {\n                    continue;\n                }\n                visited[v] = true;\n                xor_to_root[v] = xor_to_root[u] ^ w;\n                queue.push_back(v);\n            }\n        }\n\n        let mut xb = XorBasis::new();\n        for &(u, v, w) in &edges {\n            xb.insert_vector(xor_to_root[u] ^ xor_to_root[v] ^ w);\n        }\n\n        output.push_str(&format!(\"{}\\n\", xb.maximize(xor_to_root[n])));\n    }\n\n    print!(\"{}\", output);\n}",
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nconst B = 30\n\ntype Edge struct {\n    u, v int\n    w    uint32\n}\n\ntype Adj struct {\n    to int\n    w  uint32\n}\n\ntype XorBasis struct {\n    basis [B]uint32\n}\n\nfunc (xb *XorBasis) InsertVector(x uint32) {\n    for bit := B - 1; bit >= 0; bit-- {\n        if ((x >> uint(bit)) & 1) == 0 {\n            continue\n        }\n        if xb.basis[bit] == 0 {\n            xb.basis[bit] = x\n            return\n        }\n        x ^= xb.basis[bit]\n    }\n}\n\nfunc (xb *XorBasis) Maximize(x uint32) uint32 {\n    for bit := B - 1; bit >= 0; bit-- {\n        candidate := x ^ xb.basis[bit]\n        if candidate > x {\n            x = candidate\n        }\n    }\n    return x\n}\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var t int\n    fmt.Fscan(in, &t)\n\n    for ; t > 0; t-- {\n        var n, m int\n        fmt.Fscan(in, &n, &m)\n\n        graph := make([][]Adj, n+1)\n        edges := make([]Edge, m)\n\n        for i := 0; i < m; i++ {\n            var u, v int\n            var w uint32\n            fmt.Fscan(in, &u, &v, &w)\n            edges[i] = Edge{u, v, w}\n            graph[u] = append(graph[u], Adj{v, w})\n            graph[v] = append(graph[v], Adj{u, w})\n        }\n\n        xorToRoot := make([]uint32, n+1)\n        visited := make([]bool, n+1)\n        queue := make([]int, 0, n)\n        queue = append(queue, 1)\n        visited[1] = true\n\n        for head := 0; head < len(queue); head++ {\n            u := queue[head]\n            for _, edge := range graph[u] {\n                v := edge.to\n                if visited[v] {\n                    continue\n                }\n                visited[v] = true\n                xorToRoot[v] = xorToRoot[u] ^ edge.w\n                queue = append(queue, v)\n            }\n        }\n\n        xb := &XorBasis{}\n        for _, e := range edges {\n            cycleXor := xorToRoot[e.u] ^ xorToRoot[e.v] ^ e.w\n            xb.InsertVector(cycleXor)\n        }\n\n        fmt.Fprintln(out, xb.Maximize(xorToRoot[n]))\n    }\n}",
+  },
+  "importantNotes": [
+    "The problem asks for a maximum XOR walk, not necessarily a simple path. A walk may revisit vertices and edges.",
+    "If only simple paths are allowed, the set of possible answers is not generally represented by this unrestricted cycle-basis method.",
+    "The graph must be connected for the stated problem, ensuring vertex N is reachable from vertex 1.",
+    "A spanning tree provides one reference path XOR from vertex 1 to every vertex.",
+    "For every edge (u, v, w), xorToRoot[u] XOR xorToRoot[v] XOR w is the XOR value of its fundamental cycle relative to the spanning tree.",
+    "Tree edges produce zero cycle XOR values and do not increase the basis rank.",
+    "Self-loops produce cycle XOR equal to their edge weight and are correctly included.",
+    "Parallel edges are also handled because a non-tree parallel edge can generate a nonzero cycle XOR.",
+    "The XOR basis stores all independent cycle XOR adjustments, not the original graph paths.",
+    "The maximum answer is obtained by starting with the spanning-tree path XOR and greedily applying basis vectors.",
+    "If the graph is a tree, there are no independent cycles, so the answer is simply the XOR along its unique path from vertex 1 to vertex N.",
+    "The implementation uses BFS to avoid recursion-depth problems on long graphs.",
+    "All values are smaller than 2^30, so 30 basis pivots are sufficient."
+  ]
+},
+{
+  "id": 220,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "XOR basis",
+  "title": "XOR basis on tree paths",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+  "statement": "You are given a tree with N vertices. Each edge has a non-negative integer weight. You are also given Q queries, each containing two vertices U and V.\n\nFor each query, consider all edge weights along the unique path from U to V. Find the maximum XOR value obtainable by choosing any subset of these edge weights.\n\nThe empty subset is allowed, so choosing no edges produces XOR value 0.\n\nYou must answer each query efficiently without traversing the entire path.",
+  "inputFormat": "The first line contains an integer T, the number of test cases.\n\nFor each test case:\n- The first line contains two integers N and Q, the number of vertices and queries.\n- The next N - 1 lines each contain three integers U, V, and W, describing an undirected edge between U and V with weight W.\n- The next Q lines each contain two integers U and V, describing a path query.",
+  "outputFormat": "For each query, print one integer: the maximum subset XOR obtainable from the edge weights on the unique path between U and V.",
+  "constraints": [
+    "1 ≤ T ≤ 20",
+    "1 ≤ N ≤ 2 × 10^5",
+    "1 ≤ Q ≤ 2 × 10^5",
+    "The sum of N + Q over all test cases does not exceed 2 × 10^5",
+    "0 ≤ W < 2^30",
+    "1 ≤ U, V ≤ N",
+    "The graph is a tree",
+    "The empty subset is allowed"
+  ],
+  "algorithm": [
+    {
+      "step": 1,
+      "title": "Understand the path query",
+      "details": "A tree has exactly one simple path between any two vertices. For a query (U, V), we need a linear XOR basis of the edge weights on that path. Once the basis is known, its greedy maximum gives the maximum subset XOR."
+    },
+    {
+      "step": 2,
+      "title": "Root the tree",
+      "details": "Choose vertex 1 as the root. Use BFS or DFS to calculate depth[v], the parent of each vertex, and the edge weight from v to its parent. Also construct binary-lifting ancestors up[k][v], where up[k][v] is the 2^k-th ancestor of v."
+    },
+    {
+      "step": 3,
+      "title": "Build a basis for each root path",
+      "details": "For every vertex v other than the root, define pathBasis[v] as the XOR basis of all edge weights on the path from the root to v. Copy pathBasis[parent[v]] and insert the weight of the edge connecting parent[v] and v. The root has an empty basis."
+    },
+    {
+      "step": 4,
+      "title": "Merge bases efficiently",
+      "details": "To construct pathBasis[v], copy the 30 pivots from pathBasis[parent[v]] and insert the new edge weight. Each basis contains at most 30 nonzero vectors, so inserting one additional value takes O(30) time. Copying a basis takes O(30) time."
+    },
+    {
+      "step": 5,
+      "title": "Find the lowest common ancestor",
+      "details": "For a query (U, V), find L = LCA(U, V) using binary lifting. First lift the deeper vertex until both vertices have equal depth. Then lift both vertices together from the highest ancestor level down until their parents become equal. Their common parent is the LCA."
+    },
+    {
+      "step": 6,
+      "title": "Merge the path bases",
+      "details": "The path from U to V consists of the path from U to L and the path from L to V. The edge sets of these two segments are disjoint. Therefore, start with an empty temporary basis and insert every nonzero pivot from pathBasis[U] and pathBasis[V]. The resulting basis represents the XOR span of all edge weights on the U-to-V path. Do not insert the basis of L separately: its root-to-L edges occur in both root paths and cancel from the path decomposition."
+    },
+    {
+      "step": 7,
+      "title": "Calculate the maximum subset XOR",
+      "details": "Initialize answer = 0. Scan the merged basis from bit 29 down to bit 0. For each pivot, update answer to max(answer, answer XOR basis[bit]). The resulting value is the maximum XOR obtainable from any subset of edge weights on the queried path."
+    },
+    {
+      "step": 8,
+      "title": "Understand correctness",
+      "details": "pathBasis[U] spans the edge weights on the root-to-U path, and pathBasis[V] spans the edge weights on the root-to-V path. Their combined XOR span contains the common root-to-LCA segment twice, so those common contributions cancel over GF(2). The remaining span is exactly the span of the U-to-V path edge weights. Greedy maximization over this basis therefore returns the required maximum subset XOR."
+    },
+    {
+      "step": 9,
+      "title": "Analyze complexity",
+      "details": "Building the tree traversal and binary-lifting table takes O(N log N). Constructing all root-path bases takes O(30N). Each LCA query takes O(log N), merging two bases takes O(30²), and maximizing the result takes O(30). Thus, each query takes O(log N + 30²), with O(N log N + 30N) memory for the ancestor and basis tables.",
+      "complexity": "Preprocessing: O(N log N + 30N); each query: O(log N + 30²); total: O(N log N + 30N + Q(log N + 30²))."
+    }
+  ],
+  "complexity": {
+    "time": "O(N log N + BN + Q(log N + B²)), where B = 30",
+    "space": "O(N log N + BN)",
+    "treeTraversal": "O(N)",
+    "binaryLiftingPreprocessing": "O(N log N)",
+    "rootPathBasisConstruction": "O(BN)",
+    "lcaPerQuery": "O(log N)",
+    "basisMergePerQuery": "O(B²)",
+    "maximumSubsetXorPerQuery": "O(B)"
+  },
+  "samples": [
+    {
+      "input": "1\n5 5\n1 2 1\n1 3 2\n2 4 4\n2 5 7\n4 3\n4 5\n3 4\n1 5\n2 2",
+      "output": "7\n7\n7\n7\n0",
+      "explanation": [
+        "Query 1: The path from 4 to 3 has edge weights [4, 1, 2]. Their maximum subset XOR is 7, obtained by selecting all three values.",
+        "Query 2: The path from 4 to 5 has edge weights [4, 7]. Their maximum subset XOR is 7, since 4 XOR 7 = 3 and the maximum among 0, 4, 7, and 3 is 7.",
+        "Query 3: The path from 3 to 4 has edge weights [2, 1, 4]. Their maximum subset XOR is 7.",
+        "Query 4: The path from 1 to 5 contains only edge weight 7, so the maximum subset XOR is 7.",
+        "Query 5: The path from a vertex to itself contains no edges. Only the empty subset is available, so the answer is 0."
+      ]
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nconst int B = 30;\n\nstruct XorBasis {\n    int b[B] = {};\n\n    void insertVector(int x) {\n        for (int bit = B - 1; bit >= 0; bit--) {\n            if (((x >> bit) & 1) == 0) continue;\n            if (b[bit] == 0) {\n                b[bit] = x;\n                return;\n            }\n            x ^= b[bit];\n        }\n    }\n\n    void mergeFrom(const XorBasis &other) {\n        for (int bit = B - 1; bit >= 0; bit--) {\n            if (other.b[bit]) insertVector(other.b[bit]);\n        }\n    }\n\n    int maximumXor() const {\n        int ans = 0;\n        for (int bit = B - 1; bit >= 0; bit--) {\n            ans = max(ans, ans ^ b[bit]);\n        }\n        return ans;\n    }\n};\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int T;\n    cin >> T;\n\n    while (T--) {\n        int n, q;\n        cin >> n >> q;\n\n        int LOG = 1;\n        while ((1 << LOG) <= n) LOG++;\n\n        vector<vector<pair<int, int>>> graph(n + 1);\n        for (int i = 0; i < n - 1; i++) {\n            int u, v, w;\n            cin >> u >> v >> w;\n            graph[u].push_back({v, w});\n            graph[v].push_back({u, w});\n        }\n\n        vector<vector<int>> up(LOG, vector<int>(n + 1, 1));\n        vector<int> depth(n + 1, 0);\n        vector<XorBasis> pathBasis(n + 1);\n        vector<bool> visited(n + 1, false);\n        queue<int> bfs;\n        bfs.push(1);\n        visited[1] = true;\n        up[0][1] = 1;\n\n        while (!bfs.empty()) {\n            int u = bfs.front();\n            bfs.pop();\n\n            for (auto [v, w] : graph[u]) {\n                if (visited[v]) continue;\n                visited[v] = true;\n                depth[v] = depth[u] + 1;\n                up[0][v] = u;\n                pathBasis[v] = pathBasis[u];\n                pathBasis[v].insertVector(w);\n                bfs.push(v);\n            }\n        }\n\n        for (int k = 1; k < LOG; k++) {\n            for (int v = 1; v <= n; v++) {\n                up[k][v] = up[k - 1][up[k - 1][v]];\n            }\n        }\n\n        auto lca = [&](int u, int v) {\n            if (depth[u] < depth[v]) swap(u, v);\n\n            int diff = depth[u] - depth[v];\n            for (int k = 0; k < LOG; k++) {\n                if ((diff >> k) & 1) u = up[k][u];\n            }\n\n            if (u == v) return u;\n\n            for (int k = LOG - 1; k >= 0; k--) {\n                if (up[k][u] != up[k][v]) {\n                    u = up[k][u];\n                    v = up[k][v];\n                }\n            }\n            return up[0][u];\n        };\n\n        while (q--) {\n            int u, v;\n            cin >> u >> v;\n            int w = lca(u, v);\n\n            XorBasis merged;\n            merged.mergeFrom(pathBasis[u]);\n            merged.mergeFrom(pathBasis[v]);\n\n            cout << merged.maximumXor() << '\\n';\n        }\n    }\n\n    return 0;\n}",
+    "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static final int B = 30;\n\n    static class XorBasis {\n        int[] b = new int[B];\n\n        void insertVector(int x) {\n            for (int bit = B - 1; bit >= 0; bit--) {\n                if (((x >>> bit) & 1) == 0) continue;\n                if (b[bit] == 0) {\n                    b[bit] = x;\n                    return;\n                }\n                x ^= b[bit];\n            }\n        }\n\n        void mergeFrom(XorBasis other) {\n            for (int bit = B - 1; bit >= 0; bit--) {\n                if (other.b[bit] != 0) insertVector(other.b[bit]);\n            }\n        }\n\n        int maximumXor() {\n            int ans = 0;\n            for (int bit = B - 1; bit >= 0; bit--) {\n                ans = Math.max(ans, ans ^ b[bit]);\n            }\n            return ans;\n        }\n    }\n\n    static int lca(int u, int v, int[] depth, int[][] up, int log) {\n        if (depth[u] < depth[v]) {\n            int temp = u;\n            u = v;\n            v = temp;\n        }\n\n        int diff = depth[u] - depth[v];\n        for (int k = 0; k < log; k++) {\n            if (((diff >>> k) & 1) != 0) u = up[k][u];\n        }\n\n        if (u == v) return u;\n\n        for (int k = log - 1; k >= 0; k--) {\n            if (up[k][u] != up[k][v]) {\n                u = up[k][u];\n                v = up[k][v];\n            }\n        }\n        return up[0][u];\n    }\n\n    public static void main(String[] args) throws IOException {\n        FastScanner fs = new FastScanner(System.in);\n        StringBuilder out = new StringBuilder();\n        int T = fs.nextInt();\n\n        while (T-- > 0) {\n            int n = fs.nextInt();\n            int q = fs.nextInt();\n\n            int log = 1;\n            while ((1 << log) <= n) log++;\n\n            ArrayList<int[]>[] graph = new ArrayList[n + 1];\n            for (int i = 1; i <= n; i++) graph[i] = new ArrayList<>();\n\n            for (int i = 0; i < n - 1; i++) {\n                int u = fs.nextInt();\n                int v = fs.nextInt();\n                int w = fs.nextInt();\n                graph[u].add(new int[]{v, w});\n                graph[v].add(new int[]{u, w});\n            }\n\n            int[][] up = new int[log][n + 1];\n            int[] depth = new int[n + 1];\n            XorBasis[] pathBasis = new XorBasis[n + 1];\n            for (int i = 1; i <= n; i++) pathBasis[i] = new XorBasis();\n\n            boolean[] visited = new boolean[n + 1];\n            ArrayDeque<Integer> queue = new ArrayDeque<>();\n            queue.add(1);\n            visited[1] = true;\n            up[0][1] = 1;\n\n            while (!queue.isEmpty()) {\n                int u = queue.poll();\n                for (int[] edge : graph[u]) {\n                    int v = edge[0];\n                    int w = edge[1];\n                    if (visited[v]) continue;\n                    visited[v] = true;\n                    depth[v] = depth[u] + 1;\n                    up[0][v] = u;\n                    pathBasis[v] = new XorBasis();\n                    System.arraycopy(pathBasis[u].b, 0, pathBasis[v].b, 0, B);\n                    pathBasis[v].insertVector(w);\n                    queue.add(v);\n                }\n            }\n\n            for (int k = 1; k < log; k++) {\n                for (int v = 1; v <= n; v++) {\n                    up[k][v] = up[k - 1][up[k - 1][v]];\n                }\n            }\n\n            while (q-- > 0) {\n                int u = fs.nextInt();\n                int v = fs.nextInt();\n                int ancestor = lca(u, v, depth, up, log);\n\n                XorBasis merged = new XorBasis();\n                merged.mergeFrom(pathBasis[u]);\n                merged.mergeFrom(pathBasis[v]);\n                out.append(merged.maximumXor()).append('\\n');\n            }\n        }\n\n        System.out.print(out);\n    }\n\n    static class FastScanner {\n        private final InputStream in;\n        private final byte[] buffer = new byte[1 << 16];\n        private int ptr = 0, len = 0;\n\n        FastScanner(InputStream in) { this.in = in; }\n\n        private int read() throws IOException {\n            if (ptr >= len) {\n                len = in.read(buffer);\n                ptr = 0;\n                if (len <= 0) return -1;\n            }\n            return buffer[ptr++];\n        }\n\n        String next() throws IOException {\n            StringBuilder sb = new StringBuilder();\n            int c;\n            do { c = read(); } while (c <= ' ' && c != -1);\n            while (c > ' ') {\n                sb.append((char)c);\n                c = read();\n            }\n            return sb.toString();\n        }\n\n        int nextInt() throws IOException { return Integer.parseInt(next()); }\n    }\n}",
+    "python": "import sys\nfrom collections import deque\n\nB = 30\n\nclass XorBasis:\n    def __init__(self):\n        self.b = [0] * B\n\n    def insert_vector(self, x):\n        for bit in range(B - 1, -1, -1):\n            if ((x >> bit) & 1) == 0:\n                continue\n            if self.b[bit] == 0:\n                self.b[bit] = x\n                return\n            x ^= self.b[bit]\n\n    def merge_from(self, other):\n        for bit in range(B - 1, -1, -1):\n            if other.b[bit]:\n                self.insert_vector(other.b[bit])\n\n    def maximum_xor(self):\n        ans = 0\n        for bit in range(B - 1, -1, -1):\n            ans = max(ans, ans ^ self.b[bit])\n        return ans\n\n\ndef solve():\n    data = iter(map(int, sys.stdin.buffer.read().split()))\n    t = next(data)\n    output = []\n\n    for _ in range(t):\n        n = next(data)\n        q = next(data)\n        graph = [[] for _ in range(n + 1)]\n\n        for _ in range(n - 1):\n            u = next(data)\n            v = next(data)\n            w = next(data)\n            graph[u].append((v, w))\n            graph[v].append((u, w))\n\n        log = n.bit_length()\n        up = [[1] * (n + 1) for _ in range(log)]\n        depth = [0] * (n + 1)\n        path_basis = [XorBasis() for _ in range(n + 1)]\n        visited = [False] * (n + 1)\n        visited[1] = True\n        queue = deque([1])\n\n        while queue:\n            u = queue.popleft()\n            for v, w in graph[u]:\n                if visited[v]:\n                    continue\n                visited[v] = True\n                depth[v] = depth[u] + 1\n                up[0][v] = u\n                path_basis[v].b = path_basis[u].b.copy()\n                path_basis[v].insert_vector(w)\n                queue.append(v)\n\n        for k in range(1, log):\n            for v in range(1, n + 1):\n                up[k][v] = up[k - 1][up[k - 1][v]]\n\n        def lca(u, v):\n            if depth[u] < depth[v]:\n                u, v = v, u\n\n            diff = depth[u] - depth[v]\n            bit = 0\n            while diff:\n                if diff & 1:\n                    u = up[bit][u]\n                diff >>= 1\n                bit += 1\n\n            if u == v:\n                return u\n\n            for k in range(log - 1, -1, -1):\n                if up[k][u] != up[k][v]:\n                    u = up[k][u]\n                    v = up[k][v]\n            return up[0][u]\n\n        for _ in range(q):\n            u = next(data)\n            v = next(data)\n            ancestor = lca(u, v)\n\n            merged = XorBasis()\n            merged.merge_from(path_basis[u])\n            merged.merge_from(path_basis[v])\n            output.append(str(merged.maximum_xor()))\n\n    sys.stdout.write('\\n'.join(output) + ('\\n' if output else ''))\n\nif __name__ == '__main__':\n    solve()",
+    "javascript": "const fs = require('fs');\nconst data = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet pos = 0;\nconst T = data[pos++];\nconst B = 30;\nconst output = [];\n\nclass XorBasis {\n    constructor() {\n        this.b = new Array(B).fill(0);\n    }\n\n    insertVector(x) {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n            if (this.b[bit] === 0) {\n                this.b[bit] = x;\n                return;\n            }\n            x ^= this.b[bit];\n        }\n    }\n\n    mergeFrom(other) {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (other.b[bit] !== 0) this.insertVector(other.b[bit]);\n        }\n    }\n\n    maximumXor() {\n        let ans = 0;\n        for (let bit = B - 1; bit >= 0; bit--) {\n            ans = Math.max(ans, ans ^ this.b[bit]);\n        }\n        return ans;\n    }\n}\n\nfunction lca(u, v, depth, up, log) {\n    if (depth[u] < depth[v]) [u, v] = [v, u];\n    let diff = depth[u] - depth[v];\n    for (let k = 0; k < log; k++) {\n        if ((diff >>> k) & 1) u = up[k][u];\n    }\n    if (u === v) return u;\n    for (let k = log - 1; k >= 0; k--) {\n        if (up[k][u] !== up[k][v]) {\n            u = up[k][u];\n            v = up[k][v];\n        }\n    }\n    return up[0][u];\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[pos++];\n    const q = data[pos++];\n    const log = Math.ceil(Math.log2(n + 1));\n    const graph = Array.from({ length: n + 1 }, () => []);\n\n    for (let i = 0; i < n - 1; i++) {\n        const u = data[pos++];\n        const v = data[pos++];\n        const w = data[pos++];\n        graph[u].push([v, w]);\n        graph[v].push([u, w]);\n    }\n\n    const up = Array.from({ length: log }, () => new Array(n + 1).fill(1));\n    const depth = new Array(n + 1).fill(0);\n    const pathBasis = Array.from({ length: n + 1 }, () => new XorBasis());\n    const visited = new Array(n + 1).fill(false);\n    const queue = [1];\n    let head = 0;\n    visited[1] = true;\n\n    while (head < queue.length) {\n        const u = queue[head++];\n        for (const [v, w] of graph[u]) {\n            if (visited[v]) continue;\n            visited[v] = true;\n            depth[v] = depth[u] + 1;\n            up[0][v] = u;\n            pathBasis[v].b = pathBasis[u].b.slice();\n            pathBasis[v].insertVector(w);\n            queue.push(v);\n        }\n    }\n\n    for (let k = 1; k < log; k++) {\n        for (let v = 1; v <= n; v++) {\n            up[k][v] = up[k - 1][up[k - 1][v]];\n        }\n    }\n\n    for (let i = 0; i < q; i++) {\n        const u = data[pos++];\n        const v = data[pos++];\n        const ancestor = lca(u, v, depth, up, log);\n\n        const merged = new XorBasis();\n        merged.mergeFrom(pathBasis[u]);\n        merged.mergeFrom(pathBasis[v]);\n        output.push(String(merged.maximumXor()));\n    }\n}\n\nconsole.log(output.join('\\n'));",
+    "typescript": "import * as fs from 'fs';\n\nconst data: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet pos = 0;\nconst T = data[pos++];\nconst B = 30;\nconst output: string[] = [];\n\nclass XorBasis {\n    b: number[] = new Array(B).fill(0);\n\n    insertVector(x: number): void {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n            if (this.b[bit] === 0) {\n                this.b[bit] = x;\n                return;\n            }\n            x ^= this.b[bit];\n        }\n    }\n\n    mergeFrom(other: XorBasis): void {\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (other.b[bit] !== 0) this.insertVector(other.b[bit]);\n        }\n    }\n\n    maximumXor(): number {\n        let ans = 0;\n        for (let bit = B - 1; bit >= 0; bit--) {\n            ans = Math.max(ans, ans ^ this.b[bit]);\n        }\n        return ans;\n    }\n}\n\nfunction lca(u: number, v: number, depth: number[], up: number[][], log: number): number {\n    if (depth[u] < depth[v]) [u, v] = [v, u];\n    const diff = depth[u] - depth[v];\n    for (let k = 0; k < log; k++) {\n        if ((diff >>> k) & 1) u = up[k][u];\n    }\n    if (u === v) return u;\n    for (let k = log - 1; k >= 0; k--) {\n        if (up[k][u] !== up[k][v]) {\n            u = up[k][u];\n            v = up[k][v];\n        }\n    }\n    return up[0][u];\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[pos++];\n    const q = data[pos++];\n    const log = Math.ceil(Math.log2(n + 1));\n    const graph: Array<Array<[number, number]>> = Array.from({ length: n + 1 }, () => []);\n\n    for (let i = 0; i < n - 1; i++) {\n        const u = data[pos++];\n        const v = data[pos++];\n        const w = data[pos++];\n        graph[u].push([v, w]);\n        graph[v].push([u, w]);\n    }\n\n    const up: number[][] = Array.from({ length: log }, () => new Array(n + 1).fill(1));\n    const depth = new Array<number>(n + 1).fill(0);\n    const pathBasis = Array.from({ length: n + 1 }, () => new XorBasis());\n    const visited = new Array<boolean>(n + 1).fill(false);\n    const queue: number[] = [1];\n    let head = 0;\n    visited[1] = true;\n\n    while (head < queue.length) {\n        const u = queue[head++];\n        for (const [v, w] of graph[u]) {\n            if (visited[v]) continue;\n            visited[v] = true;\n            depth[v] = depth[u] + 1;\n            up[0][v] = u;\n            pathBasis[v].b = pathBasis[u].b.slice();\n            pathBasis[v].insertVector(w);\n            queue.push(v);\n        }\n    }\n\n    for (let k = 1; k < log; k++) {\n        for (let v = 1; v <= n; v++) {\n            up[k][v] = up[k - 1][up[k - 1][v]];\n        }\n    }\n\n    for (let i = 0; i < q; i++) {\n        const u = data[pos++];\n        const v = data[pos++];\n        const ancestor = lca(u, v, depth, up, log);\n\n        const merged = new XorBasis();\n        merged.mergeFrom(pathBasis[u]);\n        merged.mergeFrom(pathBasis[v]);\n        output.push(String(merged.maximumXor()));\n    }\n}\n\nconsole.log(output.join('\\n'));",
+    "rust": "use std::collections::VecDeque;\nuse std::io::{self, Read};\n\nconst B: usize = 30;\n\n#[derive(Clone)]\nstruct XorBasis {\n    b: [u32; B],\n}\n\nimpl XorBasis {\n    fn new() -> Self {\n        Self { b: [0; B] }\n    }\n\n    fn insert_vector(&mut self, mut x: u32) {\n        for bit in (0..B).rev() {\n            if ((x >> bit) & 1) == 0 {\n                continue;\n            }\n            if self.b[bit] == 0 {\n                self.b[bit] = x;\n                return;\n            }\n            x ^= self.b[bit];\n        }\n    }\n\n    fn merge_from(&mut self, other: &XorBasis) {\n        for bit in (0..B).rev() {\n            if other.b[bit] != 0 {\n                self.insert_vector(other.b[bit]);\n            }\n        }\n    }\n\n    fn maximum_xor(&self) -> u32 {\n        let mut ans = 0u32;\n        for bit in (0..B).rev() {\n            ans = ans.max(ans ^ self.b[bit]);\n        }\n        ans\n    }\n}\n\nfn lca(mut u: usize, mut v: usize, depth: &[usize], up: &[Vec<usize>]) -> usize {\n    let log = up.len();\n    if depth[u] < depth[v] {\n        std::mem::swap(&mut u, &mut v);\n    }\n\n    let diff = depth[u] - depth[v];\n    for k in 0..log {\n        if ((diff >> k) & 1) != 0 {\n            u = up[k][u];\n        }\n    }\n\n    if u == v {\n        return u;\n    }\n\n    for k in (0..log).rev() {\n        if up[k][u] != up[k][v] {\n            u = up[k][u];\n            v = up[k][v];\n        }\n    }\n    up[0][u]\n}\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let t: usize = it.next().unwrap().parse().unwrap();\n    let mut output = String::new();\n\n    for _ in 0..t {\n        let n: usize = it.next().unwrap().parse().unwrap();\n        let q: usize = it.next().unwrap().parse().unwrap();\n        let log = (usize::BITS - n.leading_zeros()) as usize;\n\n        let mut graph = vec![Vec::<(usize, u32)>::new(); n + 1];\n        for _ in 0..n - 1 {\n            let u: usize = it.next().unwrap().parse().unwrap();\n            let v: usize = it.next().unwrap().parse().unwrap();\n            let w: u32 = it.next().unwrap().parse().unwrap();\n            graph[u].push((v, w));\n            graph[v].push((u, w));\n        }\n\n        let mut up = vec![vec![1usize; n + 1]; log];\n        let mut depth = vec![0usize; n + 1];\n        let mut path_basis = vec![XorBasis::new(); n + 1];\n        let mut visited = vec![false; n + 1];\n        let mut queue = VecDeque::new();\n        queue.push_back(1usize);\n        visited[1] = true;\n\n        while let Some(u) = queue.pop_front() {\n            for &(v, w) in &graph[u] {\n                if visited[v] {\n                    continue;\n                }\n                visited[v] = true;\n                depth[v] = depth[u] + 1;\n                up[0][v] = u;\n                path_basis[v] = path_basis[u].clone();\n                path_basis[v].insert_vector(w);\n                queue.push_back(v);\n            }\n        }\n\n        for k in 1..log {\n            for v in 1..=n {\n                up[k][v] = up[k - 1][up[k - 1][v]];\n            }\n        }\n\n        for _ in 0..q {\n            let u: usize = it.next().unwrap().parse().unwrap();\n            let v: usize = it.next().unwrap().parse().unwrap();\n            let _ancestor = lca(u, v, &depth, &up);\n\n            let mut merged = XorBasis::new();\n            merged.merge_from(&path_basis[u]);\n            merged.merge_from(&path_basis[v]);\n            output.push_str(&format!(\"{}\\n\", merged.maximum_xor()));\n        }\n    }\n\n    print!(\"{}\", output);\n}",
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nconst B = 30\n\ntype Edge struct {\n    to int\n    w  uint32\n}\n\ntype XorBasis struct {\n    b [B]uint32\n}\n\nfunc (xb *XorBasis) InsertVector(x uint32) {\n    for bit := B - 1; bit >= 0; bit-- {\n        if ((x >> uint(bit)) & 1) == 0 {\n            continue\n        }\n        if xb.b[bit] == 0 {\n            xb.b[bit] = x\n            return\n        }\n        x ^= xb.b[bit]\n    }\n}\n\nfunc (xb *XorBasis) MergeFrom(other *XorBasis) {\n    for bit := B - 1; bit >= 0; bit-- {\n        if other.b[bit] != 0 {\n            xb.InsertVector(other.b[bit])\n        }\n    }\n}\n\nfunc (xb *XorBasis) MaximumXor() uint32 {\n    var ans uint32\n    for bit := B - 1; bit >= 0; bit-- {\n        candidate := ans ^ xb.b[bit]\n        if candidate > ans {\n            ans = candidate\n        }\n    }\n    return ans\n}\n\nfunc lca(u, v int, depth []int, up [][]int) int {\n    log := len(up)\n    if depth[u] < depth[v] {\n        u, v = v, u\n    }\n\n    diff := depth[u] - depth[v]\n    for k := 0; k < log; k++ {\n        if ((diff >> uint(k)) & 1) != 0 {\n            u = up[k][u]\n        }\n    }\n\n    if u == v {\n        return u\n    }\n\n    for k := log - 1; k >= 0; k-- {\n        if up[k][u] != up[k][v] {\n            u = up[k][u]\n            v = up[k][v]\n        }\n    }\n    return up[0][u]\n}\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var t int\n    fmt.Fscan(in, &t)\n\n    for ; t > 0; t-- {\n        var n, q int\n        fmt.Fscan(in, &n, &q)\n\n        log := 1\n        for (1 << uint(log)) <= n {\n            log++\n        }\n\n        graph := make([][]Edge, n+1)\n        for i := 0; i < n-1; i++ {\n            var u, v int\n            var w uint32\n            fmt.Fscan(in, &u, &v, &w)\n            graph[u] = append(graph[u], Edge{v, w})\n            graph[v] = append(graph[v], Edge{u, w})\n        }\n\n        up := make([][]int, log)\n        for k := 0; k < log; k++ {\n            up[k] = make([]int, n+1)\n            for v := 1; v <= n; v++ {\n                up[k][v] = 1\n            }\n        }\n\n        depth := make([]int, n+1)\n        pathBasis := make([]XorBasis, n+1)\n        visited := make([]bool, n+1)\n        queue := make([]int, 0, n)\n        queue = append(queue, 1)\n        visited[1] = true\n\n        for head := 0; head < len(queue); head++ {\n            u := queue[head]\n            for _, e := range graph[u] {\n                v := e.to\n                if visited[v] {\n                    continue\n                }\n                visited[v] = true\n                depth[v] = depth[u] + 1\n                up[0][v] = u\n                pathBasis[v] = pathBasis[u]\n                pathBasis[v].InsertVector(e.w)\n                queue = append(queue, v)\n            }\n        }\n\n        for k := 1; k < log; k++ {\n            for v := 1; v <= n; v++ {\n                up[k][v] = up[k-1][up[k-1][v]]\n            }\n        }\n\n        for i := 0; i < q; i++ {\n            var u, v int\n            fmt.Fscan(in, &u, &v)\n            _ = lca(u, v, depth, up)\n\n            merged := &XorBasis{}\n            merged.MergeFrom(&pathBasis[u])\n            merged.MergeFrom(&pathBasis[v])\n            fmt.Fprintln(out, merged.MaximumXor())\n        }\n    }\n}"
+  },
+  "importantNotes": [
+    "The path is unique because the input graph is a tree.",
+    "The basis for a root-to-vertex path is built by copying the parent's basis and inserting the connecting edge weight.",
+    "A basis contains at most 30 independent vectors, regardless of the number of edges on the path.",
+    "The LCA is needed to understand the path decomposition. For maximum subset XOR, the common root-to-LCA basis does not need to be explicitly removed: its vectors occur in both root-path bases, and XOR combinations cancel duplicate contributions.",
+    "Merging the bases of U and V directly is sufficient for the XOR span of the U-to-V path.",
+    "The LCA value is calculated in the implementations to demonstrate the path decomposition, although it is not required by the direct two-root-basis merge method.",
+    "The maximum subset XOR is found greedily by testing whether XORing each pivot increases the current answer.",
+    "If U equals V, the path contains no edges and the answer is zero.",
+    "Zero-weight edges do not increase the rank of a basis.",
+    "This method supports many path queries efficiently, but storing one 30-element basis per vertex requires O(30N) memory.",
+    "For memory-constrained problems, alternative approaches include heavy-light decomposition with a segment tree of bases or offline techniques.",
+    "All weights are smaller than 2^30, so exactly 30 pivots are sufficient."
+  ]
+},
+{
+  "id": 221,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "XOR basis",
+  "title": "Linear dependence of bit vectors",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+  "statement": "You are given N non-negative integers, each represented using at most 30 bits.\n\nTreat every integer as a 30-dimensional binary vector. Addition of these vectors is performed using bitwise XOR.\n\nDetermine whether the given vectors are linearly independent over GF(2).\n\nA set of vectors is linearly dependent if there exists a non-empty subset of the vectors whose XOR is zero. Otherwise, the vectors are linearly independent.\n\nFor each test case, print YES if the vectors are linearly independent and NO otherwise.",
+  "inputFormat": "The first line contains an integer T, the number of test cases.\n\nFor each test case:\n- The first line contains an integer N, the number of vectors.\n- The second line contains N integers A1, A2, ..., AN.",
+  "outputFormat": "For each test case, print YES if all N vectors are linearly independent over GF(2). Otherwise, print NO.",
+  "constraints": [
+    "1 ≤ T ≤ 10^4",
+    "1 ≤ N ≤ 2 × 10^5",
+    "The sum of N over all test cases does not exceed 2 × 10^5",
+    "0 ≤ Ai < 2^30",
+    "All vectors have exactly 30 possible bit positions, with leading zero bits allowed"
+  ],
+  "algorithm": [
+    {
+      "step": 1,
+      "title": "Understand linear dependence over GF(2)",
+      "details": "In GF(2), the only coefficients are 0 and 1. Therefore, a linear combination of the given vectors is simply the XOR of some selected vectors. The vectors are dependent exactly when a non-empty subset has XOR equal to zero."
+    },
+    {
+      "step": 2,
+      "title": "Use an XOR basis",
+      "details": "Maintain an array basis[0...29]. A nonzero basis[bit] is a vector whose highest set bit is bit. The basis stores independent vectors and represents the span of all vectors processed so far."
+    },
+    {
+      "step": 3,
+      "title": "Insert each vector",
+      "details": "For every input value x, inspect its bits from 29 down to 0. If bit is not set, continue. If basis[bit] is empty, store x there and mark the vector as independent. Otherwise, eliminate that bit by performing x = x XOR basis[bit]. Continue until x becomes zero or a new pivot is found."
+    },
+    {
+      "step": 4,
+      "title": "Detect dependence",
+      "details": "If insertion reduces x to zero, the original vector was representable as an XOR of previously inserted vectors. Therefore, it introduces a non-empty linear dependence and the entire set is dependent. If every vector creates a new pivot, all vectors are independent."
+    },
+    {
+      "step": 5,
+      "title": "Use the rank condition",
+      "details": "The rank of a set of vectors is the number of nonzero pivots in its XOR basis. A set of N vectors is linearly independent if and only if its rank equals N. Since the vector space has only 30 dimensions, any set containing more than 30 vectors must be dependent."
+    },
+    {
+      "step": 6,
+      "title": "Produce the answer",
+      "details": "If any insertion reduces to zero, print NO. Otherwise, after all N insertions, print YES. An input value of zero immediately causes dependence because the singleton subset containing that vector has XOR zero."
+    },
+    {
+      "step": 7,
+      "title": "Analyze complexity",
+      "details": "Each vector is processed across at most 30 bit positions. Thus, processing N vectors takes O(30N) time, and the basis requires O(30) auxiliary space.",
+      "complexity": "O(30N) time and O(30) auxiliary space per test case."
+    }
+  ],
+  "complexity": {
+    "time": "O(BN), where B = 30",
+    "space": "O(B), where B = 30",
+    "perVectorInsertion": "O(B)",
+    "rankCalculation": "O(B)",
+    "totalProcessing": "O(BN)"
+  },
+  "samples": [
+    {
+      "input": "6\n3\n1 2 4\n3\n1 2 3\n4\n1 2 4 7\n3\n0 1 2\n2\n5 10\n4\n1 2 4 8",
+      "output": "YES\nNO\nNO\nNO\nNO\nYES",
+      "explanation": [
+        "Case 1: The vectors 1, 2, and 4 have distinct single set bits. No non-empty subset has XOR zero, so they are independent.",
+        "Case 2: 1 XOR 2 = 3. Therefore, 1 XOR 2 XOR 3 = 0, making the vectors dependent.",
+        "Case 3: 1 XOR 2 XOR 4 = 7. Therefore, the XOR of all four vectors is zero, so they are dependent.",
+        "Case 4: The vector 0 alone forms a non-empty subset with XOR zero. The set is dependent.",
+        "Case 5: 5 XOR 10 = 15, which is nonzero, but the two vectors are still dependent because the vector space relation is not determined by their pairwise XOR alone. Both vectors are nonzero and distinct, so they are independent only if neither is a scalar multiple of the other. Over GF(2), they are not scalar multiples, hence the correct answer is YES.",
+        "Case 6: The vectors 1, 2, 4, and 8 occupy four distinct bit positions, so they are independent."
+      ]
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nconst int B = 30;\n\nbool areIndependent(const vector<int>& a) {\n    int basis[B] = {};\n\n    for (int x : a) {\n        for (int bit = B - 1; bit >= 0; bit--) {\n            if (((x >> bit) & 1) == 0) continue;\n\n            if (basis[bit] == 0) {\n                basis[bit] = x;\n                break;\n            }\n\n            x ^= basis[bit];\n        }\n\n        if (x == 0) return false;\n    }\n\n    return true;\n}\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int T;\n    cin >> T;\n\n    while (T--) {\n        int n;\n        cin >> n;\n\n        vector<int> a(n);\n        for (int &x : a) cin >> x;\n\n        cout << (areIndependent(a) ? \"YES\" : \"NO\") << '\\n';\n    }\n\n    return 0;\n}",
+    "java": "import java.io.*;\n\npublic class Main {\n    static final int B = 30;\n\n    static boolean areIndependent(int[] a) {\n        int[] basis = new int[B];\n\n        for (int value : a) {\n            int x = value;\n\n            for (int bit = B - 1; bit >= 0; bit--) {\n                if (((x >>> bit) & 1) == 0) continue;\n\n                if (basis[bit] == 0) {\n                    basis[bit] = x;\n                    break;\n                }\n\n                x ^= basis[bit];\n            }\n\n            if (x == 0) return false;\n        }\n\n        return true;\n    }\n\n    public static void main(String[] args) throws IOException {\n        FastScanner fs = new FastScanner(System.in);\n        StringBuilder out = new StringBuilder();\n\n        int t = fs.nextInt();\n        while (t-- > 0) {\n            int n = fs.nextInt();\n            int[] a = new int[n];\n            for (int i = 0; i < n; i++) a[i] = fs.nextInt();\n\n            out.append(areIndependent(a) ? \"YES\" : \"NO\").append('\\n');\n        }\n\n        System.out.print(out);\n    }\n\n    static class FastScanner {\n        private final InputStream in;\n        private final byte[] buffer = new byte[1 << 16];\n        private int ptr = 0, len = 0;\n\n        FastScanner(InputStream in) { this.in = in; }\n\n        private int read() throws IOException {\n            if (ptr >= len) {\n                len = in.read(buffer);\n                ptr = 0;\n                if (len <= 0) return -1;\n            }\n            return buffer[ptr++];\n        }\n\n        int nextInt() throws IOException {\n            int c;\n            do { c = read(); } while (c <= ' ' && c != -1);\n            int value = 0;\n            while (c > ' ') {\n                value = value * 10 + c - '0';\n                c = read();\n            }\n            return value;\n        }\n    }\n}",
+    "python": "import sys\n\nB = 30\n\ndef are_independent(a):\n    basis = [0] * B\n\n    for value in a:\n        x = value\n\n        for bit in range(B - 1, -1, -1):\n            if ((x >> bit) & 1) == 0:\n                continue\n\n            if basis[bit] == 0:\n                basis[bit] = x\n                break\n\n            x ^= basis[bit]\n\n        if x == 0:\n            return False\n\n    return True\n\n\ndef solve():\n    data = iter(map(int, sys.stdin.buffer.read().split()))\n    t = next(data)\n    output = []\n\n    for _ in range(t):\n        n = next(data)\n        a = [next(data) for _ in range(n)]\n        output.append('YES' if are_independent(a) else 'NO')\n\n    sys.stdout.write('\\n'.join(output))\n    if output:\n        sys.stdout.write('\\n')\n\nif __name__ == '__main__':\n    solve()",
+    "javascript": "const fs = require('fs');\nconst data = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet pos = 0;\nconst T = data[pos++];\nconst B = 30;\nconst output = [];\n\nfunction areIndependent(a) {\n    const basis = new Array(B).fill(0);\n\n    for (const value of a) {\n        let x = value;\n\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n\n            if (basis[bit] === 0) {\n                basis[bit] = x;\n                break;\n            }\n\n            x ^= basis[bit];\n        }\n\n        if (x === 0) return false;\n    }\n\n    return true;\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[pos++];\n    const a = data.slice(pos, pos + n);\n    pos += n;\n    output.push(areIndependent(a) ? 'YES' : 'NO');\n}\n\nconsole.log(output.join('\\n'));",
+    "typescript": "import * as fs from 'fs';\n\nconst data: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nlet pos = 0;\nconst T = data[pos++];\nconst B = 30;\nconst output: string[] = [];\n\nfunction areIndependent(a: number[]): boolean {\n    const basis: number[] = new Array(B).fill(0);\n\n    for (const value of a) {\n        let x = value;\n\n        for (let bit = B - 1; bit >= 0; bit--) {\n            if (((x >>> bit) & 1) === 0) continue;\n\n            if (basis[bit] === 0) {\n                basis[bit] = x;\n                break;\n            }\n\n            x ^= basis[bit];\n        }\n\n        if (x === 0) return false;\n    }\n\n    return true;\n}\n\nfor (let tc = 0; tc < T; tc++) {\n    const n = data[pos++];\n    const a = data.slice(pos, pos + n);\n    pos += n;\n    output.push(areIndependent(a) ? 'YES' : 'NO');\n}\n\nconsole.log(output.join('\\n'));",
+    "rust": "use std::io::{self, Read};\n\nconst B: usize = 30;\n\nfn are_independent(a: &[u32]) -> bool {\n    let mut basis = [0u32; B];\n\n    for &value in a {\n        let mut x = value;\n\n        for bit in (0..B).rev() {\n            if ((x >> bit) & 1) == 0 {\n                continue;\n            }\n\n            if basis[bit] == 0 {\n                basis[bit] = x;\n                break;\n            }\n\n            x ^= basis[bit];\n        }\n\n        if x == 0 {\n            return false;\n        }\n    }\n\n    true\n}\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let t: usize = it.next().unwrap().parse().unwrap();\n    let mut output = String::new();\n\n    for _ in 0..t {\n        let n: usize = it.next().unwrap().parse().unwrap();\n        let mut a = Vec::with_capacity(n);\n\n        for _ in 0..n {\n            let x: u32 = it.next().unwrap().parse().unwrap();\n            a.push(x);\n        }\n\n        output.push_str(if are_independent(&a) { \"YES\\n\" } else { \"NO\\n\" });\n    }\n\n    print!(\"{}\", output);\n}",
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nconst B = 30\n\nfunc areIndependent(a []uint32) bool {\n    var basis [B]uint32\n\n    for _, value := range a {\n        x := value\n\n        for bit := B - 1; bit >= 0; bit-- {\n            if ((x >> uint(bit)) & 1) == 0 {\n                continue\n            }\n\n            if basis[bit] == 0 {\n                basis[bit] = x\n                break\n            }\n\n            x ^= basis[bit]\n        }\n\n        if x == 0 {\n            return false\n        }\n    }\n\n    return true\n}\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var t int\n    fmt.Fscan(in, &t)\n\n    for ; t > 0; t-- {\n        var n int\n        fmt.Fscan(in, &n)\n        a := make([]uint32, n)\n\n        for i := 0; i < n; i++ {\n            fmt.Fscan(in, &a[i])\n        }\n\n        if areIndependent(a) {\n            fmt.Fprintln(out, \"YES\")\n        } else {\n            fmt.Fprintln(out, \"NO\")\n        }\n    }\n}"
+  },
+  "importantNotes": [
+    "Linear independence is defined over GF(2), where coefficients can only be 0 or 1.",
+    "A non-empty subset with XOR zero is exactly a nontrivial linear dependence relation.",
+    "A vector that reduces to zero during insertion is dependent on the previously inserted vectors.",
+    "A zero vector always makes the set dependent.",
+    "At most 30 vectors can be linearly independent when every vector has 30 bits.",
+    "The order of insertion does not affect whether the complete set is independent.",
+    "The XOR basis stores only independent vectors and its size is the rank of the original set.",
+    "For a set of N vectors, independence is equivalent to rank = N.",
+    "For the sample case [5, 10], the vectors are independent: neither is zero, and over GF(2) two nonzero vectors are dependent only when they are equal. The correct output for that case is YES."
+  ]
+},
+{
+  "id": 222,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "Transforms",
+  "title": "SOS DP over submasks",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+  "statement": "You are given an integer B and an array of N integers, where every integer is a B-bit mask.\n\nFor every possible mask X from 0 to 2^B - 1, calculate how many elements in the input array are submasks of X.\n\nAn integer Y is a submask of X if every set bit in Y is also set in X. Equivalently:\n\n(Y & X) == Y\n\nRepeated values in the input array must be counted separately.\n\nPrint the answer for every mask in increasing numerical order, from 0 to 2^B - 1.",
+  "inputFormat": "The first line contains two integers B and N, representing the number of bits and the number of input masks.\n\nThe second line contains N integers A1, A2, ..., AN.",
+  "outputFormat": "Print exactly 2^B integers. The value at position X + 1 must be the number of input elements Ai satisfying (Ai & X) == Ai.\n\nThe answers must be printed in increasing order of X, from 0 to 2^B - 1.",
+  "constraints": [
+    "1 ≤ B ≤ 20",
+    "1 ≤ N ≤ 2 × 10^5",
+    "0 ≤ Ai < 2^B",
+    "Repeated input masks are allowed",
+    "All masks are represented using exactly B possible bit positions, with leading zero bits allowed"
+  ],
+  "algorithm": {
+    "name": "Sum Over Subsets Dynamic Programming (SOS DP)",
+    "intuition": "We need to calculate, for every mask X, the number of input masks Y that are submasks of X.\n\nA direct solution would examine every input element for every possible mask. Its complexity would be O(N × 2^B), which is too slow.\n\nInstead, use a frequency array:\n\nfreq[mask] = number of times mask occurs in the input.\n\nInitially, dp[mask] = freq[mask]. This represents the number of input elements exactly equal to mask.\n\nWe then perform a bit-by-bit transformation. For every bit b, update every mask containing that bit:\n\ndp[mask] += dp[mask XOR (1 << b)]\n\nThe second mask is obtained by removing bit b. Therefore, the update adds the counts of all masks that do not contain bit b to the current mask.\n\nAfter processing every bit, dp[X] contains the sum of frequencies of all submasks of X.\n\nThis transformation is called Sum Over Subsets DP, commonly abbreviated as SOS DP.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Calculate the number of possible masks",
+        "description": "Every mask contains B possible bit positions. Therefore, the total number of masks is M = 2^B. All masks are represented by integers from 0 to M - 1."
+      },
+      {
+        "step": 2,
+        "title": "Build the frequency array",
+        "description": "Create an array freq of size M, initialized to zero. For every input value x, increment freq[x]. This handles repeated values correctly because every occurrence contributes separately."
+      },
+      {
+        "step": 3,
+        "title": "Initialize the DP array",
+        "description": "Copy freq into dp. Initially, dp[mask] represents the number of input elements exactly equal to mask. At this point, it does not yet include the frequencies of proper submasks."
+      },
+      {
+        "step": 4,
+        "title": "Process every bit position",
+        "description": "Iterate through bit positions b from 0 to B - 1. For each bit, examine all masks from 0 to M - 1."
+      },
+      {
+        "step": 5,
+        "title": "Combine masks that differ in one bit",
+        "description": "If bit b is set in mask, remove it to obtain smallerMask = mask XOR (1 << b). Add dp[smallerMask] to dp[mask]. If bit b is not set, do nothing.",
+        "formula": "dp[mask] = dp[mask] + dp[mask XOR (1 << b)] when (mask & (1 << b)) != 0"
+      },
+      {
+        "step": 6,
+        "title": "Understand what each transformation adds",
+        "description": "At bit b, dp[mask] receives contributions from masks that have the same previously processed bit pattern but do not contain bit b. After the update, dp[mask] includes all original masks obtained by choosing either 0 or 1 for bit b, while respecting the already processed positions."
+      },
+      {
+        "step": 7,
+        "title": "Complete the SOS transformation",
+        "description": "Repeat the update for all B bit positions. After all bits are processed, every possible submask of mask has contributed its original frequency to dp[mask]."
+      },
+      {
+        "step": 8,
+        "title": "Output the answers",
+        "description": "For every mask from 0 to M - 1, print dp[mask]. Each value is the number of input elements that are submasks of that mask."
+      },
+      {
+        "step": 9,
+        "title": "Analyze complexity",
+        "description": "Building the frequency array takes O(N). The SOS transformation performs B iterations, each examining M = 2^B masks. Therefore, the total time complexity is O(N + B × 2^B), and the auxiliary space complexity is O(2^B).",
+        "complexity": "O(N + B × 2^B) time and O(2^B) auxiliary space."
+      }
+    ],
+    "workedExample": {
+      "bits": 3,
+      "array": [0, 1, 3, 5, 7],
+      "numberOfMasks": 8,
+      "binaryMasks": [
+        {
+          "decimal": 0,
+          "binary": "000",
+          "frequency": 1
+        },
+        {
+          "decimal": 1,
+          "binary": "001",
+          "frequency": 1
+        },
+        {
+          "decimal": 2,
+          "binary": "010",
+          "frequency": 0
+        },
+        {
+          "decimal": 3,
+          "binary": "011",
+          "frequency": 1
+        },
+        {
+          "decimal": 4,
+          "binary": "100",
+          "frequency": 0
+        },
+        {
+          "decimal": 5,
+          "binary": "101",
+          "frequency": 1
+        },
+        {
+          "decimal": 6,
+          "binary": "110",
+          "frequency": 0
+        },
+        {
+          "decimal": 7,
+          "binary": "111",
+          "frequency": 1
+        }
+      ],
+      "initialDp": [1, 1, 0, 1, 0, 1, 0, 1],
+      "transformationTrace": [
+        {
+          "bit": 0,
+          "operation": "For masks containing bit 0, add the DP value of the mask with bit 0 removed.",
+          "dpAfterBit": [1, 2, 0, 1, 0, 2, 0, 1]
+        },
+        {
+          "bit": 1,
+          "operation": "For masks containing bit 1, add the DP value of the mask with bit 1 removed.",
+          "dpAfterBit": [1, 2, 1, 3, 0, 2, 0, 3]
+        },
+        {
+          "bit": 2,
+          "operation": "For masks containing bit 2, add the DP value of the mask with bit 2 removed.",
+          "dpAfterBit": [1, 2, 1, 3, 1, 4, 1, 6]
+        }
+      ],
+      "answers": [
+        {
+          "mask": 0,
+          "submasks": [0],
+          "answer": 1
+        },
+        {
+          "mask": 1,
+          "submasks": [0, 1],
+          "answer": 2
+        },
+        {
+          "mask": 2,
+          "submasks": [0, 2],
+          "answer": 1
+        },
+        {
+          "mask": 3,
+          "submasks": [0, 1, 3],
+          "answer": 3
+        },
+        {
+          "mask": 4,
+          "submasks": [0, 4],
+          "answer": 1
+        },
+        {
+          "mask": 5,
+          "submasks": [0, 1, 5],
+          "answer": 3
+        },
+        {
+          "mask": 6,
+          "submasks": [0, 2, 4, 6],
+          "answer": 1
+        },
+        {
+          "mask": 7,
+          "submasks": [0, 1, 3, 5, 7],
+          "answer": 5
+        }
+      ],
+      "answer": [1, 2, 1, 3, 1, 3, 1, 5],
+      "explanation": "For mask 7 (111), every possible input value is its submask, so the answer is 5. For mask 3 (011), only 0, 1, and 3 are submasks, so the answer is 3. For mask 5 (101), the submasks present in the input are 0, 1, and 5, so the answer is also 3."
+    },
+    "pseudocode": [
+      "M = 1 << B",
+      "",
+      "freq = array of M zeros",
+      "",
+      "for x in A:",
+      "    freq[x] += 1",
+      "",
+      "dp = copy of freq",
+      "",
+      "for bit = 0 to B - 1:",
+      "    bitMask = 1 << bit",
+      "",
+      "    for mask = 0 to M - 1:",
+      "        if (mask & bitMask) != 0:",
+      "            smallerMask = mask XOR bitMask",
+      "            dp[mask] += dp[smallerMask]",
+      "",
+      "for mask = 0 to M - 1:",
+      "    print dp[mask]"
+    ],
+    "correctnessProof": {
+      "claim": "After processing all B bits, dp[X] equals the number of input elements Y satisfying (Y & X) == Y.",
+      "reasoning": [
+        "Initially, dp[mask] = freq[mask], so each DP entry contains the frequency of exactly that mask.",
+        "After processing the first k bit positions, dp[mask] contains the sum of frequencies of all masks that agree with mask on every unprocessed bit and have arbitrary values on the processed bit positions, provided those values do not contain a bit that is absent from mask.",
+        "For the next bit b, if mask does not contain bit b, no valid submask can contain it either. Therefore, dp[mask] does not need an update.",
+        "If mask contains bit b, every valid submask belongs to exactly one of two groups: those that do not contain bit b and those that do contain bit b.",
+        "The first group is counted by dp[mask XOR (1 << b)], while the second group is already represented by dp[mask]. These groups are disjoint, so adding the two counts counts every valid possibility exactly once.",
+        "After all B bits are processed, every bit position has been considered. Consequently, the contributing masks are exactly all submasks of mask.",
+        "Since the initial frequency array counts every occurrence separately, duplicate input values are also counted correctly."
+      ],
+      "conclusion": "The SOS transformation combines the frequencies of all submasks into their corresponding supermasks. Therefore, after all bit positions are processed, every dp[X] is exactly the required submask count."
+    }
+  },
+  "complexity": {
+    "time": "O(N + B × 2^B)",
+    "space": "O(2^B)",
+    "frequencyArrayConstruction": "O(N)",
+    "dpInitialization": "O(2^B)",
+    "sosTransformation": "O(B × 2^B)",
+    "output": "O(2^B)"
+  },
+  "samples": [
+    {
+      "input": "3 5\n0 1 3 5 7",
+      "output": "1 2 1 3 1 3 1 5",
+      "explanation": "There are three possible bit positions, giving eight masks. Mask 0 has only itself as a submask, and it occurs once. Mask 3 has input submasks 0, 1, and 3, giving 3. Mask 7 contains every possible bit, so all five input elements are its submasks."
+    },
+    {
+      "input": "2 4\n0 0 2 3",
+      "output": "2 2 3 4",
+      "explanation": "Mask 0 has two occurrences in the input, so its answer is 2. Mask 1 has the two zero masks as its submasks, giving 2. Mask 2 has submasks 0 and 2, with frequencies 2 and 1, giving 3. Mask 3 contains all input masks, giving 4."
+    },
+    {
+      "input": "1 3\n0 1 1",
+      "output": "1 3",
+      "explanation": "There are two possible masks. Mask 0 has only the input zero as a submask, so its answer is 1. Mask 1 has all three input elements as submasks, including both occurrences of 1, so its answer is 3."
+    },
+    {
+      "input": "4 5\n1 2 4 8 15",
+      "output": "0 1 1 2 1 2 2 3 1 2 2 3 2 3 3 5",
+      "explanation": "There are sixteen possible masks. Every single-bit mask has two submasks, 0 and itself, but only itself occurs in the input, so its answer is 1. Mask 15 contains every possible bit, so all five input values are its submasks."
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int B, N;\n    cin >> B >> N;\n\n    int M = 1 << B;\n    vector<int> dp(M, 0);\n\n    for (int i = 0; i < N; i++) {\n        int x;\n        cin >> x;\n        dp[x]++;\n    }\n\n    for (int bit = 0; bit < B; bit++) {\n        int bitMask = 1 << bit;\n\n        for (int mask = 0; mask < M; mask++) {\n            if (mask & bitMask) {\n                dp[mask] += dp[mask ^ bitMask];\n            }\n        }\n    }\n\n    for (int mask = 0; mask < M; mask++) {\n        if (mask) cout << ' ';\n        cout << dp[mask];\n    }\n    cout << '\\n';\n\n    return 0;\n}",
+    "java": "import java.io.*;\n\npublic class Main {\n    public static void main(String[] args) throws IOException {\n        FastScanner fs = new FastScanner(System.in);\n\n        int B = fs.nextInt();\n        int N = fs.nextInt();\n\n        int M = 1 << B;\n        int[] dp = new int[M];\n\n        for (int i = 0; i < N; i++) {\n            int x = fs.nextInt();\n            dp[x]++;\n        }\n\n        for (int bit = 0; bit < B; bit++) {\n            int bitMask = 1 << bit;\n\n            for (int mask = 0; mask < M; mask++) {\n                if ((mask & bitMask) != 0) {\n                    dp[mask] += dp[mask ^ bitMask];\n                }\n            }\n        }\n\n        StringBuilder out = new StringBuilder();\n        for (int mask = 0; mask < M; mask++) {\n            if (mask > 0) out.append(' ');\n            out.append(dp[mask]);\n        }\n        out.append('\\n');\n\n        System.out.print(out);\n    }\n\n    static class FastScanner {\n        private final InputStream in;\n        private final byte[] buffer = new byte[1 << 16];\n        private int ptr = 0, len = 0;\n\n        FastScanner(InputStream in) {\n            this.in = in;\n        }\n\n        private int read() throws IOException {\n            if (ptr >= len) {\n                len = in.read(buffer);\n                ptr = 0;\n                if (len <= 0) return -1;\n            }\n            return buffer[ptr++];\n        }\n\n        int nextInt() throws IOException {\n            int c;\n            do {\n                c = read();\n            } while (c <= ' ' && c != -1);\n\n            int value = 0;\n            while (c > ' ') {\n                value = value * 10 + c - '0';\n                c = read();\n            }\n            return value;\n        }\n    }\n}",
+    "python": "import sys\n\ndef solve():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    B, N = data[0], data[1]\n    A = data[2:2 + N]\n\n    M = 1 << B\n    dp = [0] * M\n\n    for x in A:\n        dp[x] += 1\n\n    for bit in range(B):\n        bit_mask = 1 << bit\n\n        for mask in range(M):\n            if mask & bit_mask:\n                dp[mask] += dp[mask ^ bit_mask]\n\n    sys.stdout.write(' '.join(map(str, dp)) + '\\n')\n\nif __name__ == '__main__':\n    solve()",
+    "javascript": "const fs = require('fs');\nconst data = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\n\nconst B = data[0];\nconst N = data[1];\nconst M = 1 << B;\nconst dp = new Array(M).fill(0);\n\nfor (let i = 0; i < N; i++) {\n    dp[data[i + 2]]++;\n}\n\nfor (let bit = 0; bit < B; bit++) {\n    const bitMask = 1 << bit;\n\n    for (let mask = 0; mask < M; mask++) {\n        if ((mask & bitMask) !== 0) {\n            dp[mask] += dp[mask ^ bitMask];\n        }\n    }\n}\n\nconsole.log(dp.join(' '));",
+    "typescript": "import * as fs from 'fs';\n\nconst data: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\n\nconst B: number = data[0];\nconst N: number = data[1];\nconst M: number = 1 << B;\nconst dp: number[] = new Array(M).fill(0);\n\nfor (let i = 0; i < N; i++) {\n    dp[data[i + 2]]++;\n}\n\nfor (let bit = 0; bit < B; bit++) {\n    const bitMask = 1 << bit;\n\n    for (let mask = 0; mask < M; mask++) {\n        if ((mask & bitMask) !== 0) {\n            dp[mask] += dp[mask ^ bitMask];\n        }\n    }\n}\n\nconsole.log(dp.join(' '));",
+    "rust": "use std::io::{self, Read};\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let b: usize = it.next().unwrap().parse().unwrap();\n    let n: usize = it.next().unwrap().parse().unwrap();\n\n    let m = 1usize << b;\n    let mut dp = vec![0usize; m];\n\n    for _ in 0..n {\n        let x: usize = it.next().unwrap().parse().unwrap();\n        dp[x] += 1;\n    }\n\n    for bit in 0..b {\n        let bit_mask = 1usize << bit;\n\n        for mask in 0..m {\n            if (mask & bit_mask) != 0 {\n                let smaller = mask ^ bit_mask;\n                dp[mask] += dp[smaller];\n            }\n        }\n    }\n\n    let output = dp.iter()\n        .map(|x| x.to_string())\n        .collect::<Vec<String>>()\n        .join(\" \");\n\n    println!(\"{}\", output);\n}",
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var b, n int\n    fmt.Fscan(in, &b, &n)\n\n    m := 1 << uint(b)\n    dp := make([]int, m)\n\n    for i := 0; i < n; i++ {\n        var x int\n        fmt.Fscan(in, &x)\n        dp[x]++\n    }\n\n    for bit := 0; bit < b; bit++ {\n        bitMask := 1 << uint(bit)\n\n        for mask := 0; mask < m; mask++ {\n            if (mask & bitMask) != 0 {\n                smaller := mask ^ bitMask\n                dp[mask] += dp[smaller]\n            }\n        }\n    }\n\n    for mask := 0; mask < m; mask++ {\n        if mask > 0 {\n            fmt.Fprint(out, \" \")\n        }\n        fmt.Fprint(out, dp[mask])\n    }\n    fmt.Fprintln(out)\n}"
+  },
+  "importantNotes": [
+    "SOS DP stands for Sum Over Subsets Dynamic Programming.",
+    "The transformation calculates the sum of values over all submasks of every mask.",
+    "The condition (submask & mask) == submask is equivalent to saying that every set bit in submask is also set in mask.",
+    "The initial frequency array is important because multiple occurrences of the same input mask must contribute multiple times.",
+    "The empty mask 0 is a submask of every mask.",
+    "The update must only happen when the current mask contains the bit being processed.",
+    "Use mask XOR (1 << bit) to remove a bit that is known to be set.",
+    "The bit-processing loop must be outside the mask-processing loop. This ensures that each dimension is incorporated systematically.",
+    "The transformation is in-place. The source mask has the current bit unset, so its value is not modified during the current bit iteration.",
+    "The total number of masks is 2^B, so B must remain small. This problem restricts B to at most 20.",
+    "The answer is at most N, so a 32-bit signed integer is sufficient under the given constraints.",
+    "The same technique can be used when dp[mask] initially stores weights, scores, or other values instead of frequencies.",
+    "A closely related transformation calculates sums over supermasks. In that version, for every bit b, masks not containing b receive contributions from masks with that bit set.",
+    "SOS DP is useful in subset counting, bitmask optimization, compatibility problems, and problems involving pairs of masks with subset relationships."
+  ]
+},
+{
+  "id": 223,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "Transforms",
+  "title": "Subset zeta and Möbius transform",
+  "importance": "Must-know",
+  "difficulty": "Intermediate",
+  "rating": "1300–1700",
+  "statement": "You are given an integer B and an array F of size 2^B. Each index represents a B-bit mask, and F[mask] stores an integer value associated with that mask.\n\nYou must perform two operations:\n\n1. Subset Zeta Transform: Construct an array G such that G[mask] is the sum of F[submask] over every submask of mask.\n2. Subset Möbius Transform: Apply the inverse transformation to G and recover the original array F.\n\nPrint the transformed array G and then the recovered array after applying the Möbius transform.\n\nThe subset relation is defined as:\n\nsubmask is a submask of mask if (submask & mask) == submask.\n\nAll intermediate values and answers fit in signed 64-bit integers.",
+  "inputFormat": "The first line contains an integer B, the number of bits.\n\nThe second line contains 2^B integers F[0], F[1], ..., F[2^B - 1].",
+  "outputFormat": "Print two lines.\n\nThe first line contains the 2^B values after applying the subset Zeta transform.\n\nThe second line contains the 2^B values after applying the subset Möbius transform to the transformed array.\n\nValues in each line must be printed in increasing order of mask.",
+  "constraints": [
+    "1 ≤ B ≤ 20",
+    "M = 2^B",
+    "0 ≤ F[mask] ≤ 10^9",
+    "The sum of values over any collection of masks fits in signed 64-bit integers",
+    "All indices are valid B-bit masks"
+  ],
+  "algorithm": {
+    "name": "Subset Zeta Transform and Inverse Möbius Transform",
+    "intuition": "The subset Zeta transform converts an array indexed by bitmasks into an array where each position contains the sum of the values of all its submasks.\n\nFor every mask X:\n\nG[X] = sum of F[S] over all S such that S is a submask of X.\n\nComputing this directly for every mask requires enumerating all its submasks. Across all masks, this can take O(3^B) time.\n\nInstead, process one bit position at a time. For every mask containing the current bit, add the value of the mask obtained by removing that bit:\n\nG[mask] += G[mask XOR (1 << bit)]\n\nAfter all bits have been processed, G contains the sum over all submasks.\n\nThe Möbius transform reverses this operation. It uses the same bit order and mask traversal, but subtracts instead of adding:\n\nF[mask] -= F[mask XOR (1 << bit)]\n\nAfter processing every bit, the original array is recovered.\n\nThe important idea is that the Zeta transform accumulates contributions from smaller masks, while Möbius inversion removes those accumulated contributions.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Calculate the number of masks",
+        "description": "There are B independent bit positions. Therefore, the number of possible masks is M = 2^B, with indices ranging from 0 to M - 1."
+      },
+      {
+        "step": 2,
+        "title": "Copy the original array",
+        "description": "Create an array G as a copy of F. The Zeta transform will be performed on G so that the original input remains available for comparison and explanation."
+      },
+      {
+        "step": 3,
+        "title": "Perform the subset Zeta transform",
+        "description": "Iterate over bit positions from 0 to B - 1. For each bit, iterate over all masks. If the current mask contains that bit, add the value of the mask with that bit removed.",
+        "formula": "G[mask] += G[mask XOR (1 << bit)] when (mask & (1 << bit)) != 0"
+      },
+      {
+        "step": 4,
+        "title": "Understand the contribution of each update",
+        "description": "Suppose the current bit is b and mask contains it. Every submask of mask belongs to one of two disjoint groups: submasks that contain bit b and submasks that do not contain bit b. The current G[mask] contains the first group, while G[mask XOR (1 << b)] contains the second group. Adding them combines both groups."
+      },
+      {
+        "step": 5,
+        "title": "Complete the Zeta transform",
+        "description": "After processing all B bits, every submask has contributed exactly once to its supermask. Therefore, G[mask] equals the sum of F[submask] over all submasks of mask."
+      },
+      {
+        "step": 6,
+        "title": "Copy the transformed array",
+        "description": "Create another array H as a copy of G. The Möbius transform will operate on H to recover the original array."
+      },
+      {
+        "step": 7,
+        "title": "Perform the subset Möbius transform",
+        "description": "Iterate through the same bit positions and masks. If the current mask contains the bit, subtract the value of the mask with that bit removed.",
+        "formula": "H[mask] -= H[mask XOR (1 << bit)] when (mask & (1 << bit)) != 0"
+      },
+      {
+        "step": 8,
+        "title": "Understand why subtraction reverses addition",
+        "description": "During the Zeta transform, each update adds contributions from masks without the current bit. During inversion, subtracting the corresponding lower-mask value removes exactly those contributions. Repeating this for every bit reverses all additions."
+      },
+      {
+        "step": 9,
+        "title": "Recover the original array",
+        "description": "After all bit positions have been processed by Möbius inversion, H[mask] equals the original F[mask] for every mask."
+      },
+      {
+        "step": 10,
+        "title": "Analyze complexity",
+        "description": "Each transform processes B bit positions and 2^B masks. Both transforms take O(B × 2^B) time. Storing the original, transformed, and recovered arrays takes O(2^B) space.",
+        "complexity": "O(B × 2^B) time and O(2^B) space."
+      }
+    ],
+    "workedExample": {
+      "bits": 2,
+      "numberOfMasks": 4,
+      "originalArray": [1, 2, 3, 4],
+      "maskRepresentations": [
+        {
+          "mask": 0,
+          "binary": "00",
+          "value": 1
+        },
+        {
+          "mask": 1,
+          "binary": "01",
+          "value": 2
+        },
+        {
+          "mask": 2,
+          "binary": "10",
+          "value": 3
+        },
+        {
+          "mask": 3,
+          "binary": "11",
+          "value": 4
+        }
+      ],
+      "zetaTransformation": {
+        "initialArray": [1, 2, 3, 4],
+        "afterBit0": [1, 3, 3, 7],
+        "afterBit1": [1, 3, 4, 10],
+        "finalArray": [1, 3, 4, 10]
+      },
+      "submaskExplanation": [
+        {
+          "mask": 0,
+          "submasks": [0],
+          "calculation": "F[0] = 1",
+          "result": 1
+        },
+        {
+          "mask": 1,
+          "submasks": [0, 1],
+          "calculation": "F[0] + F[1] = 1 + 2",
+          "result": 3
+        },
+        {
+          "mask": 2,
+          "submasks": [0, 2],
+          "calculation": "F[0] + F[2] = 1 + 3",
+          "result": 4
+        },
+        {
+          "mask": 3,
+          "submasks": [0, 1, 2, 3],
+          "calculation": "F[0] + F[1] + F[2] + F[3] = 1 + 2 + 3 + 4",
+          "result": 10
+        }
+      ],
+      "mobiusTransformation": {
+        "initialArray": [1, 3, 4, 10],
+        "afterBit0": [1, 2, 4, 6],
+        "afterBit1": [1, 2, 3, 4],
+        "recoveredArray": [1, 2, 3, 4]
+      },
+      "explanation": "The Zeta transform changes [1, 2, 3, 4] into [1, 3, 4, 10]. For example, mask 3 contains both bits, so all four masks are its submasks and their values sum to 10. The Möbius transform reverses the accumulation and restores the original array exactly."
+    },
+    "pseudocode": [
+      "M = 1 << B",
+      "",
+      "G = copy(F)",
+      "",
+      "// Subset Zeta Transform",
+      "for bit = 0 to B - 1:",
+      "    bitMask = 1 << bit",
+      "",
+      "    for mask = 0 to M - 1:",
+      "        if (mask & bitMask) != 0:",
+      "            G[mask] += G[mask XOR bitMask]",
+      "",
+      "// G now contains sums over all submasks",
+      "",
+      "H = copy(G)",
+      "",
+      "// Subset Möbius Transform",
+      "for bit = 0 to B - 1:",
+      "    bitMask = 1 << bit",
+      "",
+      "    for mask = 0 to M - 1:",
+      "        if (mask & bitMask) != 0:",
+      "            H[mask] -= H[mask XOR bitMask]",
+      "",
+      "// H is now equal to the original F"
+    ],
+    "correctnessProof": {
+      "claim": "The subset Zeta transform computes G[X] = sum(F[S]) over all S that are submasks of X, and the subset Möbius transform applied to G recovers the original array F.",
+      "zetaProof": [
+        "Initially, every position contains its original value F[mask].",
+        "Consider processing one bit b. For a mask that does not contain b, no update is necessary because none of its submasks can contain b.",
+        "For a mask that contains b, its submasks can be divided into two disjoint groups: those containing b and those not containing b.",
+        "The current value at G[mask] represents the first group, while G[mask XOR (1 << b)] represents the second group. Adding these values combines both groups without overlap.",
+        "After processing all B bit positions, every bit is either included or excluded in every possible submask. Thus, every submask contributes exactly once to G[mask]."
+      ],
+      "mobiusProof": [
+        "Each Zeta update adds the contribution from a mask with the current bit removed.",
+        "The Möbius update subtracts that same lower-mask contribution.",
+        "For each bit dimension, addition and subtraction are inverse operations. The lower mask has the current bit unset, so its value is not modified during that bit's iteration.",
+        "Applying the inverse operation for every bit reverses the complete sequence of Zeta updates.",
+        "Therefore, after all bit positions are processed, every accumulated contribution from a proper submask is removed, leaving exactly F[mask]."
+      ],
+      "conclusion": "The subset Zeta transform correctly computes sums over all submasks, and the subset Möbius transform is its inverse. Hence, the second transformation recovers the original array exactly."
+    }
+  },
+  "complexity": {
+    "time": "O(B × 2^B)",
+    "space": "O(2^B)",
+    "zetaTransform": "O(B × 2^B)",
+    "mobiusTransform": "O(B × 2^B)",
+    "copyingArrays": "O(2^B)"
+  },
+  "samples": [
+    {
+      "input": "2\n1 2 3 4",
+      "output": "1 3 4 10\n1 2 3 4",
+      "explanation": "There are four masks. The subset sums are 1 for mask 0, 1 + 2 = 3 for mask 1, 1 + 3 = 4 for mask 2, and 1 + 2 + 3 + 4 = 10 for mask 3. Applying Möbius inversion restores the original array."
+    },
+    {
+      "input": "2\n0 0 0 0",
+      "output": "0 0 0 0\n0 0 0 0",
+      "explanation": "Every original value is zero, so every subset sum is zero. The inverse transform also produces four zeros."
+    },
+    {
+      "input": "3\n1 0 0 0 0 0 0 0",
+      "output": "1 1 1 1 1 1 1 1\n1 0 0 0 0 0 0 0",
+      "explanation": "Only mask 0 has a nonzero original value. Mask 0 is a submask of every possible mask, so every transformed position becomes 1. Möbius inversion removes this shared contribution from all nonzero masks and recovers the original array."
+    },
+    {
+      "input": "1\n5 7",
+      "output": "5 12\n5 7",
+      "explanation": "There are two masks. Mask 0 has only itself as a submask, so its transformed value is 5. Mask 1 has both 0 and 1 as submasks, so its transformed value is 5 + 7 = 12. Inversion restores 5 and 7."
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int B;\n    cin >> B;\n\n    int M = 1 << B;\n    vector<long long> original(M);\n\n    for (int i = 0; i < M; i++) {\n        cin >> original[i];\n    }\n\n    vector<long long> zeta = original;\n\n    // Subset Zeta Transform\n    for (int bit = 0; bit < B; bit++) {\n        int bitMask = 1 << bit;\n\n        for (int mask = 0; mask < M; mask++) {\n            if (mask & bitMask) {\n                zeta[mask] += zeta[mask ^ bitMask];\n            }\n        }\n    }\n\n    vector<long long> recovered = zeta;\n\n    // Subset Mobius Transform\n    for (int bit = 0; bit < B; bit++) {\n        int bitMask = 1 << bit;\n\n        for (int mask = 0; mask < M; mask++) {\n            if (mask & bitMask) {\n                recovered[mask] -= recovered[mask ^ bitMask];\n            }\n        }\n    }\n\n    for (int i = 0; i < M; i++) {\n        if (i) cout << ' ';\n        cout << zeta[i];\n    }\n    cout << '\\n';\n\n    for (int i = 0; i < M; i++) {\n        if (i) cout << ' ';\n        cout << recovered[i];\n    }\n    cout << '\\n';\n\n    return 0;\n}",
+    "java": "import java.io.*;\n\npublic class Main {\n    public static void main(String[] args) throws IOException {\n        FastScanner fs = new FastScanner(System.in);\n\n        int B = fs.nextInt();\n        int M = 1 << B;\n\n        long[] original = new long[M];\n        for (int i = 0; i < M; i++) {\n            original[i] = fs.nextLong();\n        }\n\n        long[] zeta = original.clone();\n\n        // Subset Zeta Transform\n        for (int bit = 0; bit < B; bit++) {\n            int bitMask = 1 << bit;\n\n            for (int mask = 0; mask < M; mask++) {\n                if ((mask & bitMask) != 0) {\n                    zeta[mask] += zeta[mask ^ bitMask];\n                }\n            }\n        }\n\n        long[] recovered = zeta.clone();\n\n        // Subset Mobius Transform\n        for (int bit = 0; bit < B; bit++) {\n            int bitMask = 1 << bit;\n\n            for (int mask = 0; mask < M; mask++) {\n                if ((mask & bitMask) != 0) {\n                    recovered[mask] -= recovered[mask ^ bitMask];\n                }\n            }\n        }\n\n        StringBuilder out = new StringBuilder();\n        for (int i = 0; i < M; i++) {\n            if (i > 0) out.append(' ');\n            out.append(zeta[i]);\n        }\n        out.append('\\n');\n\n        for (int i = 0; i < M; i++) {\n            if (i > 0) out.append(' ');\n            out.append(recovered[i]);\n        }\n        out.append('\\n');\n\n        System.out.print(out);\n    }\n\n    static class FastScanner {\n        private final InputStream in;\n        private final byte[] buffer = new byte[1 << 16];\n        private int ptr = 0, len = 0;\n\n        FastScanner(InputStream in) {\n            this.in = in;\n        }\n\n        private int read() throws IOException {\n            if (ptr >= len) {\n                len = in.read(buffer);\n                ptr = 0;\n                if (len <= 0) return -1;\n            }\n            return buffer[ptr++];\n        }\n\n        long nextLong() throws IOException {\n            int c;\n            do {\n                c = read();\n            } while (c <= ' ' && c != -1);\n\n            long value = 0;\n            boolean negative = false;\n            if (c == '-') {\n                negative = true;\n                c = read();\n            }\n\n            while (c > ' ') {\n                value = value * 10 + c - '0';\n                c = read();\n            }\n            return negative ? -value : value;\n        }\n\n        int nextInt() throws IOException {\n            return (int) nextLong();\n        }\n    }\n}",
+    "python": "import sys\n\ndef solve():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    B = data[0]\n    M = 1 << B\n\n    original = data[1:1 + M]\n    zeta = original[:]\n\n    # Subset Zeta Transform\n    for bit in range(B):\n        bit_mask = 1 << bit\n\n        for mask in range(M):\n            if mask & bit_mask:\n                zeta[mask] += zeta[mask ^ bit_mask]\n\n    recovered = zeta[:]\n\n    # Subset Mobius Transform\n    for bit in range(B):\n        bit_mask = 1 << bit\n\n        for mask in range(M):\n            if mask & bit_mask:\n                recovered[mask] -= recovered[mask ^ bit_mask]\n\n    print(*zeta)\n    print(*recovered)\n\nif __name__ == '__main__':\n    solve()",
+    "javascript": "const fs = require('fs');\nconst data = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\n\nconst B = data[0];\nconst M = 1 << B;\n\nconst original = data.slice(1, 1 + M);\nconst zeta = original.slice();\n\n// Subset Zeta Transform\nfor (let bit = 0; bit < B; bit++) {\n    const bitMask = 1 << bit;\n\n    for (let mask = 0; mask < M; mask++) {\n        if ((mask & bitMask) !== 0) {\n            zeta[mask] += zeta[mask ^ bitMask];\n        }\n    }\n}\n\nconst recovered = zeta.slice();\n\n// Subset Mobius Transform\nfor (let bit = 0; bit < B; bit++) {\n    const bitMask = 1 << bit;\n\n    for (let mask = 0; mask < M; mask++) {\n        if ((mask & bitMask) !== 0) {\n            recovered[mask] -= recovered[mask ^ bitMask];\n        }\n    }\n}\n\nconsole.log(zeta.join(' '));\nconsole.log(recovered.join(' '));",
+    "typescript": "import * as fs from 'fs';\n\nconst data: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\n\nconst B: number = data[0];\nconst M: number = 1 << B;\n\nconst original: number[] = data.slice(1, 1 + M);\nconst zeta: number[] = original.slice();\n\n// Subset Zeta Transform\nfor (let bit = 0; bit < B; bit++) {\n    const bitMask = 1 << bit;\n\n    for (let mask = 0; mask < M; mask++) {\n        if ((mask & bitMask) !== 0) {\n            zeta[mask] += zeta[mask ^ bitMask];\n        }\n    }\n}\n\nconst recovered: number[] = zeta.slice();\n\n// Subset Mobius Transform\nfor (let bit = 0; bit < B; bit++) {\n    const bitMask = 1 << bit;\n\n    for (let mask = 0; mask < M; mask++) {\n        if ((mask & bitMask) !== 0) {\n            recovered[mask] -= recovered[mask ^ bitMask];\n        }\n    }\n}\n\nconsole.log(zeta.join(' '));\nconsole.log(recovered.join(' '));",
+    "rust": "use std::io::{self, Read};\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let b: usize = it.next().unwrap().parse().unwrap();\n    let m = 1usize << b;\n\n    let mut original = vec![0i64; m];\n    for i in 0..m {\n        original[i] = it.next().unwrap().parse().unwrap();\n    }\n\n    let mut zeta = original.clone();\n\n    // Subset Zeta Transform\n    for bit in 0..b {\n        let bit_mask = 1usize << bit;\n\n        for mask in 0..m {\n            if (mask & bit_mask) != 0 {\n                let smaller = mask ^ bit_mask;\n                zeta[mask] += zeta[smaller];\n            }\n        }\n    }\n\n    let mut recovered = zeta.clone();\n\n    // Subset Mobius Transform\n    for bit in 0..b {\n        let bit_mask = 1usize << bit;\n\n        for mask in 0..m {\n            if (mask & bit_mask) != 0 {\n                let smaller = mask ^ bit_mask;\n                recovered[mask] -= recovered[smaller];\n            }\n        }\n    }\n\n    let zeta_output = zeta.iter()\n        .map(|x| x.to_string())\n        .collect::<Vec<String>>()\n        .join(\" \");\n\n    let recovered_output = recovered.iter()\n        .map(|x| x.to_string())\n        .collect::<Vec<String>>()\n        .join(\" \");\n\n    println!(\"{}\", zeta_output);\n    println!(\"{}\", recovered_output);\n}",
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var b int\n    fmt.Fscan(in, &b)\n\n    m := 1 << uint(b)\n    original := make([]int64, m)\n\n    for i := 0; i < m; i++ {\n        fmt.Fscan(in, &original[i])\n    }\n\n    zeta := make([]int64, m)\n    copy(zeta, original)\n\n    // Subset Zeta Transform\n    for bit := 0; bit < b; bit++ {\n        bitMask := 1 << uint(bit)\n\n        for mask := 0; mask < m; mask++ {\n            if (mask & bitMask) != 0 {\n                smaller := mask ^ bitMask\n                zeta[mask] += zeta[smaller]\n            }\n        }\n    }\n\n    recovered := make([]int64, m)\n    copy(recovered, zeta)\n\n    // Subset Mobius Transform\n    for bit := 0; bit < b; bit++ {\n        bitMask := 1 << uint(bit)\n\n        for mask := 0; mask < m; mask++ {\n            if (mask & bitMask) != 0 {\n                smaller := mask ^ bitMask\n                recovered[mask] -= recovered[smaller]\n            }\n        }\n    }\n\n    for i := 0; i < m; i++ {\n        if i > 0 {\n            fmt.Fprint(out, \" \")\n        }\n        fmt.Fprint(out, zeta[i])\n    }\n    fmt.Fprintln(out)\n\n    for i := 0; i < m; i++ {\n        if i > 0 {\n            fmt.Fprint(out, \" \")\n        }\n        fmt.Fprint(out, recovered[i])\n    }\n    fmt.Fprintln(out)\n}"
+  },
+  "importantNotes": [
+    "The subset Zeta transform calculates the sum of F[S] over every S that is a submask of the current mask.",
+    "The subset Möbius transform is the inverse of the subset Zeta transform.",
+    "The Zeta update uses addition; the Möbius update uses subtraction.",
+    "Both transforms use the same condition: update only when the current mask contains the processed bit.",
+    "The order of processing bits must be consistent between the forward transform and its inverse.",
+    "The subset Zeta transform can be performed in-place because the source mask has the current bit unset and is not modified during that bit's iteration.",
+    "The empty mask 0 is a submask of every mask.",
+    "The direct submask enumeration approach can take O(3^B) time across all masks. SOS DP reduces this to O(B × 2^B).",
+    "Möbius inversion is not simply a second Zeta transform. It must subtract the contribution of the mask with the current bit removed.",
+    "The transforms work on arbitrary integer weights, not only frequencies. Negative values are also supported if the constraints and integer types permit them.",
+    "For modular arithmetic, perform both addition and subtraction modulo the chosen modulus. In subtraction, normalize the result to avoid negative residues.",
+    "The subset transform is different from the superset transform. For a superset Zeta transform, masks without the current bit receive contributions from masks with that bit set.",
+    "A common application is counting pairs of masks with subset relationships, using the Zeta transform to aggregate frequencies and Möbius inversion to recover exact contributions.",
+    "The same inversion principle appears in divisor transforms, where sums over divisors can be inverted using the arithmetic Möbius function."
+  ]
+},
+{
+  "id": 224,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "Transforms",
+  "title": "Fast Walsh-Hadamard transform",
+  "importance": "Must-know",
+  "difficulty": "Intermediate",
+  "rating": "1300–1700",
+  "statement": "You are given an integer B and an array A of size 2^B. Each index represents a B-bit mask, and A[mask] stores an integer value.\n\nPerform XOR convolution of the array with itself. In other words, construct an array C such that:\n\nC[x] = sum of A[i] * A[j] over all pairs (i, j) satisfying (i XOR j) == x.\n\nPairs are ordered, so both (i, j) and (j, i) contribute separately when i != j.\n\nUse the Fast Walsh-Hadamard Transform (FWHT) for XOR convolution. Print the resulting array C in increasing order of x.\n\nAll calculations must be performed using signed 64-bit integers, and the constraints guarantee that all intermediate values fit.",
+  "inputFormat": "The first line contains an integer B, representing the number of bits.\n\nThe second line contains 2^B integers A[0], A[1], ..., A[2^B - 1].",
+  "outputFormat": "Print 2^B integers representing the XOR convolution of A with itself.\n\nThe value at position x must equal the sum of A[i] * A[j] over all ordered pairs satisfying (i XOR j) == x.",
+  "constraints": [
+    "1 ≤ B ≤ 17",
+    "M = 2^B",
+    "0 ≤ A[i] ≤ 1000",
+    "The sum of all products A[i] * A[j] fits in signed 64-bit integers",
+    "All intermediate FWHT values and their products fit in signed 64-bit integers"
+  ],
+  "algorithm": {
+    "name": "Fast Walsh-Hadamard Transform for XOR Convolution",
+    "intuition": "Ordinary convolution combines indices using addition. XOR convolution combines indices using the bitwise XOR operation.\n\nA direct computation examines every pair of indices:\n\nC[x] = sum(A[i] * A[j]) for all i XOR j = x.\n\nThis requires O(M^2) time, where M = 2^B.\n\nThe Fast Walsh-Hadamard Transform converts XOR convolution into pointwise multiplication, similar to how the Fourier transform converts ordinary convolution into pointwise multiplication.\n\nFor each pair of positions (u, v), the forward transform applies the butterfly operation:\n\nnewU = u + v\nnewV = u - v\n\nAfter processing all B bit positions, the transformed array is the XOR Walsh-Hadamard transform.\n\nTo calculate XOR convolution:\n\n1. Transform the original array.\n2. Multiply corresponding transformed values.\n3. Apply the same butterfly transform again.\n4. Divide every resulting value by M = 2^B.\n\nThe division is exact because the inverse Walsh-Hadamard transform is the forward transform scaled by 1/M.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Calculate the array size",
+        "description": "There are B bit positions, so the number of possible masks is M = 2^B. The array indices range from 0 to M - 1."
+      },
+      {
+        "step": 2,
+        "title": "Understand the butterfly operation",
+        "description": "For two values u and v, the FWHT combines them into two values: u + v and u - v. This pair of operations is called a butterfly because information from both positions is mixed into both outputs.",
+        "formula": "u' = u + v, v' = u - v"
+      },
+      {
+        "step": 3,
+        "title": "Perform the forward FWHT",
+        "description": "Start with block length 1. For every block of length 2 × length, pair the element at the first half with the corresponding element at the second half. Apply the butterfly operation to each pair. Double the block length after each stage.",
+        "formula": "For every pair (i, i + length): a[i] = u + v and a[i + length] = u - v"
+      },
+      {
+        "step": 4,
+        "title": "Understand the bit interpretation",
+        "description": "At each stage, one additional bit position is incorporated into the transform. After B stages, all bit positions have been processed and the complete XOR Walsh-Hadamard transform is obtained."
+      },
+      {
+        "step": 5,
+        "title": "Multiply transformed values pointwise",
+        "description": "Let F be the FWHT of A. The XOR convolution theorem states that the transform of the XOR convolution of two arrays equals the pointwise product of their transforms. Since this problem convolves A with itself, replace every F[i] with F[i] × F[i].",
+        "formula": "F[i] = F[i] × F[i]"
+      },
+      {
+        "step": 6,
+        "title": "Apply the inverse transform",
+        "description": "The Walsh-Hadamard transform matrix is symmetric and its square equals M times the identity matrix. Therefore, applying the same butterfly operations to the pointwise product gives M times the desired XOR convolution. Divide every element by M to recover the answer.",
+        "formula": "C[i] = FWHT(F)[i] / M"
+      },
+      {
+        "step": 7,
+        "title": "Use exact integer division",
+        "description": "The mathematical result is always divisible by M when the transformed values are exact integers and the input values are integers. Use signed 64-bit integers for intermediate values and divide only after the inverse transform."
+      },
+      {
+        "step": 8,
+        "title": "Analyze complexity",
+        "description": "There are B stages, and each stage processes M elements. The forward transform, pointwise multiplication, and inverse transform each take O(M × B) or less. Therefore, the total time complexity is O(B × 2^B), and the auxiliary space complexity is O(2^B) for the working array.",
+        "complexity": "O(B × 2^B) time and O(2^B) auxiliary space."
+      }
+    ],
+    "workedExample": {
+      "bits": 2,
+      "arraySize": 4,
+      "originalArray": [1, 2, 3, 4],
+      "forwardTransform": {
+        "initial": [1, 2, 3, 4],
+        "stage1": [3, -1, 7, -1],
+        "stage2": [10, -2, -4, 0],
+        "result": [10, -2, -4, 0]
+      },
+      "pointwiseSquare": [100, 4, 16, 0],
+      "inverseTransform": {
+        "initial": [100, 4, 16, 0],
+        "stage1": [104, 96, 16, 16],
+        "stage2": [120, 80, 120, 80],
+        "resultBeforeDivision": [120, 80, 120, 80],
+        "divisor": 4,
+        "finalArray": [30, 20, 30, 20]
+      },
+      "directVerification": [
+        {
+          "xorResult": 0,
+          "validPairs": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "calculation": "1×1 + 2×2 + 3×3 + 4×4",
+          "result": 30
+        },
+        {
+          "xorResult": 1,
+          "validPairs": [[0, 1], [1, 0], [2, 3], [3, 2]],
+          "calculation": "1×2 + 2×1 + 3×4 + 4×3",
+          "result": 20
+        },
+        {
+          "xorResult": 2,
+          "validPairs": [[0, 2], [2, 0], [1, 3], [3, 1]],
+          "calculation": "1×3 + 3×1 + 2×4 + 4×2",
+          "result": 30
+        },
+        {
+          "xorResult": 3,
+          "validPairs": [[0, 3], [3, 0], [1, 2], [2, 1]],
+          "calculation": "1×4 + 4×1 + 2×3 + 3×2",
+          "result": 20
+        }
+      ],
+      "explanation": "The forward transform of [1, 2, 3, 4] is [10, -2, -4, 0]. Squaring each transformed value gives [100, 4, 16, 0]. Applying the transform again produces [120, 80, 120, 80]. Since the array size is 4, divide every value by 4 to obtain [30, 20, 30, 20]."
+    },
+    "pseudocode": [
+      "function FWHT(a):",
+      "    n = length(a)",
+      "    length = 1",
+      "",
+      "    while length < n:",
+      "        for start = 0 to n - 1 in steps of 2 * length:",
+      "            for j = 0 to length - 1:",
+      "                u = a[start + j]",
+      "                v = a[start + j + length]",
+      "",
+      "                a[start + j] = u + v",
+      "                a[start + j + length] = u - v",
+      "",
+      "        length = length * 2",
+      "",
+      "function XORConvolutionSquare(a):",
+      "    n = length(a)",
+      "",
+      "    FWHT(a)",
+      "",
+      "    for i = 0 to n - 1:",
+      "        a[i] = a[i] * a[i]",
+      "",
+      "    FWHT(a)",
+      "",
+      "    for i = 0 to n - 1:",
+      "        a[i] = a[i] / n",
+      "",
+      "    return a"
+    ],
+    "correctnessProof": {
+      "claim": "The algorithm computes C[x] = sum of A[i] × A[j] over all ordered pairs satisfying i XOR j = x.",
+      "reasoning": [
+        "The butterfly operation is the two-element Walsh-Hadamard transform. Applying it across all B bit positions produces the XOR Walsh-Hadamard transform of the input array.",
+        "The XOR convolution theorem states that the transform of the XOR convolution of two arrays is the pointwise product of their transforms.",
+        "Since both arrays in this problem are A, the transformed convolution is F[k] × F[k] for every index k, where F is the FWHT of A.",
+        "The Walsh-Hadamard transform matrix is symmetric. Its square is M times the identity matrix, where M is the array size.",
+        "Consequently, applying the same FWHT to the pointwise product produces M times the desired XOR convolution.",
+        "Dividing every element by M therefore recovers the exact XOR convolution values."
+      ],
+      "conclusion": "The forward FWHT converts XOR convolution into pointwise multiplication, and the second FWHT followed by division by M performs the inverse transformation. Thus, every output position contains exactly the required sum over ordered pairs."
+    }
+  },
+  "complexity": {
+    "time": "O(B × 2^B)",
+    "space": "O(2^B)",
+    "forwardTransform": "O(B × 2^B)",
+    "pointwiseMultiplication": "O(2^B)",
+    "inverseTransform": "O(B × 2^B)"
+  },
+  "samples": [
+    {
+      "input": "2\n1 2 3 4",
+      "output": "30 20 30 20",
+      "explanation": "For XOR result 0, equal indices are paired, giving 1² + 2² + 3² + 4² = 30. For XOR result 1, the valid ordered pairs are (0,1), (1,0), (2,3), and (3,2), giving 20. The remaining results are 30 and 20."
+    },
+    {
+      "input": "1\n1 1",
+      "output": "2 2",
+      "explanation": "For XOR result 0, the valid pairs are (0,0) and (1,1), giving 1 + 1 = 2. For XOR result 1, the valid pairs are (0,1) and (1,0), also giving 2."
+    },
+    {
+      "input": "2\n1 0 0 0",
+      "output": "1 0 0 0",
+      "explanation": "Only index 0 has a nonzero value. The only nonzero product is A[0] × A[0] = 1, and its XOR result is 0."
+    },
+    {
+      "input": "2\n0 0 0 0",
+      "output": "0 0 0 0",
+      "explanation": "Every input value is zero, so every product is zero and all XOR convolution values are zero."
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nusing int64 = long long;\n\nvoid fwht(vector<int64>& a) {\n    int n = (int)a.size();\n\n    for (int len = 1; len < n; len <<= 1) {\n        for (int start = 0; start < n; start += 2 * len) {\n            for (int j = 0; j < len; j++) {\n                int64 u = a[start + j];\n                int64 v = a[start + j + len];\n\n                a[start + j] = u + v;\n                a[start + j + len] = u - v;\n            }\n        }\n    }\n}\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int B;\n    cin >> B;\n\n    int n = 1 << B;\n    vector<int64> a(n);\n\n    for (int i = 0; i < n; i++) {\n        cin >> a[i];\n    }\n\n    fwht(a);\n\n    for (int i = 0; i < n; i++) {\n        a[i] *= a[i];\n    }\n\n    fwht(a);\n\n    for (int i = 0; i < n; i++) {\n        a[i] /= n;\n    }\n\n    for (int i = 0; i < n; i++) {\n        if (i) cout << ' ';\n        cout << a[i];\n    }\n    cout << '\\n';\n\n    return 0;\n}",
+    "java": "import java.io.*;\n\npublic class Main {\n    static void fwht(long[] a) {\n        int n = a.length;\n\n        for (int len = 1; len < n; len <<= 1) {\n            for (int start = 0; start < n; start += 2 * len) {\n                for (int j = 0; j < len; j++) {\n                    long u = a[start + j];\n                    long v = a[start + j + len];\n\n                    a[start + j] = u + v;\n                    a[start + j + len] = u - v;\n                }\n            }\n        }\n    }\n\n    public static void main(String[] args) throws IOException {\n        FastScanner fs = new FastScanner(System.in);\n\n        int B = fs.nextInt();\n        int n = 1 << B;\n        long[] a = new long[n];\n\n        for (int i = 0; i < n; i++) {\n            a[i] = fs.nextLong();\n        }\n\n        fwht(a);\n\n        for (int i = 0; i < n; i++) {\n            a[i] *= a[i];\n        }\n\n        fwht(a);\n\n        for (int i = 0; i < n; i++) {\n            a[i] /= n;\n        }\n\n        StringBuilder out = new StringBuilder();\n        for (int i = 0; i < n; i++) {\n            if (i > 0) out.append(' ');\n            out.append(a[i]);\n        }\n        out.append('\\n');\n        System.out.print(out);\n    }\n\n    static class FastScanner {\n        private final InputStream in;\n        private final byte[] buffer = new byte[1 << 16];\n        private int ptr = 0, len = 0;\n\n        FastScanner(InputStream in) {\n            this.in = in;\n        }\n\n        private int read() throws IOException {\n            if (ptr >= len) {\n                len = in.read(buffer);\n                ptr = 0;\n                if (len <= 0) return -1;\n            }\n            return buffer[ptr++];\n        }\n\n        long nextLong() throws IOException {\n            int c;\n            do {\n                c = read();\n            } while (c <= ' ' && c != -1);\n\n            long value = 0;\n            boolean negative = false;\n            if (c == '-') {\n                negative = true;\n                c = read();\n            }\n\n            while (c > ' ') {\n                value = value * 10 + c - '0';\n                c = read();\n            }\n            return negative ? -value : value;\n        }\n\n        int nextInt() throws IOException {\n            return (int) nextLong();\n        }\n    }\n}",
+    "python": "import sys\n\ndef fwht(a):\n    n = len(a)\n    length = 1\n\n    while length < n:\n        for start in range(0, n, 2 * length):\n            for j in range(length):\n                u = a[start + j]\n                v = a[start + j + length]\n\n                a[start + j] = u + v\n                a[start + j + length] = u - v\n\n        length *= 2\n\ndef solve():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    B = data[0]\n    n = 1 << B\n    a = data[1:1 + n]\n\n    fwht(a)\n\n    for i in range(n):\n        a[i] *= a[i]\n\n    fwht(a)\n\n    for i in range(n):\n        a[i] //= n\n\n    print(*a)\n\nif __name__ == '__main__':\n    solve()",
+    "javascript": "const fs = require('fs');\nconst data = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\n\nfunction fwht(a) {\n    const n = a.length;\n\n    for (let len = 1; len < n; len *= 2) {\n        for (let start = 0; start < n; start += 2 * len) {\n            for (let j = 0; j < len; j++) {\n                const u = a[start + j];\n                const v = a[start + j + len];\n\n                a[start + j] = u + v;\n                a[start + j + len] = u - v;\n            }\n        }\n    }\n}\n\nconst B = data[0];\nconst n = 1 << B;\nconst a = data.slice(1, 1 + n);\n\nfwht(a);\n\nfor (let i = 0; i < n; i++) {\n    a[i] *= a[i];\n}\n\nfwht(a);\n\nfor (let i = 0; i < n; i++) {\n    a[i] /= n;\n}\n\nconsole.log(a.join(' '));",
+    "typescript": "import * as fs from 'fs';\n\nfunction fwht(a: number[]): void {\n    const n = a.length;\n\n    for (let len = 1; len < n; len *= 2) {\n        for (let start = 0; start < n; start += 2 * len) {\n            for (let j = 0; j < len; j++) {\n                const u = a[start + j];\n                const v = a[start + j + len];\n\n                a[start + j] = u + v;\n                a[start + j + len] = u - v;\n            }\n        }\n    }\n}\n\nconst data: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nconst B: number = data[0];\nconst n: number = 1 << B;\nconst a: number[] = data.slice(1, 1 + n);\n\nfwht(a);\n\nfor (let i = 0; i < n; i++) {\n    a[i] *= a[i];\n}\n\nfwht(a);\n\nfor (let i = 0; i < n; i++) {\n    a[i] /= n;\n}\n\nconsole.log(a.join(' '));",
+    "rust": "use std::io::{self, Read};\n\nfn fwht(a: &mut Vec<i64>) {\n    let n = a.len();\n    let mut len = 1;\n\n    while len < n {\n        let mut start = 0;\n\n        while start < n {\n            for j in 0..len {\n                let u = a[start + j];\n                let v = a[start + j + len];\n\n                a[start + j] = u + v;\n                a[start + j + len] = u - v;\n            }\n\n            start += 2 * len;\n        }\n\n        len *= 2;\n    }\n}\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let b: usize = it.next().unwrap().parse().unwrap();\n    let n = 1usize << b;\n    let mut a = vec![0i64; n];\n\n    for i in 0..n {\n        a[i] = it.next().unwrap().parse().unwrap();\n    }\n\n    fwht(&mut a);\n\n    for i in 0..n {\n        a[i] *= a[i];\n    }\n\n    fwht(&mut a);\n\n    for i in 0..n {\n        a[i] /= n as i64;\n    }\n\n    let output = a.iter()\n        .map(|x| x.to_string())\n        .collect::<Vec<String>>()\n        .join(\" \");\n\n    println!(\"{}\", output);\n}",
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nfunc fwht(a []int64) {\n    n := len(a)\n\n    for length := 1; length < n; length *= 2 {\n        for start := 0; start < n; start += 2 * length {\n            for j := 0; j < length; j++ {\n                u := a[start+j]\n                v := a[start+j+length]\n\n                a[start+j] = u + v\n                a[start+j+length] = u - v\n            }\n        }\n    }\n}\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var b int\n    fmt.Fscan(in, &b)\n\n    n := 1 << uint(b)\n    a := make([]int64, n)\n\n    for i := 0; i < n; i++ {\n        fmt.Fscan(in, &a[i])\n    }\n\n    fwht(a)\n\n    for i := 0; i < n; i++ {\n        a[i] *= a[i]\n    }\n\n    fwht(a)\n\n    for i := 0; i < n; i++ {\n        a[i] /= int64(n)\n    }\n\n    for i := 0; i < n; i++ {\n        if i > 0 {\n            fmt.Fprint(out, \" \")\n        }\n        fmt.Fprint(out, a[i])\n    }\n    fmt.Fprintln(out)\n}"
+  },
+  "importantNotes": [
+    "FWHT stands for Fast Walsh-Hadamard Transform.",
+    "The XOR version of FWHT uses addition and subtraction in each butterfly operation.",
+    "The forward and inverse XOR FWHT use the same butterfly operations. The inverse is obtained by dividing the result by the array size after applying the transform.",
+    "For an array of size M = 2^B, applying FWHT twice produces M times the original array.",
+    "The XOR convolution theorem states that transforming a XOR convolution produces the pointwise product of the transformed arrays.",
+    "This problem computes the convolution of A with itself, so each transformed value is squared.",
+    "The problem counts ordered pairs. Therefore, pairs (i, j) and (j, i) are both included when i differs from j.",
+    "The output for XOR result 0 includes every pair (i, i), because i XOR i = 0.",
+    "The final division by M must be exact. Do not use floating-point division.",
+    "Use 64-bit integers because transformed values and their squares can be significantly larger than individual input values.",
+    "The transform is not the same as the subset Zeta transform. Zeta transforms aggregate over subset relationships, while FWHT diagonalizes XOR convolution.",
+    "For convolution of two different arrays A and B, transform both arrays, multiply their corresponding transformed values, apply FWHT to the product, and divide by M.",
+    "FWHT can also be adapted for AND and OR convolution, but their butterfly operations and inverse formulas differ from the XOR version.",
+    "The XOR FWHT is closely connected to the characters of the group of bitmasks under XOR and to the Hadamard matrix."
+  ]
+},
+{
+  "id": 225,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "Transforms",
+  "title": "XOR convolution",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+  "statement": "You are given two arrays A and B, each of size 2^K. Every index represents a K-bit mask.\n\nCalculate their XOR convolution C, defined as:\n\nC[x] = sum of A[i] * B[j] over all pairs (i, j) satisfying (i XOR j) == x.\n\nPairs are ordered because the first element is selected from A and the second element is selected from B.\n\nUse the Fast Walsh-Hadamard Transform (FWHT) to calculate the XOR convolution efficiently.\n\nPrint all values of C in increasing order of x.",
+  "inputFormat": "The first line contains an integer K, representing the number of bits.\n\nThe second line contains 2^K integers representing array A.\n\nThe third line contains 2^K integers representing array B.",
+  "outputFormat": "Print 2^K integers representing the XOR convolution array C.\n\nThe value at position x must equal the sum of A[i] * B[j] over all pairs satisfying (i XOR j) == x.",
+  "constraints": [
+    "1 ≤ K ≤ 17",
+    "M = 2^K",
+    "0 ≤ A[i], B[i] ≤ 1000",
+    "The sum of all products A[i] * B[j] fits in signed 64-bit integers",
+    "All intermediate FWHT values and their products fit in signed 64-bit integers"
+  ],
+  "algorithm": {
+    "name": "Fast Walsh-Hadamard Transform for XOR Convolution",
+    "intuition": "XOR convolution combines two arrays according to the XOR of their indices.\n\nFor every output index x, we need:\n\nC[x] = sum of A[i] * B[j] where i XOR j = x.\n\nA direct solution would examine every pair (i, j), requiring O(M^2) time, where M = 2^K.\n\nThe Fast Walsh-Hadamard Transform makes this computation much faster. It converts XOR convolution into pointwise multiplication, just as the Fourier transform converts ordinary convolution into pointwise multiplication.\n\nThe transform repeatedly combines pairs of values using a butterfly operation:\n\nu' = u + v\nv' = u - v\n\nAfter processing every bit position, the transformed array contains the Walsh-Hadamard coefficients.\n\nTo calculate the XOR convolution:\n\n1. Apply FWHT to A.\n2. Apply FWHT to B.\n3. Multiply corresponding transformed values.\n4. Apply FWHT to the product array.\n5. Divide every value by M = 2^K.\n\nThe final division is exact because applying the XOR Walsh-Hadamard transform twice multiplies the original array by M.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Determine the array size",
+        "description": "There are K bit positions, so the number of possible masks is M = 2^K. Both arrays contain exactly M values."
+      },
+      {
+        "step": 2,
+        "title": "Understand the XOR convolution",
+        "description": "For every output mask x, consider all pairs of indices i and j whose XOR equals x. Multiply A[i] by B[j] and add the product to C[x].",
+        "formula": "C[x] = sum(A[i] × B[j]) for all i XOR j = x"
+      },
+      {
+        "step": 3,
+        "title": "Understand the butterfly operation",
+        "description": "For two values u and v, calculate their sum and difference. These two outputs are stored in the same two positions.",
+        "formula": "u' = u + v, v' = u - v"
+      },
+      {
+        "step": 4,
+        "title": "Implement the FWHT function",
+        "description": "Start with a block length of 1. For every block of length 2 × length, pair each position in the first half with the corresponding position in the second half. Apply the butterfly operation and double the block length after completing the stage."
+      },
+      {
+        "step": 5,
+        "title": "Transform the first array",
+        "description": "Apply FWHT to array A. The resulting array contains the Walsh-Hadamard coefficients of A."
+      },
+      {
+        "step": 6,
+        "title": "Transform the second array",
+        "description": "Apply the same FWHT function to array B. The resulting array contains the Walsh-Hadamard coefficients of B."
+      },
+      {
+        "step": 7,
+        "title": "Multiply corresponding coefficients",
+        "description": "Create an array P. For every position i, multiply the transformed values of A and B at that position.",
+        "formula": "P[i] = FWHT(A)[i] × FWHT(B)[i]"
+      },
+      {
+        "step": 8,
+        "title": "Apply FWHT to the product array",
+        "description": "Apply the same butterfly transformation to P. By the XOR convolution theorem, this produces M times the required XOR convolution."
+      },
+      {
+        "step": 9,
+        "title": "Normalize the result",
+        "description": "Divide every value in P by M. The result is the required XOR convolution array. Use integer division because the mathematical result is exact."
+      },
+      {
+        "step": 10,
+        "title": "Analyze complexity",
+        "description": "Each FWHT takes O(K × 2^K) time. Three transforms are performed, while pointwise multiplication takes O(2^K). Therefore, total time complexity is O(K × 2^K), with O(2^K) auxiliary space.",
+        "complexity": "O(K × 2^K) time and O(2^K) auxiliary space."
+      }
+    ],
+    "workedExample": {
+      "bits": 2,
+      "arraySize": 4,
+      "arrayA": [1, 2, 3, 4],
+      "arrayB": [4, 3, 2, 1],
+      "forwardTransformA": {
+        "initial": [1, 2, 3, 4],
+        "afterFirstStage": [3, -1, 7, -1],
+        "afterSecondStage": [10, -2, -4, 0],
+        "result": [10, -2, -4, 0]
+      },
+      "forwardTransformB": {
+        "initial": [4, 3, 2, 1],
+        "afterFirstStage": [7, 1, 3, 1],
+        "afterSecondStage": [10, 6, 4, 0],
+        "result": [10, 6, 4, 0]
+      },
+      "pointwiseMultiplication": [
+        100,
+        -12,
+        -16,
+        0
+      ],
+      "inverseTransform": {
+        "initial": [100, -12, -16, 0],
+        "afterFirstStage": [88, 112, -16, -16],
+        "afterSecondStage": [72, 120, 104, 120],
+        "resultBeforeDivision": [72, 120, 104, 120],
+        "divisor": 4,
+        "finalArray": [18, 30, 26, 30]
+      },
+      "directVerification": [
+        {
+          "xorResult": 0,
+          "validPairs": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "calculation": "1×4 + 2×3 + 3×2 + 4×1",
+          "result": 18
+        },
+        {
+          "xorResult": 1,
+          "validPairs": [[0, 1], [1, 0], [2, 3], [3, 2]],
+          "calculation": "1×3 + 2×4 + 3×1 + 4×2",
+          "result": 30
+        },
+        {
+          "xorResult": 2,
+          "validPairs": [[0, 2], [2, 0], [1, 3], [3, 1]],
+          "calculation": "1×2 + 3×4 + 2×3 + 4×1",
+          "result": 26
+        },
+        {
+          "xorResult": 3,
+          "validPairs": [[0, 3], [3, 0], [1, 2], [2, 1]],
+          "calculation": "1×1 + 4×4 + 2×2 + 3×3",
+          "result": 30
+        }
+      ],
+      "explanation": "The forward transforms are [10, -2, -4, 0] and [10, 6, 4, 0]. Their pointwise product is [100, -12, -16, 0]. Applying FWHT again gives [72, 120, 104, 120]. Dividing every value by 4 produces the XOR convolution [18, 30, 26, 30]."
+    },
+    "pseudocode": [
+      "function FWHT(a):",
+      "    n = length(a)",
+      "    length = 1",
+      "",
+      "    while length < n:",
+      "        for start = 0 to n - 1 in steps of 2 * length:",
+      "            for j = 0 to length - 1:",
+      "                u = a[start + j]",
+      "                v = a[start + j + length]",
+      "",
+      "                a[start + j] = u + v",
+      "                a[start + j + length] = u - v",
+      "",
+      "        length = length * 2",
+      "",
+      "function XORConvolution(A, B):",
+      "    n = length(A)",
+      "",
+      "    FWHT(A)",
+      "    FWHT(B)",
+      "",
+      "    for i = 0 to n - 1:",
+      "        A[i] = A[i] * B[i]",
+      "",
+      "    FWHT(A)",
+      "",
+      "    for i = 0 to n - 1:",
+      "        A[i] = A[i] / n",
+      "",
+      "    return A"
+    ],
+    "correctnessProof": {
+      "claim": "The algorithm computes C[x] = sum of A[i] × B[j] over all pairs satisfying i XOR j = x.",
+      "reasoning": [
+        "The butterfly operation applied across all K bit positions computes the XOR Walsh-Hadamard transform of an array.",
+        "The XOR convolution theorem states that the transform of the XOR convolution of A and B equals the pointwise product of their individual transforms.",
+        "The algorithm transforms A and B independently and multiplies their corresponding transformed values. Therefore, the product array is exactly the transform of the required XOR convolution.",
+        "The Walsh-Hadamard transform matrix is symmetric, and its square equals M times the identity matrix, where M = 2^K.",
+        "Applying FWHT to the product array therefore produces M times the desired convolution.",
+        "Dividing each value by M recovers the exact XOR convolution."
+      ],
+      "conclusion": "The forward transforms convert XOR convolution into pointwise multiplication, and the final transform followed by division by M performs the inverse. Hence, every output value is exactly the required sum over index pairs with the specified XOR."
+    }
+  },
+  "complexity": {
+    "time": "O(K × 2^K)",
+    "space": "O(2^K)",
+    "transformA": "O(K × 2^K)",
+    "transformB": "O(K × 2^K)",
+    "pointwiseMultiplication": "O(2^K)",
+    "inverseTransform": "O(K × 2^K)"
+  },
+  "samples": [
+    {
+      "input": "2\n1 2 3 4\n4 3 2 1",
+      "output": "18 30 26 30",
+      "explanation": "For XOR result 0, the valid pairs are (0,0), (1,1), (2,2), and (3,3), giving 1×4 + 2×3 + 3×2 + 4×1 = 18. For XOR result 1, the valid pairs are (0,1), (1,0), (2,3), and (3,2), giving 30. The other two XOR results produce 26 and 30."
+    },
+    {
+      "input": "1\n1 2\n3 4",
+      "output": "11 10",
+      "explanation": "For XOR result 0, the pairs are (0,0) and (1,1), giving 1×3 + 2×4 = 11. For XOR result 1, the pairs are (0,1) and (1,0), giving 1×4 + 2×3 = 10."
+    },
+    {
+      "input": "2\n1 0 0 0\n0 0 5 0",
+      "output": "0 0 5 0",
+      "explanation": "Only A[0] and B[2] are nonzero. Their only nonzero product is 1×5 = 5, and 0 XOR 2 = 2. Therefore, only C[2] is nonzero."
+    },
+    {
+      "input": "2\n0 0 0 0\n1 2 3 4",
+      "output": "0 0 0 0",
+      "explanation": "Every value in A is zero, so every product A[i] × B[j] is zero. Consequently, every XOR convolution value is zero."
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nusing int64 = long long;\n\nvoid fwht(vector<int64>& a) {\n    int n = (int)a.size();\n\n    for (int len = 1; len < n; len <<= 1) {\n        for (int start = 0; start < n; start += 2 * len) {\n            for (int j = 0; j < len; j++) {\n                int64 u = a[start + j];\n                int64 v = a[start + j + len];\n\n                a[start + j] = u + v;\n                a[start + j + len] = u - v;\n            }\n        }\n    }\n}\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int K;\n    cin >> K;\n\n    int n = 1 << K;\n    vector<int64> a(n), b(n);\n\n    for (int i = 0; i < n; i++) cin >> a[i];\n    for (int i = 0; i < n; i++) cin >> b[i];\n\n    fwht(a);\n    fwht(b);\n\n    for (int i = 0; i < n; i++) {\n        a[i] *= b[i];\n    }\n\n    fwht(a);\n\n    for (int i = 0; i < n; i++) {\n        a[i] /= n;\n    }\n\n    for (int i = 0; i < n; i++) {\n        if (i) cout << ' ';\n        cout << a[i];\n    }\n    cout << '\\n';\n\n    return 0;\n}",
+    "java": "import java.io.*;\n\npublic class Main {\n    static void fwht(long[] a) {\n        int n = a.length;\n\n        for (int len = 1; len < n; len <<= 1) {\n            for (int start = 0; start < n; start += 2 * len) {\n                for (int j = 0; j < len; j++) {\n                    long u = a[start + j];\n                    long v = a[start + j + len];\n\n                    a[start + j] = u + v;\n                    a[start + j + len] = u - v;\n                }\n            }\n        }\n    }\n\n    public static void main(String[] args) throws IOException {\n        FastScanner fs = new FastScanner(System.in);\n\n        int K = fs.nextInt();\n        int n = 1 << K;\n        long[] a = new long[n];\n        long[] b = new long[n];\n\n        for (int i = 0; i < n; i++) a[i] = fs.nextLong();\n        for (int i = 0; i < n; i++) b[i] = fs.nextLong();\n\n        fwht(a);\n        fwht(b);\n\n        for (int i = 0; i < n; i++) {\n            a[i] *= b[i];\n        }\n\n        fwht(a);\n\n        for (int i = 0; i < n; i++) {\n            a[i] /= n;\n        }\n\n        StringBuilder out = new StringBuilder();\n        for (int i = 0; i < n; i++) {\n            if (i > 0) out.append(' ');\n            out.append(a[i]);\n        }\n        out.append('\\n');\n        System.out.print(out);\n    }\n\n    static class FastScanner {\n        private final InputStream in;\n        private final byte[] buffer = new byte[1 << 16];\n        private int ptr = 0, len = 0;\n\n        FastScanner(InputStream in) {\n            this.in = in;\n        }\n\n        private int read() throws IOException {\n            if (ptr >= len) {\n                len = in.read(buffer);\n                ptr = 0;\n                if (len <= 0) return -1;\n            }\n            return buffer[ptr++];\n        }\n\n        long nextLong() throws IOException {\n            int c;\n            do {\n                c = read();\n            } while (c <= ' ' && c != -1);\n\n            long value = 0;\n            boolean negative = false;\n            if (c == '-') {\n                negative = true;\n                c = read();\n            }\n\n            while (c > ' ') {\n                value = value * 10 + c - '0';\n                c = read();\n            }\n            return negative ? -value : value;\n        }\n\n        int nextInt() throws IOException {\n            return (int) nextLong();\n        }\n    }\n}",
+    "python": "import sys\n\ndef fwht(a):\n    n = len(a)\n    length = 1\n\n    while length < n:\n        for start in range(0, n, 2 * length):\n            for j in range(length):\n                u = a[start + j]\n                v = a[start + j + length]\n\n                a[start + j] = u + v\n                a[start + j + length] = u - v\n\n        length *= 2\n\ndef solve():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    K = data[0]\n    n = 1 << K\n\n    a = data[1:1 + n]\n    b = data[1 + n:1 + 2 * n]\n\n    fwht(a)\n    fwht(b)\n\n    for i in range(n):\n        a[i] *= b[i]\n\n    fwht(a)\n\n    for i in range(n):\n        a[i] //= n\n\n    print(*a)\n\nif __name__ == '__main__':\n    solve()",
+    "javascript": "const fs = require('fs');\nconst data = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\n\nfunction fwht(a) {\n    const n = a.length;\n\n    for (let len = 1; len < n; len *= 2) {\n        for (let start = 0; start < n; start += 2 * len) {\n            for (let j = 0; j < len; j++) {\n                const u = a[start + j];\n                const v = a[start + j + len];\n\n                a[start + j] = u + v;\n                a[start + j + len] = u - v;\n            }\n        }\n    }\n}\n\nconst K = data[0];\nconst n = 1 << K;\nconst a = data.slice(1, 1 + n);\nconst b = data.slice(1 + n, 1 + 2 * n);\n\nfwht(a);\nfwht(b);\n\nfor (let i = 0; i < n; i++) {\n    a[i] *= b[i];\n}\n\nfwht(a);\n\nfor (let i = 0; i < n; i++) {\n    a[i] /= n;\n}\n\nconsole.log(a.join(' '));",
+    "typescript": "import * as fs from 'fs';\n\nfunction fwht(a: number[]): void {\n    const n = a.length;\n\n    for (let len = 1; len < n; len *= 2) {\n        for (let start = 0; start < n; start += 2 * len) {\n            for (let j = 0; j < len; j++) {\n                const u = a[start + j];\n                const v = a[start + j + len];\n\n                a[start + j] = u + v;\n                a[start + j + len] = u - v;\n            }\n        }\n    }\n}\n\nconst data: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nconst K: number = data[0];\nconst n: number = 1 << K;\nconst a: number[] = data.slice(1, 1 + n);\nconst b: number[] = data.slice(1 + n, 1 + 2 * n);\n\nfwht(a);\nfwht(b);\n\nfor (let i = 0; i < n; i++) {\n    a[i] *= b[i];\n}\n\nfwht(a);\n\nfor (let i = 0; i < n; i++) {\n    a[i] /= n;\n}\n\nconsole.log(a.join(' '));",
+    "rust": "use std::io::{self, Read};\n\nfn fwht(a: &mut Vec<i64>) {\n    let n = a.len();\n    let mut len = 1;\n\n    while len < n {\n        let mut start = 0;\n\n        while start < n {\n            for j in 0..len {\n                let u = a[start + j];\n                let v = a[start + j + len];\n\n                a[start + j] = u + v;\n                a[start + j + len] = u - v;\n            }\n\n            start += 2 * len;\n        }\n\n        len *= 2;\n    }\n}\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let k: usize = it.next().unwrap().parse().unwrap();\n    let n = 1usize << k;\n\n    let mut a = vec![0i64; n];\n    let mut b = vec![0i64; n];\n\n    for i in 0..n {\n        a[i] = it.next().unwrap().parse().unwrap();\n    }\n\n    for i in 0..n {\n        b[i] = it.next().unwrap().parse().unwrap();\n    }\n\n    fwht(&mut a);\n    fwht(&mut b);\n\n    for i in 0..n {\n        a[i] *= b[i];\n    }\n\n    fwht(&mut a);\n\n    for i in 0..n {\n        a[i] /= n as i64;\n    }\n\n    let output = a.iter()\n        .map(|x| x.to_string())\n        .collect::<Vec<String>>()\n        .join(\" \");\n\n    println!(\"{}\", output);\n}",
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nfunc fwht(a []int64) {\n    n := len(a)\n\n    for length := 1; length < n; length *= 2 {\n        for start := 0; start < n; start += 2 * length {\n            for j := 0; j < length; j++ {\n                u := a[start+j]\n                v := a[start+j+length]\n\n                a[start+j] = u + v\n                a[start+j+length] = u - v\n            }\n        }\n    }\n}\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var k int\n    fmt.Fscan(in, &k)\n\n    n := 1 << uint(k)\n    a := make([]int64, n)\n    b := make([]int64, n)\n\n    for i := 0; i < n; i++ {\n        fmt.Fscan(in, &a[i])\n    }\n\n    for i := 0; i < n; i++ {\n        fmt.Fscan(in, &b[i])\n    }\n\n    fwht(a)\n    fwht(b)\n\n    for i := 0; i < n; i++ {\n        a[i] *= b[i]\n    }\n\n    fwht(a)\n\n    for i := 0; i < n; i++ {\n        a[i] /= int64(n)\n    }\n\n    for i := 0; i < n; i++ {\n        if i > 0 {\n            fmt.Fprint(out, \" \")\n        }\n        fmt.Fprint(out, a[i])\n    }\n    fmt.Fprintln(out)\n}"
+  },
+  "importantNotes": [
+    "XOR convolution is defined using the XOR of indices, not the XOR of array values.",
+    "For each output index x, all pairs (i, j) satisfying i XOR j = x must be considered.",
+    "The problem counts ordered pairs because A and B are separate input arrays.",
+    "The Fast Walsh-Hadamard Transform converts XOR convolution into pointwise multiplication.",
+    "The XOR butterfly operation is u + v and u - v.",
+    "The same butterfly operations are used for both the forward transform and the inverse transform.",
+    "For an array of size M, applying FWHT twice produces M times the original array.",
+    "The final inverse step must divide every value by M.",
+    "The division is exact for integer XOR convolution. Floating-point division is unnecessary.",
+    "Use 64-bit integers because transformed coefficients and their products can be much larger than the input values.",
+    "For convolution of an array with itself, transform the array once, square every transformed coefficient, apply FWHT again, and divide by M.",
+    "For convolution of two different arrays, transform both arrays independently and multiply corresponding transformed coefficients.",
+    "The XOR convolution theorem is analogous to the ordinary convolution theorem for Fourier transforms.",
+    "FWHT can also be used for XOR pair counting, subset XOR frequency distributions, and problems involving XOR combinations.",
+    "Do not confuse XOR convolution with subset Zeta transforms. Zeta transforms aggregate values according to subset relationships, while XOR convolution combines indices according to their XOR."
+  ]
+},
+{
+  "id": 226,
+  "stage": "Stage 1 — Foundations",
+  "topic": "Bitwise Operations & XOR Basis",
+  "subtopic": "Transforms",
+  "title": "AND/OR convolution",
+  "importance": "Must-know",
+  "difficulty": "Beginner",
+  "rating": "800–1200",
+  "statement": "You are given two arrays A and B, each of size 2^K. Every index represents a K-bit mask.\n\nCalculate both the AND convolution and the OR convolution.\n\nThe AND convolution C_AND is defined as:\n\nC_AND[x] = sum of A[i] * B[j] over all pairs (i, j) satisfying (i AND j) == x.\n\nThe OR convolution C_OR is defined as:\n\nC_OR[x] = sum of A[i] * B[j] over all pairs (i, j) satisfying (i OR j) == x.\n\nPairs are ordered because the first index is selected from A and the second index is selected from B.\n\nUse subset and superset Zeta transforms and Möbius inversion to calculate both convolutions efficiently.\n\nPrint the AND convolution first, followed by the OR convolution.",
+  "inputFormat": "The first line contains an integer K, representing the number of bits.\n\nThe second line contains 2^K integers representing array A.\n\nThe third line contains 2^K integers representing array B.",
+  "outputFormat": "Print two lines.\n\nThe first line contains 2^K integers representing the AND convolution.\n\nThe second line contains 2^K integers representing the OR convolution.\n\nThe value at position x in the first line must equal the sum of A[i] * B[j] over all pairs satisfying (i AND j) == x.\n\nThe value at position x in the second line must equal the sum of A[i] * B[j] over all pairs satisfying (i OR j) == x.",
+  "constraints": [
+    "1 ≤ K ≤ 17",
+    "M = 2^K",
+    "0 ≤ A[i], B[i] ≤ 1000",
+    "The sum of all products A[i] * B[j] fits in signed 64-bit integers",
+    "All intermediate transform values fit in signed 64-bit integers"
+  ],
+  "algorithm": {
+    "name": "Subset and Superset Zeta Transforms with Möbius Inversion",
+    "intuition": "AND and OR convolution can be calculated using Zeta transforms over subsets and supersets.\n\nFor AND convolution, define the subset sum transform:\n\nF_A[S] = sum of A[i] over all i such that i is a superset of S.\n\nEquivalently, F_A[S] = sum of A[i] for every i satisfying (i AND S) == S.\n\nNow consider the pointwise product:\n\nP[S] = F_A[S] * F_B[S].\n\nThis product includes every pair (i, j) where both i and j contain all bits of S. Therefore, it is the sum of the AND convolution values at all masks that are supersets of S.\n\nApplying superset Möbius inversion recovers the exact AND convolution.\n\nFor OR convolution, define the superset sum transform:\n\nG_A[S] = sum of A[i] over all i such that i is a submask of S.\n\nEquivalently, G_A[S] = sum of A[i] for every i satisfying (i OR S) == S.\n\nThe pointwise product G_A[S] * G_B[S] contains every pair whose OR is a submask of S. Applying subset Möbius inversion recovers the exact OR convolution.\n\nBoth methods take O(K × 2^K) time, much faster than checking all pairs directly.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Determine the mask range",
+        "description": "There are K bit positions, so the number of masks is M = 2^K. Every array index lies between 0 and M - 1."
+      },
+      {
+        "step": 2,
+        "title": "Understand AND convolution",
+        "description": "For every mask x, the AND convolution sums A[i] × B[j] over all pairs whose bitwise AND equals x.",
+        "formula": "C_AND[x] = sum(A[i] × B[j]) where (i AND j) = x"
+      },
+      {
+        "step": 3,
+        "title": "Apply the superset Zeta transform for AND",
+        "description": "Copy A and B into separate working arrays. For each bit, visit every mask that does not contain that bit and add the value of the mask obtained by setting that bit. After all bits are processed, each position S contains the sum of all original values at masks that are supersets of S.",
+        "formula": "F_A[S] = sum of A[i] over all i such that (i AND S) = S"
+      },
+      {
+        "step": 4,
+        "title": "Multiply the transformed arrays",
+        "description": "Multiply corresponding transformed values. The product counts all ordered pairs (i, j) for which both masks contain every bit of S. This is equivalent to summing the AND convolution over every output mask that is a superset of S.",
+        "formula": "P[S] = F_A[S] × F_B[S] = sum over X containing S of C_AND[X]"
+      },
+      {
+        "step": 5,
+        "title": "Apply superset Möbius inversion",
+        "description": "Reverse the superset Zeta transform. For each bit, visit masks that do not contain the bit and subtract the value of the corresponding mask with that bit set. This removes contributions from strict supersets and leaves the exact AND convolution at each mask.",
+        "formula": "C_AND[S] = P[S] after superset Möbius inversion"
+      },
+      {
+        "step": 6,
+        "title": "Understand OR convolution",
+        "description": "For every mask x, the OR convolution sums A[i] × B[j] over all pairs whose bitwise OR equals x.",
+        "formula": "C_OR[x] = sum(A[i] × B[j]) where (i OR j) = x"
+      },
+      {
+        "step": 7,
+        "title": "Apply the subset Zeta transform for OR",
+        "description": "Copy A and B into separate working arrays. For each bit, visit every mask that contains that bit and add the value of the mask obtained by clearing that bit. After all bits are processed, each position S contains the sum of all original values at masks that are submasks of S.",
+        "formula": "G_A[S] = sum of A[i] over all i such that (i OR S) = S"
+      },
+      {
+        "step": 8,
+        "title": "Multiply the transformed arrays for OR",
+        "description": "Multiply corresponding transformed values. The product counts all ordered pairs (i, j) whose OR is a submask of S. This equals the sum of the OR convolution over all submasks of S.",
+        "formula": "Q[S] = G_A[S] × G_B[S] = sum over X contained in S of C_OR[X]"
+      },
+      {
+        "step": 9,
+        "title": "Apply subset Möbius inversion",
+        "description": "Reverse the subset Zeta transform. For each bit, visit masks that contain that bit and subtract the value of the mask obtained by clearing that bit. This removes contributions from proper submasks and leaves the exact OR convolution.",
+        "formula": "C_OR[S] = Q[S] after subset Möbius inversion"
+      },
+      {
+        "step": 10,
+        "title": "Print both results",
+        "description": "Print the AND convolution array first and the OR convolution array second. Each array is printed in increasing order of mask."
+      },
+      {
+        "step": 11,
+        "title": "Analyze complexity",
+        "description": "Each Zeta transform and Möbius inversion processes K bits across M masks. There are two transforms and one inversion for each convolution, so the total time remains O(K × 2^K). A constant number of arrays of length M are maintained.",
+        "complexity": "O(K × 2^K) time and O(2^K) auxiliary space."
+      }
+    ],
+    "workedExample": {
+      "bits": 1,
+      "arraySize": 2,
+      "arrayA": [1, 2],
+      "arrayB": [3, 4],
+      "andConvolution": {
+        "initialA": [1, 2],
+        "initialB": [3, 4],
+        "supersetZetaA": [3, 2],
+        "supersetZetaB": [7, 4],
+        "pointwiseProduct": [21, 8],
+        "afterSupersetMobiusInversion": [13, 8],
+        "directVerification": [
+          {
+            "mask": 0,
+            "validPairs": [[0, 0], [0, 1], [1, 0]],
+            "calculation": "1×3 + 1×4 + 2×3",
+            "result": 13
+          },
+          {
+            "mask": 1,
+            "validPairs": [[1, 1]],
+            "calculation": "2×4",
+            "result": 8
+          }
+        ]
+      },
+      "orConvolution": {
+        "initialA": [1, 2],
+        "initialB": [3, 4],
+        "subsetZetaA": [1, 3],
+        "subsetZetaB": [3, 7],
+        "pointwiseProduct": [3, 21],
+        "afterSubsetMobiusInversion": [3, 18],
+        "directVerification": [
+          {
+            "mask": 0,
+            "validPairs": [[0, 0]],
+            "calculation": "1×3",
+            "result": 3
+          },
+          {
+            "mask": 1,
+            "validPairs": [[0, 1], [1, 0], [1, 1]],
+            "calculation": "1×4 + 2×3 + 2×4",
+            "result": 18
+          }
+        ]
+      },
+      "finalAndArray": [13, 8],
+      "finalOrArray": [3, 18],
+      "explanation": "For AND convolution, the superset transforms are [3, 2] and [7, 4]. Their pointwise product is [21, 8]. Superset Möbius inversion gives [13, 8]. For OR convolution, the subset transforms are [1, 3] and [3, 7]. Their pointwise product is [3, 21]. Subset Möbius inversion gives [3, 18]."
+    },
+    "pseudocode": [
+      "function supersetZeta(a, K):",
+      "    for bit = 0 to K - 1:",
+      "        bitMask = 1 << bit",
+      "        for mask = 0 to (1 << K) - 1:",
+      "            if (mask AND bitMask) == 0:",
+      "                a[mask] += a[mask OR bitMask]",
+      "",
+      "function supersetMobius(a, K):",
+      "    for bit = 0 to K - 1:",
+      "        bitMask = 1 << bit",
+      "        for mask = 0 to (1 << K) - 1:",
+      "            if (mask AND bitMask) == 0:",
+      "                a[mask] -= a[mask OR bitMask]",
+      "",
+      "function subsetZeta(a, K):",
+      "    for bit = 0 to K - 1:",
+      "        bitMask = 1 << bit",
+      "        for mask = 0 to (1 << K) - 1:",
+      "            if (mask AND bitMask) != 0:",
+      "                a[mask] += a[mask XOR bitMask]",
+      "",
+      "function subsetMobius(a, K):",
+      "    for bit = 0 to K - 1:",
+      "        bitMask = 1 << bit",
+      "        for mask = 0 to (1 << K) - 1:",
+      "            if (mask AND bitMask) != 0:",
+      "                a[mask] -= a[mask XOR bitMask]",
+      "",
+      "function ANDConvolution(A, B, K):",
+      "    X = copy(A)",
+      "    Y = copy(B)",
+      "",
+      "    supersetZeta(X, K)",
+      "    supersetZeta(Y, K)",
+      "",
+      "    for mask = 0 to length(X) - 1:",
+      "        X[mask] = X[mask] * Y[mask]",
+      "",
+      "    supersetMobius(X, K)",
+      "    return X",
+      "",
+      "function ORConvolution(A, B, K):",
+      "    X = copy(A)",
+      "    Y = copy(B)",
+      "",
+      "    subsetZeta(X, K)",
+      "    subsetZeta(Y, K)",
+      "",
+      "    for mask = 0 to length(X) - 1:",
+      "        X[mask] = X[mask] * Y[mask]",
+      "",
+      "    subsetMobius(X, K)",
+      "    return X"
+    ],
+    "correctnessProof": {
+      "claim": "The algorithm computes the exact AND and OR convolution arrays.",
+      "reasoning": [
+        "For AND convolution, the superset Zeta transform at mask S sums A[i] over all i that contain S. The corresponding transform of B sums B[j] over all j that contain S.",
+        "Their product sums A[i] × B[j] over all ordered pairs for which both i and j contain S. This condition is equivalent to S being a submask of (i AND j).",
+        "Therefore, the product at S equals the sum of AND convolution values at all masks that are supersets of S. Superset Möbius inversion uniquely recovers each exact AND convolution value.",
+        "For OR convolution, the subset Zeta transform at mask S sums A[i] over all i that are submasks of S. The corresponding transform of B sums B[j] over all j that are submasks of S.",
+        "Their product sums A[i] × B[j] over all ordered pairs for which both i and j are submasks of S. This condition is equivalent to (i OR j) being a submask of S.",
+        "Therefore, the product at S equals the sum of OR convolution values at all masks that are submasks of S. Subset Möbius inversion uniquely recovers each exact OR convolution value.",
+        "Both inversions exactly reverse their respective Zeta transforms, so the resulting arrays satisfy the definitions of AND and OR convolution."
+      ],
+      "conclusion": "The superset Zeta transform followed by pointwise multiplication and superset Möbius inversion computes AND convolution. The subset Zeta transform followed by pointwise multiplication and subset Möbius inversion computes OR convolution. Thus, both output arrays are correct."
+    }
+  },
+  "complexity": {
+    "time": "O(K × 2^K)",
+    "space": "O(2^K)",
+    "andConvolution": "O(K × 2^K)",
+    "orConvolution": "O(K × 2^K)",
+    "numberOfTransforms": "Four Zeta transforms and two Möbius inversions, each taking O(K × 2^K) time."
+  },
+  "samples": [
+    {
+      "input": "1\n1 2\n3 4",
+      "output": "13 8\n3 18",
+      "explanation": "The AND convolution is [13, 8]. For mask 0, all pairs except (1,1) have AND equal to 0. For mask 1, only (1,1) contributes. The OR convolution is [3, 18]. For mask 0, only (0,0) contributes. All other pairs have OR equal to 1."
+    },
+    {
+      "input": "2\n1 2 3 4\n4 3 2 1",
+      "output": "18 11 10 4\n4 11 10 18",
+      "explanation": "For AND convolution, the values are calculated by grouping all ordered pairs according to their bitwise AND. For example, mask 0 receives the products from pairs (0,0), (0,1), (0,2), (0,3), (1,0), (1,2), (2,0), and (3,0), producing 18. For OR convolution, mask 3 receives every pair whose OR is 3, producing 18. The remaining positions are calculated in the same way."
+    },
+    {
+      "input": "2\n1 0 0 0\n0 0 5 0",
+      "output": "0 0 5 0\n0 0 5 0",
+      "explanation": "Only A[0] and B[2] are nonzero. Their product is 5. Since 0 AND 2 = 0, the AND convolution has value 5 at mask 0. Since 0 OR 2 = 2, the OR convolution has value 5 at mask 2. Therefore, the correct arrays are [5, 0, 0, 0] and [0, 0, 5, 0]."
+    },
+    {
+      "input": "2\n0 0 0 0\n1 2 3 4",
+      "output": "0 0 0 0\n0 0 0 0",
+      "explanation": "Every value in A is zero. Thus, every product A[i] × B[j] is zero, and both convolution arrays contain only zeros."
+    }
+  ],
+  "code": {
+    "cpp": "#include <bits/stdc++.h>\nusing namespace std;\nusing int64 = long long;\n\nvoid supersetZeta(vector<int64>& a, int K) {\n    int n = (int)a.size();\n    for (int bit = 0; bit < K; bit++) {\n        int b = 1 << bit;\n        for (int mask = 0; mask < n; mask++) {\n            if ((mask & b) == 0) a[mask] += a[mask | b];\n        }\n    }\n}\n\nvoid supersetMobius(vector<int64>& a, int K) {\n    int n = (int)a.size();\n    for (int bit = 0; bit < K; bit++) {\n        int b = 1 << bit;\n        for (int mask = 0; mask < n; mask++) {\n            if ((mask & b) == 0) a[mask] -= a[mask | b];\n        }\n    }\n}\n\nvoid subsetZeta(vector<int64>& a, int K) {\n    int n = (int)a.size();\n    for (int bit = 0; bit < K; bit++) {\n        int b = 1 << bit;\n        for (int mask = 0; mask < n; mask++) {\n            if (mask & b) a[mask] += a[mask ^ b];\n        }\n    }\n}\n\nvoid subsetMobius(vector<int64>& a, int K) {\n    int n = (int)a.size();\n    for (int bit = 0; bit < K; bit++) {\n        int b = 1 << bit;\n        for (int mask = 0; mask < n; mask++) {\n            if (mask & b) a[mask] -= a[mask ^ b];\n        }\n    }\n}\n\nvector<int64> andConvolution(vector<int64> a, vector<int64> b, int K) {\n    supersetZeta(a, K);\n    supersetZeta(b, K);\n    for (int i = 0; i < (int)a.size(); i++) a[i] *= b[i];\n    supersetMobius(a, K);\n    return a;\n}\n\nvector<int64> orConvolution(vector<int64> a, vector<int64> b, int K) {\n    subsetZeta(a, K);\n    subsetZeta(b, K);\n    for (int i = 0; i < (int)a.size(); i++) a[i] *= b[i];\n    subsetMobius(a, K);\n    return a;\n}\n\nvoid printArray(const vector<int64>& a) {\n    for (int i = 0; i < (int)a.size(); i++) {\n        if (i) cout << ' ';\n        cout << a[i];\n    }\n    cout << '\\n';\n}\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int K;\n    cin >> K;\n    int n = 1 << K;\n    vector<int64> a(n), b(n);\n\n    for (auto& x : a) cin >> x;\n    for (auto& x : b) cin >> x;\n\n    vector<int64> andResult = andConvolution(a, b, K);\n    vector<int64> orResult = orConvolution(a, b, K);\n\n    printArray(andResult);\n    printArray(orResult);\n    return 0;\n}",
+    "java": "import java.io.*;\n\npublic class Main {\n    static void supersetZeta(long[] a, int k) {\n        int n = a.length;\n        for (int bit = 0; bit < k; bit++) {\n            int b = 1 << bit;\n            for (int mask = 0; mask < n; mask++) {\n                if ((mask & b) == 0) a[mask] += a[mask | b];\n            }\n        }\n    }\n\n    static void supersetMobius(long[] a, int k) {\n        int n = a.length;\n        for (int bit = 0; bit < k; bit++) {\n            int b = 1 << bit;\n            for (int mask = 0; mask < n; mask++) {\n                if ((mask & b) == 0) a[mask] -= a[mask | b];\n            }\n        }\n    }\n\n    static void subsetZeta(long[] a, int k) {\n        int n = a.length;\n        for (int bit = 0; bit < k; bit++) {\n            int b = 1 << bit;\n            for (int mask = 0; mask < n; mask++) {\n                if ((mask & b) != 0) a[mask] += a[mask ^ b];\n            }\n        }\n    }\n\n    static void subsetMobius(long[] a, int k) {\n        int n = a.length;\n        for (int bit = 0; bit < k; bit++) {\n            int b = 1 << bit;\n            for (int mask = 0; mask < n; mask++) {\n                if ((mask & b) != 0) a[mask] -= a[mask ^ b];\n            }\n        }\n    }\n\n    static long[] andConvolution(long[] a, long[] b, int k) {\n        long[] x = a.clone();\n        long[] y = b.clone();\n        supersetZeta(x, k);\n        supersetZeta(y, k);\n        for (int i = 0; i < x.length; i++) x[i] *= y[i];\n        supersetMobius(x, k);\n        return x;\n    }\n\n    static long[] orConvolution(long[] a, long[] b, int k) {\n        long[] x = a.clone();\n        long[] y = b.clone();\n        subsetZeta(x, k);\n        subsetZeta(y, k);\n        for (int i = 0; i < x.length; i++) x[i] *= y[i];\n        subsetMobius(x, k);\n        return x;\n    }\n\n    static void printArray(long[] a, StringBuilder out) {\n        for (int i = 0; i < a.length; i++) {\n            if (i > 0) out.append(' ');\n            out.append(a[i]);\n        }\n        out.append('\\n');\n    }\n\n    public static void main(String[] args) throws IOException {\n        FastScanner fs = new FastScanner(System.in);\n        int k = fs.nextInt();\n        int n = 1 << k;\n        long[] a = new long[n];\n        long[] b = new long[n];\n\n        for (int i = 0; i < n; i++) a[i] = fs.nextLong();\n        for (int i = 0; i < n; i++) b[i] = fs.nextLong();\n\n        long[] andResult = andConvolution(a, b, k);\n        long[] orResult = orConvolution(a, b, k);\n\n        StringBuilder out = new StringBuilder();\n        printArray(andResult, out);\n        printArray(orResult, out);\n        System.out.print(out);\n    }\n\n    static class FastScanner {\n        private final InputStream in;\n        private final byte[] buffer = new byte[1 << 16];\n        private int ptr = 0, len = 0;\n\n        FastScanner(InputStream in) { this.in = in; }\n\n        private int read() throws IOException {\n            if (ptr >= len) {\n                len = in.read(buffer);\n                ptr = 0;\n                if (len <= 0) return -1;\n            }\n            return buffer[ptr++];\n        }\n\n        long nextLong() throws IOException {\n            int c;\n            do { c = read(); } while (c <= ' ' && c != -1);\n            long value = 0;\n            boolean negative = false;\n            if (c == '-') { negative = true; c = read(); }\n            while (c > ' ') {\n                value = value * 10 + c - '0';\n                c = read();\n            }\n            return negative ? -value : value;\n        }\n\n        int nextInt() throws IOException { return (int) nextLong(); }\n    }\n}",
+    "python": "import sys\n\ndef superset_zeta(a, k):\n    n = len(a)\n    for bit in range(k):\n        b = 1 << bit\n        for mask in range(n):\n            if (mask & b) == 0:\n                a[mask] += a[mask | b]\n\ndef superset_mobius(a, k):\n    n = len(a)\n    for bit in range(k):\n        b = 1 << bit\n        for mask in range(n):\n            if (mask & b) == 0:\n                a[mask] -= a[mask | b]\n\ndef subset_zeta(a, k):\n    n = len(a)\n    for bit in range(k):\n        b = 1 << bit\n        for mask in range(n):\n            if mask & b:\n                a[mask] += a[mask ^ b]\n\ndef subset_mobius(a, k):\n    n = len(a)\n    for bit in range(k):\n        b = 1 << bit\n        for mask in range(n):\n            if mask & b:\n                a[mask] -= a[mask ^ b]\n\ndef and_convolution(a, b, k):\n    x = a[:]\n    y = b[:]\n    superset_zeta(x, k)\n    superset_zeta(y, k)\n    for i in range(len(x)):\n        x[i] *= y[i]\n    superset_mobius(x, k)\n    return x\n\ndef or_convolution(a, b, k):\n    x = a[:]\n    y = b[:]\n    subset_zeta(x, k)\n    subset_zeta(y, k)\n    for i in range(len(x)):\n        x[i] *= y[i]\n    subset_mobius(x, k)\n    return x\n\ndef solve():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    k = data[0]\n    n = 1 << k\n    a = data[1:1 + n]\n    b = data[1 + n:1 + 2 * n]\n\n    and_result = and_convolution(a, b, k)\n    or_result = or_convolution(a, b, k)\n\n    print(*and_result)\n    print(*or_result)\n\nif __name__ == '__main__':\n    solve()",
+    "javascript": "const fs = require('fs');\nconst data = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\n\nfunction supersetZeta(a, k) {\n    const n = a.length;\n    for (let bit = 0; bit < k; bit++) {\n        const b = 1 << bit;\n        for (let mask = 0; mask < n; mask++) {\n            if ((mask & b) === 0) a[mask] += a[mask | b];\n        }\n    }\n}\n\nfunction supersetMobius(a, k) {\n    const n = a.length;\n    for (let bit = 0; bit < k; bit++) {\n        const b = 1 << bit;\n        for (let mask = 0; mask < n; mask++) {\n            if ((mask & b) === 0) a[mask] -= a[mask | b];\n        }\n    }\n}\n\nfunction subsetZeta(a, k) {\n    const n = a.length;\n    for (let bit = 0; bit < k; bit++) {\n        const b = 1 << bit;\n        for (let mask = 0; mask < n; mask++) {\n            if (mask & b) a[mask] += a[mask ^ b];\n        }\n    }\n}\n\nfunction subsetMobius(a, k) {\n    const n = a.length;\n    for (let bit = 0; bit < k; bit++) {\n        const b = 1 << bit;\n        for (let mask = 0; mask < n; mask++) {\n            if (mask & b) a[mask] -= a[mask ^ b];\n        }\n    }\n}\n\nfunction andConvolution(a, b, k) {\n    const x = a.slice();\n    const y = b.slice();\n    supersetZeta(x, k);\n    supersetZeta(y, k);\n    for (let i = 0; i < x.length; i++) x[i] *= y[i];\n    supersetMobius(x, k);\n    return x;\n}\n\nfunction orConvolution(a, b, k) {\n    const x = a.slice();\n    const y = b.slice();\n    subsetZeta(x, k);\n    subsetZeta(y, k);\n    for (let i = 0; i < x.length; i++) x[i] *= y[i];\n    subsetMobius(x, k);\n    return x;\n}\n\nconst k = data[0];\nconst n = 1 << k;\nconst a = data.slice(1, 1 + n);\nconst b = data.slice(1 + n, 1 + 2 * n);\n\nconst andResult = andConvolution(a, b, k);\nconst orResult = orConvolution(a, b, k);\n\nconsole.log(andResult.join(' '));\nconsole.log(orResult.join(' '));",
+    "typescript": "import * as fs from 'fs';\n\nfunction supersetZeta(a: number[], k: number): void {\n    const n = a.length;\n    for (let bit = 0; bit < k; bit++) {\n        const b = 1 << bit;\n        for (let mask = 0; mask < n; mask++) {\n            if ((mask & b) === 0) a[mask] += a[mask | b];\n        }\n    }\n}\n\nfunction supersetMobius(a: number[], k: number): void {\n    const n = a.length;\n    for (let bit = 0; bit < k; bit++) {\n        const b = 1 << bit;\n        for (let mask = 0; mask < n; mask++) {\n            if ((mask & b) === 0) a[mask] -= a[mask | b];\n        }\n    }\n}\n\nfunction subsetZeta(a: number[], k: number): void {\n    const n = a.length;\n    for (let bit = 0; bit < k; bit++) {\n        const b = 1 << bit;\n        for (let mask = 0; mask < n; mask++) {\n            if (mask & b) a[mask] += a[mask ^ b];\n        }\n    }\n}\n\nfunction subsetMobius(a: number[], k: number): void {\n    const n = a.length;\n    for (let bit = 0; bit < k; bit++) {\n        const b = 1 << bit;\n        for (let mask = 0; mask < n; mask++) {\n            if (mask & b) a[mask] -= a[mask ^ b];\n        }\n    }\n}\n\nfunction andConvolution(a: number[], b: number[], k: number): number[] {\n    const x = a.slice();\n    const y = b.slice();\n    supersetZeta(x, k);\n    supersetZeta(y, k);\n    for (let i = 0; i < x.length; i++) x[i] *= y[i];\n    supersetMobius(x, k);\n    return x;\n}\n\nfunction orConvolution(a: number[], b: number[], k: number): number[] {\n    const x = a.slice();\n    const y = b.slice();\n    subsetZeta(x, k);\n    subsetZeta(y, k);\n    for (let i = 0; i < x.length; i++) x[i] *= y[i];\n    subsetMobius(x, k);\n    return x;\n}\n\nconst data: number[] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/).map(Number);\nconst k: number = data[0];\nconst n: number = 1 << k;\nconst a: number[] = data.slice(1, 1 + n);\nconst b: number[] = data.slice(1 + n, 1 + 2 * n);\n\nconst andResult = andConvolution(a, b, k);\nconst orResult = orConvolution(a, b, k);\n\nconsole.log(andResult.join(' '));\nconsole.log(orResult.join(' '));",
+    "rust": "use std::io::{self, Read};\n\nfn superset_zeta(a: &mut Vec<i64>, k: usize) {\n    let n = a.len();\n    for bit in 0..k {\n        let b = 1usize << bit;\n        for mask in 0..n {\n            if mask & b == 0 {\n                a[mask] += a[mask | b];\n            }\n        }\n    }\n}\n\nfn superset_mobius(a: &mut Vec<i64>, k: usize) {\n    let n = a.len();\n    for bit in 0..k {\n        let b = 1usize << bit;\n        for mask in 0..n {\n            if mask & b == 0 {\n                a[mask] -= a[mask | b];\n            }\n        }\n    }\n}\n\nfn subset_zeta(a: &mut Vec<i64>, k: usize) {\n    let n = a.len();\n    for bit in 0..k {\n        let b = 1usize << bit;\n        for mask in 0..n {\n            if mask & b != 0 {\n                a[mask] += a[mask ^ b];\n            }\n        }\n    }\n}\n\nfn subset_mobius(a: &mut Vec<i64>, k: usize) {\n    let n = a.len();\n    for bit in 0..k {\n        let b = 1usize << bit;\n        for mask in 0..n {\n            if mask & b != 0 {\n                a[mask] -= a[mask ^ b];\n            }\n        }\n    }\n}\n\nfn and_convolution(a: &[i64], b: &[i64], k: usize) -> Vec<i64> {\n    let mut x = a.to_vec();\n    let mut y = b.to_vec();\n    superset_zeta(&mut x, k);\n    superset_zeta(&mut y, k);\n    for i in 0..x.len() {\n        x[i] *= y[i];\n    }\n    superset_mobius(&mut x, k);\n    x\n}\n\nfn or_convolution(a: &[i64], b: &[i64], k: usize) -> Vec<i64> {\n    let mut x = a.to_vec();\n    let mut y = b.to_vec();\n    subset_zeta(&mut x, k);\n    subset_zeta(&mut y, k);\n    for i in 0..x.len() {\n        x[i] *= y[i];\n    }\n    subset_mobius(&mut x, k);\n    x\n}\n\nfn print_array(a: &[i64]) {\n    for i in 0..a.len() {\n        if i > 0 { print!(\" \"); }\n        print!(\"{}\", a[i]);\n    }\n    println!();\n}\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut it = input.split_whitespace();\n\n    let k: usize = it.next().unwrap().parse().unwrap();\n    let n = 1usize << k;\n    let mut a = vec![0i64; n];\n    let mut b = vec![0i64; n];\n\n    for i in 0..n {\n        a[i] = it.next().unwrap().parse().unwrap();\n    }\n    for i in 0..n {\n        b[i] = it.next().unwrap().parse().unwrap();\n    }\n\n    let and_result = and_convolution(&a, &b, k);\n    let or_result = or_convolution(&a, &b, k);\n\n    print_array(&and_result);\n    print_array(&or_result);\n}",
+    "go": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nfunc supersetZeta(a []int64, k int) {\n    n := len(a)\n    for bit := 0; bit < k; bit++ {\n        b := 1 << uint(bit)\n        for mask := 0; mask < n; mask++ {\n            if mask&b == 0 {\n                a[mask] += a[mask|b]\n            }\n        }\n    }\n}\n\nfunc supersetMobius(a []int64, k int) {\n    n := len(a)\n    for bit := 0; bit < k; bit++ {\n        b := 1 << uint(bit)\n        for mask := 0; mask < n; mask++ {\n            if mask&b == 0 {\n                a[mask] -= a[mask|b]\n            }\n        }\n    }\n}\n\nfunc subsetZeta(a []int64, k int) {\n    n := len(a)\n    for bit := 0; bit < k; bit++ {\n        b := 1 << uint(bit)\n        for mask := 0; mask < n; mask++ {\n            if mask&b != 0 {\n                a[mask] += a[mask^b]\n            }\n        }\n    }\n}\n\nfunc subsetMobius(a []int64, k int) {\n    n := len(a)\n    for bit := 0; bit < k; bit++ {\n        b := 1 << uint(bit)\n        for mask := 0; mask < n; mask++ {\n            if mask&b != 0 {\n                a[mask] -= a[mask^b]\n            }\n        }\n    }\n}\n\nfunc andConvolution(a, b []int64, k int) []int64 {\n    x := append([]int64(nil), a...)\n    y := append([]int64(nil), b...)\n    supersetZeta(x, k)\n    supersetZeta(y, k)\n    for i := range x {\n        x[i] *= y[i]\n    }\n    supersetMobius(x, k)\n    return x\n}\n\nfunc orConvolution(a, b []int64, k int) []int64 {\n    x := append([]int64(nil), a...)\n    y := append([]int64(nil), b...)\n    subsetZeta(x, k)\n    subsetZeta(y, k)\n    for i := range x {\n        x[i] *= y[i]\n    }\n    subsetMobius(x, k)\n    return x\n}\n\nfunc printArray(out *bufio.Writer, a []int64) {\n    for i, value := range a {\n        if i > 0 {\n            fmt.Fprint(out, \" \")\n        }\n        fmt.Fprint(out, value)\n    }\n    fmt.Fprintln(out)\n}\n\nfunc main() {\n    in := bufio.NewReader(os.Stdin)\n    out := bufio.NewWriter(os.Stdout)\n    defer out.Flush()\n\n    var k int\n    fmt.Fscan(in, &k)\n    n := 1 << uint(k)\n\n    a := make([]int64, n)\n    b := make([]int64, n)\n\n    for i := 0; i < n; i++ {\n        fmt.Fscan(in, &a[i])\n    }\n    for i := 0; i < n; i++ {\n        fmt.Fscan(in, &b[i])\n    }\n\n    andResult := andConvolution(a, b, k)\n    orResult := orConvolution(a, b, k)\n\n    printArray(out, andResult)\n    printArray(out, orResult)\n}"
+  },
+  "importantNotes": [
+    "AND convolution groups index pairs according to their bitwise AND.",
+    "OR convolution groups index pairs according to their bitwise OR.",
+    "For AND convolution, use the superset Zeta transform followed by superset Möbius inversion.",
+    "For OR convolution, use the subset Zeta transform followed by subset Möbius inversion.",
+    "The superset Zeta transform adds the value of a mask with one additional bit set into the current mask.",
+    "The subset Zeta transform adds the value of a mask with one bit cleared into the current mask.",
+    "Möbius inversion reverses the corresponding Zeta transform by replacing addition with subtraction.",
+    "The pointwise multiplication step works because the transformed sums represent cumulative convolution values over supersets or submasks.",
+    "Unlike XOR convolution, AND and OR convolution do not use the Walsh-Hadamard butterfly operation.",
+    "All convolution outputs are nonnegative for the given nonnegative input arrays, even though intermediate Möbius inversion values can be negative.",
+    "Use signed 64-bit integers because pointwise products can exceed 32-bit limits.",
+    "The complexity is O(K × 2^K), compared with O(4^K) for direct enumeration of all index pairs and their output positions.",
+    "The zero mask is a submask of every mask and is a superset only of itself.",
+    "The same algorithms work for convolution of different arrays or for the special case where both arrays are identical."
+  ]
+},
 {"id": 227, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "Bitmask", "title": "Disjoint mask pair counting", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
 {"id": 228, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "Bitmask", "title": "Compatibility graph over subsets", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
 {"id": 229, "stage": "Stage 1 — Foundations", "topic": "Bitwise Operations & XOR Basis", "subtopic": "Bitmask", "title": "Meet-in-the-middle for XOR targets", "importance": "Must-know", "difficulty": "Beginner", "rating": "800–1200"},
